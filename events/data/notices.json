@@ -1,6 +1,6 @@
 {
  "v": 4,
- "read": "2026-11-29T23:09:11",
+ "read": "2026-11-30T06:20:26",
  "roads": [
   {
    "title": "Lane Closure On Middle Road For Repairs",
@@ -51,11 +51,11 @@
    "src": "Bernews"
   }
  ],
- "roads_read": "2026-11-29T23:09:11",
+ "roads_read": "2026-11-30T06:20:26",
  "power": {
   "total": 0,
   "parishes": {},
-  "map_updated": "Nov 29, 2026 - 10:45 PM"
+  "map_updated": "Nov 30, 2026 - 06:00 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",
