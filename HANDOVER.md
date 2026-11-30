@@ -1,4 +1,4 @@
-# Bermuda Hub handover, Tuesday 24 November 2026 (updated since: see the numbered items, latest is 28, Sunday 29 November)
+# Bermuda Hub handover, Tuesday 24 November 2026 (updated since: see the numbered items, latest is 29, Sunday 29 November)
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
 
@@ -207,7 +207,7 @@ Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
     shows under Open now. Matt was asked to confirm the name and the hours.
 
 28. Sunday 29 Nov, late evening (phone session, laptop linked but its screen was locked). run.py 2.16, streets.py 1.0
-    and streets_mine.bat, SAVED, NOT BUILT, NOT YET RUN.
+    and streets_mine.bat, saved (see item 29: run, built and pushed later the same night).
     - Street game (Matt's idea, 29 Nov): card td-street under the Daily quiz on Today, kept in view (KEEP list).
       One parish a day (nine, west to east, counted from 1 Jan 2026 like the quiz), five streets, tap the map
       with no names, up to 100 points a street by distance, score squares, Share through window.hubShare, and
@@ -239,6 +239,44 @@ Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
       website has been showing run.py 2.10 while the laptop built 2.11 to 2.15 every morning. run.py 2.16
       removes a lock older than 15 minutes before the commit, so the next build should push everything.
       Check log.txt for "github: pushed build" after it.
+
+29. Same night, 11pm (Matt unlocked the laptop). THE STREET GAME IS BUILT AND PUSHED, IN PREVIEW.
+    - streets.py 1.1 ran by double click on streets_mine.bat. overpass-api.de was down (502) and
+      overpass.private.coffee timed out twice; overpass.openstreetmap.fr answered in 5 seconds. Result:
+      all nine parish boundaries found by name, 2,851 road ways, 105 land pieces, 414 coast names (159 island,
+      150 bay, 62 point, 32 beach, 7 channel, 4 peninsula). events/data/streets.json is 562 KB. Streets long
+      enough to ask, by parish: Sandys 121, Southampton 101, Warwick 102, Paget 90, Pembroke 143, Devonshire
+      102, Smith's 83, Hamilton Parish 86, St George's 83.
+    - The real map was loaded into the game in a phone sized browser: every parish drew correctly (land,
+      parish outline, roads), a street round and a coast round were played on Pembroke, no page errors.
+      Names are clean (the only numbered ones are the Tribe Roads, which are real).
+    - build_now.bat ran at 11:09pm: run.py 2.16 built, the stale lock was removed ("github: removed a lock
+      file"), "github: pushed build 2026-11-29 23:09", "hub done". So 2.11 to 2.16 and three days of builds
+      are on GitHub. Not confirmed from this session: that the public website shows them (GitHub Pages could
+      not be opened from the session).
+    - The game is still hidden from everyone: streets.json says "checked": false. Preview address:
+      https://mkatzsch.github.io/bermuda-hub/?streets=1 . Matt has not yet tried it on his phone or said yes.
+      To switch it on: set "checked": true in events/data/streets.json, then build.
+    - Known rough edges on the real map: Sandys is long and thin, so its streets are small on a phone (no
+      zoom yet). A few minor roads count as "main" because OpenStreetMap tags them that way (Clocktower
+      Parade, Cahow Way). Ten coast names occur twice or more (Church Bay three times): a coast round does not
+      yet say which one it means.
+    - Coast name stories (Matt: "I'm sure there's good stories there"): the Hub held four (Hog Bay, Ferry
+      Island, Paget Island, Town Cut). Leads found, NOT yet written into the Hub: Jews Bay, Spanish Point,
+      Clarence Cove (once Abbott's Bay), Deborah's Bay, Daniel's Island, Bailey's Bay; from
+      bermuda-online.org/islands.htm (first 100,000 characters of 146,000 read): Agar's, Denslow's,
+      Bartram's, Cross (once Sober), Cooper's, Ireland, Castle (once King's), Coney, Gibbet, Halfway Rock,
+      Ely's; from its St David's page: St David's, Smith's, Governor's, Nonsuch, Annie's Bay, Clearwater.
+      bermuda-online is a lead to confirm, not a final source. The best single source is a printed book,
+      Bermuda's Atlas and Gazetteer by G. Daniel Blagg: ask Matt if he can get a copy. Plan agreed in
+      outline: match stories to the 414 names, mark each firm, folklore or unknown, and show the story after
+      a guess in the coast round.
+    - The English Market (Matt asked again, 29 Nov): still no readable price source. Its own website could
+      not be opened from the session and a web search did not find it. The Affordable Bermuda Basket deal
+      (10 per cent off basket items, gov.bm 3 Dec 2025) ran to 31 July 2026, so it is not listed. Needs from
+      Matt: the store's web address, or photos of its flyer or shelf specials. Fallback stands: a store
+      button with the two locations and no weekly prices.
+    - A check in this chat was set for 6:45am on 30 Nov to look at the 6am run.
 
 ## Totals (live since the 5:19pm build)
 
