@@ -1,10 +1,19 @@
 """Bermuda Hub orchestrator: one scheduled run for the deals collector and the what's-on planner.
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
-Version: 2.16
+Version: 2.18
 Last Updated: 2026-11-29
 
 Change Log
+  2.18 2026-11-29  Street game: the small streets are drawn thicker and brighter. On Matt's phone the main roads
+                   stood out and the lanes were hard to see.
+  2.17 2026-11-29  Usage counts (Matt's ask): the website can now count visits and what people open, through
+                   GoatCounter (no cookies, nothing that names a person). It is off until the site code is typed
+                   into events/data/analytics.json as "goatcounter". Counted: each visit and where it landed, tab
+                   and page opens, home tiles, the brief's links, sports, Explore kinds and places, the Share,
+                   Search and Report buttons, and whole Hub searches that found nothing. Only the github.io
+                   website counts: the laptop copy and the Claude artifact never do. Open the site once with
+                   ?notrack=1 on the address to leave a phone out of the counts (?notrack=0 puts it back).
   2.16 2026-11-29  Street game (Matt's idea): a card under the Daily quiz on Today. One parish a day, five streets,
                    tap where each one is on a map with no names, points for how near you were, a score to share
                    and practice rounds that bring back the streets you missed. After a round there is a coast
@@ -513,6 +522,7 @@ td.num.win,.win{color:#2af0d9}
 FERRY_JSON = os.path.join(EVENTS, "data", "ferries.json")  # the ferry schedule in force, kept by hand
 ONTHISDAY_JSON = os.path.join(EVENTS, "data", "onthisday.json")  # dated events for the On this day card, kept by hand
 FEEDBACK_JSON = os.path.join(EVENTS, "data", "feedback.json")  # where bug reports are sent, and the "Fixed lately" line, kept by hand
+ANALYTICS_JSON = os.path.join(EVENTS, "data", "analytics.json")  # the GoatCounter site code for usage counts, kept by hand
 QUIZ_JSON = os.path.join(EVENTS, "data", "quiz.json")  # the daily quiz questions, kept by hand
 STREETS_JSON = os.path.join(EVENTS, "data", "streets.json")  # the street game's map, written by streets.py
 STREETS_DAYS = 90  # how old the street map may get before it is read again
@@ -810,6 +820,7 @@ def front_door() -> None:
     version = re.search(r"Version: ([\d.]+)", __doc__ or "")
     build = "%s %s" % (version.group(1) if version else "?", dt.datetime.now().strftime("%Y-%m-%d %H:%M"))
     html = html.replace("{{BUILD}}", build).replace("{{FEEDBACK}}", json.dumps(feedback_doc(), ensure_ascii=False).replace("</", "<\\/"))
+    html = html.replace("{{ANALYTICS}}", json.dumps(analytics_doc()))
     try:
         write_share_files()
     except Exception as e:  # the icons are a nicety: never let them stop a build
@@ -1544,6 +1555,30 @@ def feedback_doc() -> dict:
     if fixed:
         out["fixed"] = fixed
     return out
+
+
+def analytics_doc() -> dict:
+    """The GoatCounter site code for the website's usage counts.
+
+    Depends on: events/data/analytics.json (kept by hand): "goatcounter" is the site code, the first part of
+    the address GoatCounter gives the account (for the address bermudahub.goatcounter.com the code is
+    bermudahub). Empty when the file is missing or the code is blank, and then nothing is counted."""
+    if not os.path.exists(ANALYTICS_JSON):
+        return {}
+    try:
+        with open(ANALYTICS_JSON, encoding="utf-8") as f:
+            doc = json.load(f)
+    except ValueError:
+        log("analytics: events/data/analytics.json could not be read, usage is not counted")
+        return {}
+    code = str((doc or {}).get("goatcounter") or "").strip().lower()
+    if not code:
+        log("analytics: no site code in events/data/analytics.json yet, usage is not counted")
+        return {}
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,62}", code):
+        log("analytics: the goatcounter code in events/data/analytics.json is not a site code (letters, numbers and hyphens only), usage is not counted")
+        return {}
+    return {"goatcounter": code}
 
 
 def island_doc() -> dict:
@@ -3311,6 +3346,52 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
     sb.disabled=true; sb.textContent='Sending...';
     send('user',msg,document.getElementById('bugc').value.trim()).then(()=>{s.u.push(now);put(s);t.value='';n.textContent='Sent. Thank you.';setTimeout(shut,1500)},()=>{n.textContent='That did not send. Check your signal and try again.'}).then(()=>{sb.disabled=false;sb.textContent='Send'});
   });
+})();
+</script>
+<script type="application/json" id="analytics-data">{{ANALYTICS}}</script>
+<script>
+// Usage counts for the website, through GoatCounter (no cookies, nothing that names a person). Off unless
+// events/data/analytics.json holds the site code. Depends on: analytics-data above, the tab bar (.tabbar), the
+// home tiles and brief (#thome, .ttiles), the Explore kind buttons (data-k inside #explore), the header buttons
+// (hshare, hfind, hbug), the whole Hub search (#hs, #hsr) and window.hubUsed, which the main script calls for
+// every page, sport and place opened. Only the github.io website counts. A phone opened once with ?notrack=1
+// is left out from then on (key hub-notrack). This block never stops the page: every step is guarded.
+(function(){
+  let A={}; try{A=JSON.parse(document.getElementById('analytics-data').textContent)||{}}catch(e){}
+  const code=A.goatcounter; if(!code)return;
+  if(!location.hostname.endsWith('github.io'))return;
+  let QS=null; try{QS=new URLSearchParams(location.search)}catch(e){}
+  try{const q=QS&&QS.get('notrack'); if(q==='1')localStorage.setItem('hub-notrack','1'); if(q==='0')localStorage.removeItem('hub-notrack'); if(localStorage.getItem('hub-notrack')==='1')return}catch(e){}
+  const END='https://'+code+'.goatcounter.com/count', MAX=150;
+  window.goatcounter={no_onload:true,endpoint:END};
+  const queue=[]; let ready=false, sent=0;
+  const clean=t=>String(t==null?'':t).toLowerCase().replace(/[^a-z0-9:_ -]+/g,' ').replace(/ +/g,' ').trim().slice(0,60);
+  const flush=()=>{while(queue.length){const x=queue.shift(); try{window.goatcounter.count(x)}catch(e){}}};
+  const hit=(path,title,isEvent)=>{if(sent>=MAX)return; sent+=1; queue.push({path:path,title:String(title||path).slice(0,80),event:!!isEvent}); if(ready)flush()};
+  const ev=(group,id,title)=>{id=clean(id); if(id)hit(group+'/'+id,title||(group+': '+id),true)};
+  window.hubCount=ev;
+  const s=document.createElement('script'); s.async=true; s.src='https://gc.zgo.at/count.js'; s.setAttribute('data-goatcounter',END);
+  s.onload=()=>{ready=true;flush()}; document.head.appendChild(s);
+  // one visit, how the Hub was opened and where it landed
+  let mode='browser'; try{if(matchMedia('(display-mode: standalone)').matches)mode='installed'}catch(e){}
+  const land=QS&&QS.get('place')?'shared place':QS&&QS.get('event')?'shared event':(location.hash.slice(1,30)||'today');
+  hit('/hub','Bermuda Hub',false); ev('open',mode); ev('land',land);
+  // pages, sports and places: the main script already reports each one to window.hubUsed
+  window.addEventListener('load',()=>{const orig=window.hubUsed; if(typeof orig!=='function')return;
+    window.hubUsed=function(k,id,label){try{if(id&&id!=='today')ev(k,id,label?k+': '+label:'')}catch(e){} return orig.apply(this,arguments)}});
+  document.addEventListener('click',e=>{try{const t=e.target; if(!t||!t.closest)return; let b;
+    if((b=t.closest('.tabbar button[data-g]')))ev('tab',b.dataset.g);
+    else if((b=t.closest('.ttiles button[data-to]')))ev('tile',String(b.dataset.to).split(':').pop(),'tile: '+b.textContent);
+    else if((b=t.closest('#thome button[data-to]')))ev('brief',String(b.dataset.to).split(':').pop());
+    else if((b=t.closest('#explore button[data-k]')))ev('kind',b.dataset.k);
+    else if(t.closest('#hshare'))ev('header','share');
+    else if(t.closest('#hfind'))ev('header','search');
+    else if(t.closest('#hbug'))ev('header','report');
+  }catch(x){}},true);
+  // a whole Hub search that found nothing, counted once the typing has stopped for two seconds
+  let wait=0;
+  document.addEventListener('input',e=>{try{const i=e.target; if(!i||!i.closest||!i.closest('#hs'))return; clearTimeout(wait);
+    wait=setTimeout(()=>{try{const q=clean(i.value), n=document.querySelector('#hsr .hsnote'); if(q.length>=3&&n&&n.textContent.indexOf('Nothing in the Hub')===0)ev('search none',q,'no result: '+q)}catch(x){}},2000)}catch(x){}},true);
 })();
 </script>
 <script>
@@ -5357,8 +5438,8 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
       ctx.beginPath(); P.land.forEach(l=>trace(l,true)); ctx.fillStyle='#2a1a5e'; ctx.fill();
       ctx.save(); ctx.beginPath(); P.edge.forEach(l=>trace(l,true)); ctx.clip(); ctx.beginPath(); P.land.forEach(l=>trace(l,true)); ctx.fillStyle='#43308f'; ctx.fill(); ctx.restore();
       ctx.lineCap='round'; ctx.lineJoin='round';
-      ctx.beginPath(); (P.other||[]).forEach(l=>trace(l)); ctx.strokeStyle='#7461b8'; ctx.lineWidth=1; ctx.stroke();
-      [[3,'#b3a2e6',1.3],[2,'#d3c7f5',1.9],[1,'#fdf3ff',2.8]].forEach(k=>{ctx.beginPath(); P.roads.forEach(r=>{if(r.t===k[0])r.p.forEach(l=>trace(l))}); ctx.strokeStyle=k[1]; ctx.lineWidth=k[2]; ctx.stroke()});
+      ctx.beginPath(); (P.other||[]).forEach(l=>trace(l)); ctx.strokeStyle='#8f7dd0'; ctx.lineWidth=1.3; ctx.stroke();
+      [[3,'#e3dafa',2],[2,'#f1ebff',2.4],[1,'#ffffff',3.2]].forEach(k=>{ctx.beginPath(); P.roads.forEach(r=>{if(r.t===k[0])r.p.forEach(l=>trace(l))}); ctx.strokeStyle=k[1]; ctx.lineWidth=k[2]; ctx.stroke()});
       if(G&&G.show&&G.show.pt){const q=px(G.show.p[0][0],G.show.p[0][1]); ctx.beginPath(); ctx.arc(q[0],q[1],15,0,6.2832); ctx.fillStyle='rgba(42,240,217,.3)'; ctx.fill(); ctx.strokeStyle='#2af0d9'; ctx.lineWidth=3.5; ctx.stroke()}
       else if(G&&G.show){const r=G.show; ctx.beginPath(); r.p.forEach(l=>trace(l)); ctx.strokeStyle='rgba(42,240,217,.35)'; ctx.lineWidth=11; ctx.stroke(); ctx.strokeStyle='#2af0d9'; ctx.lineWidth=4.5; ctx.stroke()}
       if(G&&G.tap){const t=px(G.tap[0],G.tap[1]); if(G.near){const q=px(G.near[0],G.near[1]); ctx.beginPath(); ctx.setLineDash([5,5]); ctx.moveTo(t[0],t[1]); ctx.lineTo(q[0],q[1]); ctx.strokeStyle='#ff8fc0'; ctx.lineWidth=2; ctx.stroke(); ctx.setLineDash([])}

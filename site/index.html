@@ -589,7 +589,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
 // one note every two minutes, five a day, and three error reports a day.
 (function(){
   let FB={}; try{FB=JSON.parse(document.getElementById('feedback-data').textContent)||{}}catch(e){}
-  const U=FB.url, BUILD='2.16 2026-11-29 23:20', DAY=86400000;
+  const U=FB.url, BUILD='2.18 2026-11-29 23:28', DAY=86400000;
   const get=()=>{try{return JSON.parse(localStorage.getItem('hub-bug')||'{}')||{}}catch(e){return {}}};
   const put=s=>{try{localStorage.setItem('hub-bug',JSON.stringify(s))}catch(e){}};
   let last='';
@@ -622,6 +622,52 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
     sb.disabled=true; sb.textContent='Sending...';
     send('user',msg,document.getElementById('bugc').value.trim()).then(()=>{s.u.push(now);put(s);t.value='';n.textContent='Sent. Thank you.';setTimeout(shut,1500)},()=>{n.textContent='That did not send. Check your signal and try again.'}).then(()=>{sb.disabled=false;sb.textContent='Send'});
   });
+})();
+</script>
+<script type="application/json" id="analytics-data">{}</script>
+<script>
+// Usage counts for the website, through GoatCounter (no cookies, nothing that names a person). Off unless
+// events/data/analytics.json holds the site code. Depends on: analytics-data above, the tab bar (.tabbar), the
+// home tiles and brief (#thome, .ttiles), the Explore kind buttons (data-k inside #explore), the header buttons
+// (hshare, hfind, hbug), the whole Hub search (#hs, #hsr) and window.hubUsed, which the main script calls for
+// every page, sport and place opened. Only the github.io website counts. A phone opened once with ?notrack=1
+// is left out from then on (key hub-notrack). This block never stops the page: every step is guarded.
+(function(){
+  let A={}; try{A=JSON.parse(document.getElementById('analytics-data').textContent)||{}}catch(e){}
+  const code=A.goatcounter; if(!code)return;
+  if(!location.hostname.endsWith('github.io'))return;
+  let QS=null; try{QS=new URLSearchParams(location.search)}catch(e){}
+  try{const q=QS&&QS.get('notrack'); if(q==='1')localStorage.setItem('hub-notrack','1'); if(q==='0')localStorage.removeItem('hub-notrack'); if(localStorage.getItem('hub-notrack')==='1')return}catch(e){}
+  const END='https://'+code+'.goatcounter.com/count', MAX=150;
+  window.goatcounter={no_onload:true,endpoint:END};
+  const queue=[]; let ready=false, sent=0;
+  const clean=t=>String(t==null?'':t).toLowerCase().replace(/[^a-z0-9:_ -]+/g,' ').replace(/ +/g,' ').trim().slice(0,60);
+  const flush=()=>{while(queue.length){const x=queue.shift(); try{window.goatcounter.count(x)}catch(e){}}};
+  const hit=(path,title,isEvent)=>{if(sent>=MAX)return; sent+=1; queue.push({path:path,title:String(title||path).slice(0,80),event:!!isEvent}); if(ready)flush()};
+  const ev=(group,id,title)=>{id=clean(id); if(id)hit(group+'/'+id,title||(group+': '+id),true)};
+  window.hubCount=ev;
+  const s=document.createElement('script'); s.async=true; s.src='https://gc.zgo.at/count.js'; s.setAttribute('data-goatcounter',END);
+  s.onload=()=>{ready=true;flush()}; document.head.appendChild(s);
+  // one visit, how the Hub was opened and where it landed
+  let mode='browser'; try{if(matchMedia('(display-mode: standalone)').matches)mode='installed'}catch(e){}
+  const land=QS&&QS.get('place')?'shared place':QS&&QS.get('event')?'shared event':(location.hash.slice(1,30)||'today');
+  hit('/hub','Bermuda Hub',false); ev('open',mode); ev('land',land);
+  // pages, sports and places: the main script already reports each one to window.hubUsed
+  window.addEventListener('load',()=>{const orig=window.hubUsed; if(typeof orig!=='function')return;
+    window.hubUsed=function(k,id,label){try{if(id&&id!=='today')ev(k,id,label?k+': '+label:'')}catch(e){} return orig.apply(this,arguments)}});
+  document.addEventListener('click',e=>{try{const t=e.target; if(!t||!t.closest)return; let b;
+    if((b=t.closest('.tabbar button[data-g]')))ev('tab',b.dataset.g);
+    else if((b=t.closest('.ttiles button[data-to]')))ev('tile',String(b.dataset.to).split(':').pop(),'tile: '+b.textContent);
+    else if((b=t.closest('#thome button[data-to]')))ev('brief',String(b.dataset.to).split(':').pop());
+    else if((b=t.closest('#explore button[data-k]')))ev('kind',b.dataset.k);
+    else if(t.closest('#hshare'))ev('header','share');
+    else if(t.closest('#hfind'))ev('header','search');
+    else if(t.closest('#hbug'))ev('header','report');
+  }catch(x){}},true);
+  // a whole Hub search that found nothing, counted once the typing has stopped for two seconds
+  let wait=0;
+  document.addEventListener('input',e=>{try{const i=e.target; if(!i||!i.closest||!i.closest('#hs'))return; clearTimeout(wait);
+    wait=setTimeout(()=>{try{const q=clean(i.value), n=document.querySelector('#hsr .hsnote'); if(q.length>=3&&n&&n.textContent.indexOf('Nothing in the Hub')===0)ev('search none',q,'no result: '+q)}catch(x){}},2000)}catch(x){}},true);
 })();
 </script>
 <script>
@@ -2668,8 +2714,8 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
       ctx.beginPath(); P.land.forEach(l=>trace(l,true)); ctx.fillStyle='#2a1a5e'; ctx.fill();
       ctx.save(); ctx.beginPath(); P.edge.forEach(l=>trace(l,true)); ctx.clip(); ctx.beginPath(); P.land.forEach(l=>trace(l,true)); ctx.fillStyle='#43308f'; ctx.fill(); ctx.restore();
       ctx.lineCap='round'; ctx.lineJoin='round';
-      ctx.beginPath(); (P.other||[]).forEach(l=>trace(l)); ctx.strokeStyle='#7461b8'; ctx.lineWidth=1; ctx.stroke();
-      [[3,'#b3a2e6',1.3],[2,'#d3c7f5',1.9],[1,'#fdf3ff',2.8]].forEach(k=>{ctx.beginPath(); P.roads.forEach(r=>{if(r.t===k[0])r.p.forEach(l=>trace(l))}); ctx.strokeStyle=k[1]; ctx.lineWidth=k[2]; ctx.stroke()});
+      ctx.beginPath(); (P.other||[]).forEach(l=>trace(l)); ctx.strokeStyle='#8f7dd0'; ctx.lineWidth=1.3; ctx.stroke();
+      [[3,'#e3dafa',2],[2,'#f1ebff',2.4],[1,'#ffffff',3.2]].forEach(k=>{ctx.beginPath(); P.roads.forEach(r=>{if(r.t===k[0])r.p.forEach(l=>trace(l))}); ctx.strokeStyle=k[1]; ctx.lineWidth=k[2]; ctx.stroke()});
       if(G&&G.show&&G.show.pt){const q=px(G.show.p[0][0],G.show.p[0][1]); ctx.beginPath(); ctx.arc(q[0],q[1],15,0,6.2832); ctx.fillStyle='rgba(42,240,217,.3)'; ctx.fill(); ctx.strokeStyle='#2af0d9'; ctx.lineWidth=3.5; ctx.stroke()}
       else if(G&&G.show){const r=G.show; ctx.beginPath(); r.p.forEach(l=>trace(l)); ctx.strokeStyle='rgba(42,240,217,.35)'; ctx.lineWidth=11; ctx.stroke(); ctx.strokeStyle='#2af0d9'; ctx.lineWidth=4.5; ctx.stroke()}
       if(G&&G.tap){const t=px(G.tap[0],G.tap[1]); if(G.near){const q=px(G.near[0],G.near[1]); ctx.beginPath(); ctx.setLineDash([5,5]); ctx.moveTo(t[0],t[1]); ctx.lineTo(q[0],q[1]); ctx.strokeStyle='#ff8fc0'; ctx.lineWidth=2; ctx.stroke(); ctx.setLineDash([])}

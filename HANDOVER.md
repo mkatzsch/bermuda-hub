@@ -276,6 +276,16 @@ Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
       (10 per cent off basket items, gov.bm 3 Dec 2025) ran to 31 July 2026, so it is not listed. Needs from
       Matt: the store's web address, or photos of its flyer or shelf specials. Fallback stands: a store
       button with the two locations and no weekly prices.
+    - 11:20pm: Matt asked why he could not see the game on his phone, so it was SWITCHED ON for everyone:
+      "checked": true in streets.json, build_now.bat, "hub done", and the page on GitHub (build 2.16 23:20)
+      carries "checked": true. Earlier lines here that say it is hidden are out of date.
+    - The English Market on Facebook (read in the built in browser, where Matt is signed in): page
+      facebook.com/p/The-English-Market-100063999524024/. Hamilton, 55 Front Street, Mon to Fri 7am to 8pm,
+      Sat and Sun 8am to 7pm, (441) 249-3000. St George's, 2 Rose Hill at the Esso station, same hours,
+      441 297 1622. Now partnered with Sainsbury's. Posts are mostly restock notices: of eight read, none
+      carried a price, and one older post did (local corn $11.99 a bag). Its website theenglishmarket.com does
+      not load (its security certificate is for a different address). So: enough for a store button with
+      locations, hours and what it stocks, not for weekly prices.
     - A check in this chat was set for 6:45am on 30 Nov to look at the 6am run.
 
 ## Totals (live since the 5:19pm build)
