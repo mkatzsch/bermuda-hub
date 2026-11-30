@@ -1,4 +1,4 @@
-# Bermuda Hub handover, Tuesday 24 November 2026 (updated in the evening sessions, see items 9 and 11)
+# Bermuda Hub handover, Tuesday 24 November 2026 (updated since: see the numbered items, latest is 28, Sunday 29 November)
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
 
@@ -155,6 +155,90 @@ Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
       card, with a stand in for the share sheet. No page errors. NOT tested: a real build, the redirect
       from a share page on GitHub Pages, the real share sheet on a phone, and the preview in WhatsApp.
     - Not done yet: Share on deals, story walks and Sports.
+22. Thursday 26 Nov, 4:57pm: Matt ran build_now.bat. run.py 2.10 built, share pages written (298 places, 948
+    events), pushed, "hub done". So 2.8, 2.9 and 2.10 are live. Matt has not yet reported trying Share on
+    his phone. The 6am run did not happen on Thursday (laptop not awake). A catch up run started at 4:34pm
+    when he opened it and was stopped 17 seconds in (run_output.txt ends ^C), probably the window was closed.
+    Matt then ticked "Wake the computer to run this task" on the Bermuda Hub scheduled task. "Run task as
+    soon as possible after a scheduled start is missed" was already ticked. Still for Matt: Allow wake
+    timers in the Windows power plan. Check Friday's log for a 6am run.
+    Remote control note: Task Scheduler runs with administrator rights and ignores clicks from the session.
+23. run.py 2.11 and planner template 1.4, SAVED, NOT BUILT. Share opens the Hub's own menu first: WhatsApp,
+    Text message, Copy link, More (the phone's share sheet). Matt found WhatsApp buried in the phone's list.
+    Places, events and the header Share button all use it (window.hubShare). Tested on a patched copy of the
+    4:57pm build with stand ins: the menu opens, WhatsApp builds a wa.me link with the text and address, the
+    event card closes before the menu shows. NOT tested on a phone: whether wa.me opens the WhatsApp app and
+    whether the sms: link fills in the message on iPhone and Android.
+24. run.py 2.12, SAVED, NOT BUILT. New app icon, picked by Matt after several rounds (he found a Santa hat
+    version corny): the striped sunset with a palm in silhouette. Two pictures, 1024 pixels square, in the
+    new icons folder: icon.png (plain) and icon-lights.png (lights up the palm trunk). The build makes
+    icon-512, icon-192 and apple-touch-icon from icon-lights.png while a "lights" occasion in seasons.json
+    is on, otherwise from icon.png. Matt was asked seasonal or all year and did not answer: seasonal was
+    chosen. Tested by running the icon step with today's seasons.json: the lights version came out at all
+    three sizes. A phone that already has the Hub on its home screen keeps its old icon until the Hub is
+    removed and added again. The drawings were made as SVG in the chat session and are not kept as source.
+25. run.py 2.13, SAVED, NOT BUILT. Open late is its own card over the page (Matt did not like the tile
+    scrolling him down the Today tab, and asked for subcategories). Buttons at the top: Open now, Pharmacies,
+    Urgent care, Emergency. It opens on Open now. The old card is gone from "More for today". It reuses the
+    timeline's pop up (tldlg) and opens with window.hubHelp(). Tested on a patched copy of the 5:45pm build
+    at phone size: the tile opens the card without scrolling, each button lists the right places, and the
+    timeline still opens in the same pop up. The data has only health places (9 pharmacies, urgent care and
+    the Emergency Department). Matt was asked whether Open late should also cover late food, gas stations
+    and shops, which would need new data.
+    Rule to keep: nothing on the home screen should scroll you down the page. A tile opens a tab or a card.
+26. run.py 2.14 and events/data/island.json, SAVED, NOT BUILT. Open late now covers food, gas and groceries
+    (Matt said to dive into it). 24 places added to help.places with kinds food (7), gas (8) and grocery (9),
+    each with its source in "src". Buttons: Open now, Food, Gas, Groceries, Pharmacies, Urgent care,
+    Emergency. Hours past midnight work (closing at or before opening means the next morning, 00:00 is
+    midnight). Open now lists who stays open longest first and names the kind on each line.
+    Tested on a patched copy of the build with the clock set to Thursday 6pm, Saturday 2:30am and Sunday
+    11am Bermuda time: the lists and closing times came out right, no page errors.
+    WEAK POINTS, tell Matt again if he asks: every hour came from directory listings (mostly
+    gotobermuda.com and bermuda.com) and old holiday notices, none confirmed with the business. Known
+    doubts: Esso City (24 hours in several lists, 6am to 3am in a 2023 list, the shorter one is used and it
+    has no street address), MarketPlace Shelly Bay and Heron Bay (10pm or 9pm), Collector's Hill Esso (10pm
+    or 11pm), Bermuda Bistro (bar hours, food to midnight). Not included because hours were not found:
+    MarketPlace Victoria Street, Supermart, Miles, Maximart, Docksider, KFC, the other gas stations.
+    Public holidays are not allowed for: the card only warns.
+27. run.py 2.15 and island.json, SAVED, NOT BUILT. Matt confirmed Esso City is open 24 hours (now "always").
+    He is not sure about the MarketPlace closing times, so those stay as listed with their note. He named
+    "Jorge's" as a late food truck: taken to be Jor-Jay's Takeout in the Front Street parking lot (listed
+    as open until 4am at weekends). Its hours were not found, so it is listed with a "say" line and never
+    shows under Open now. Matt was asked to confirm the name and the hours.
+
+28. Sunday 29 Nov, late evening (phone session, laptop linked but its screen was locked). run.py 2.16, streets.py 1.0
+    and streets_mine.bat, SAVED, NOT BUILT, NOT YET RUN.
+    - Street game (Matt's idea, 29 Nov): card td-street under the Daily quiz on Today, kept in view (KEEP list).
+      One parish a day (nine, west to east, counted from 1 Jan 2026 like the quiz), five streets, tap the map
+      with no names, up to 100 points a street by distance, score squares, Share through window.hubShare, and
+      practice rounds that bring back missed streets. It opens full screen in dialog stdlg with the usual Close.
+      Kept on the phone under hub-street.
+    - The map: streets.py asks OpenStreetMap (Overpass) for roads, parish boundaries and coastline and writes
+      events/data/streets.json. run.py calls it when that file is missing or 90 days old (or --streets), so the
+      next 6am run or build_now.bat fetches it. The build writes site/streets/<parish>.json and copies them to
+      docs/streets. The game loads the day's file when Today opens and stays hidden if it cannot.
+    - NOT TESTED ON REAL MAP DATA. This session could not reach Overpass and could not run anything on the
+      laptop. The game was played end to end at phone size on a patched copy of the page with a made up map:
+      no page errors. Unknown until the first real run: whether the nine parish boundaries are found by name
+      (streets.py refuses to write the file if fewer than nine come out, and lists what it found in
+      run_output.txt or streets_mine_output.log), whether the coastline joins up, how small lanes look.
+    - For that reason the card is hidden from everyone until streets.json says "checked": true. To look at it
+      first, add ?streets=1 to the address. When the map has been looked at, set "checked": true by hand in
+      events/data/streets.json and build. A later run of streets.py keeps the value.
+    - Coast names (Matt's idea after seeing a chartplotter, 29 Nov): streets.py also collects every named bay,
+      point, island, rock, reef and beach from OpenStreetMap, one position each ("coast" in streets.json, whole
+      island at the top and those in view inside each parish). The game offers a "Coast names" round after a
+      round when the parish view has five or more. How many names Bermuda really has is unknown until the
+      first run: the log line "coast names: N" says. Matt wants to see the list. Ideas agreed in principle,
+      not built: coast names on the Ocean map, name stories in Explore. A second source to try if the list is
+      thin: the US GEOnet Names Server country file for Bermuda (free, positions approximate).
+    - Not built: zooming the map, the artifact copy (it cannot load the parish files, so the card stays hidden
+      there), a count of plays.
+    - FOUND: no build has reached GitHub since Thursday 26 Nov 4:57pm. Every run since 5:58pm that day logged
+      "commit failed ... .git/index.lock: File exists" (a git stopped part way left the lock behind). The
+      website has been showing run.py 2.10 while the laptop built 2.11 to 2.15 every morning. run.py 2.16
+      removes a lock older than 15 minutes before the commit, so the next build should push everything.
+      Check log.txt for "github: pushed build" after it.
 
 ## Totals (live since the 5:19pm build)
 

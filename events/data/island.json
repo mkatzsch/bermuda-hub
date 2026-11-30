@@ -1,7 +1,7 @@
 {
  "asof": "2026-11-23",
  "review_after": "2026-12-28",
- "how": "Kept by hand. Trash zones, rules and drop off sites from the Ministry of Public Works 2026 Garbage and Recycling Calendar (gov.bm). Recycling is every second week: the anchor dates here are 12 November 2026 (west) and 13 November 2026 (east), which the Government's Remembrance Day notice named as a recycling week, and they agree with the 28 and 29 May dates in its Bermuda Day notice. Public holidays from Official Gazette notice GN0334/2024. When the 2027 waste calendar is published: check the zones, set new anchor dates, move valid_to to the end of 2027 and move review_after on. Help (added 24 Nov 2026): pharmacy hours from phoenixstores.com and peoples.bm, urgent care and emergency details from bermudahospitals.bm. Hours are keyed by weekday number, 0 for Sunday. School (added 24 Nov 2026): Government school dates from the Ministry of Education Parents and Guardians Academic Calendar 2026 to 2027 (moed.bm). Add the 2027 to 2028 calendar when it is published.",
+ "how": "Kept by hand. Trash zones, rules and drop off sites from the Ministry of Public Works 2026 Garbage and Recycling Calendar (gov.bm). Recycling is every second week: the anchor dates here are 12 November 2026 (west) and 13 November 2026 (east), which the Government's Remembrance Day notice named as a recycling week, and they agree with the 28 and 29 May dates in its Bermuda Day notice. Public holidays from Official Gazette notice GN0334/2024. When the 2027 waste calendar is published: check the zones, set new anchor dates, move valid_to to the end of 2027 and move review_after on. Help (added 24 Nov 2026): pharmacy hours from phoenixstores.com and peoples.bm, urgent care and emergency details from bermudahospitals.bm. Hours are keyed by weekday number, 0 for Sunday. School (added 24 Nov 2026): Government school dates from the Ministry of Education Parents and Guardians Academic Calendar 2026 to 2027 (moed.bm). Add the 2027 to 2028 calendar when it is published. Open late, food, gas and groceries (added 26 Nov 2026): hours from gotobermuda.com listings, bermuda.com listings, bermudayp.com, bermuda-attractions.com, Frommer's, Fodor's and Royal Gazette and Bernews holiday lists; each place carries its source in src. A closing time at or before the opening time means it closes the next morning, and 00:00 means midnight. None of these were confirmed with the business. A place with say and no hours shows that line and is never counted as open now (used where the hours could not be found).",
  "trash": {
   "zones": [
    {
@@ -456,8 +456,842 @@
      ]
     },
     "where": "31 Victoria Street, Hamilton"
+   },
+   {
+    "name": "Ice Queen",
+    "kind": "food",
+    "hours": {
+     "1": [
+      "10:00",
+      "05:00"
+     ],
+     "2": [
+      "10:00",
+      "05:00"
+     ],
+     "3": [
+      "10:00",
+      "05:00"
+     ],
+     "4": [
+      "10:00",
+      "05:00"
+     ],
+     "5": [
+      "10:00",
+      "05:00"
+     ],
+     "6": [
+      "10:00",
+      "05:00"
+     ],
+     "0": [
+      "10:00",
+      "05:00"
+     ]
+    },
+    "where": "Rural Hill Plaza, 130 South Road, Paget",
+    "phone": "236-3136",
+    "note": "Takeaway. Cash only",
+    "src": "gotobermuda.com listing and Frommer's"
+   },
+   {
+    "name": "Mr. Chicken",
+    "kind": "food",
+    "hours": {
+     "1": [
+      "11:00",
+      "22:00"
+     ],
+     "2": [
+      "11:00",
+      "22:00"
+     ],
+     "3": [
+      "11:00",
+      "22:00"
+     ],
+     "4": [
+      "11:00",
+      "22:00"
+     ],
+     "5": [
+      "11:00",
+      "04:00"
+     ],
+     "6": [
+      "11:00",
+      "04:00"
+     ],
+     "0": [
+      "08:00",
+      "19:00"
+     ]
+    },
+    "where": "27 Queen Street, Hamilton",
+    "note": "Takeaway. Open to 4am on Friday and Saturday nights",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "Bermuda Bistro at the Beach",
+    "kind": "food",
+    "hours": {
+     "1": [
+      "12:00",
+      "03:00"
+     ],
+     "2": [
+      "12:00",
+      "03:00"
+     ],
+     "3": [
+      "12:00",
+      "03:00"
+     ],
+     "4": [
+      "12:00",
+      "03:00"
+     ],
+     "5": [
+      "11:00",
+      "03:00"
+     ],
+     "6": [
+      "09:00",
+      "03:00"
+     ],
+     "0": [
+      "09:00",
+      "03:00"
+     ]
+    },
+    "where": "103 Front Street, Hamilton",
+    "note": "These are bar hours. Pub food is listed until midnight",
+    "src": "gotobermuda.com listing and OpenTable"
+   },
+   {
+    "name": "Flanagan's Irish Pub",
+    "kind": "food",
+    "hours": {
+     "1": [
+      "11:00",
+      "23:00"
+     ],
+     "2": [
+      "11:00",
+      "23:00"
+     ],
+     "3": [
+      "11:00",
+      "23:00"
+     ],
+     "4": [
+      "11:00",
+      "23:00"
+     ],
+     "5": [
+      "09:00",
+      "00:00"
+     ],
+     "6": [
+      "09:00",
+      "00:00"
+     ],
+     "0": [
+      "09:00",
+      "23:00"
+     ]
+    },
+    "where": "69 Front Street, Hamilton",
+    "note": "Late snack menu until 11pm",
+    "src": "gotobermuda.com listing and Fodor's"
+   },
+   {
+    "name": "Four Star Pizza, Hamilton",
+    "kind": "food",
+    "hours": {
+     "1": [
+      "11:00",
+      "22:00"
+     ],
+     "2": [
+      "11:00",
+      "22:00"
+     ],
+     "3": [
+      "11:00",
+      "22:00"
+     ],
+     "4": [
+      "11:00",
+      "22:00"
+     ],
+     "5": [
+      "11:00",
+      "23:00"
+     ],
+     "6": [
+      "11:00",
+      "22:00"
+     ],
+     "0": [
+      "12:00",
+      "22:00"
+     ]
+    },
+    "where": "10 Angle Street, Hamilton",
+    "phone": "295-5555",
+    "note": "Takeaway and delivery",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "Four Star Pizza, Flatts",
+    "kind": "food",
+    "hours": {
+     "1": [
+      "11:00",
+      "22:00"
+     ],
+     "2": [
+      "11:00",
+      "22:00"
+     ],
+     "3": [
+      "11:00",
+      "22:00"
+     ],
+     "4": [
+      "11:00",
+      "22:00"
+     ],
+     "5": [
+      "11:00",
+      "23:00"
+     ],
+     "6": [
+      "11:00",
+      "22:00"
+     ],
+     "0": [
+      "12:00",
+      "22:00"
+     ]
+    },
+    "where": "6 North Shore Road, Flatts",
+    "phone": "292-9111",
+    "note": "Takeaway and delivery",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "Pizza House, Heron Bay",
+    "kind": "food",
+    "hours": {
+     "1": [
+      "11:00",
+      "22:00"
+     ],
+     "2": [
+      "11:00",
+      "22:00"
+     ],
+     "3": [
+      "11:00",
+      "22:00"
+     ],
+     "4": [
+      "11:00",
+      "22:00"
+     ],
+     "5": [
+      "11:00",
+      "22:00"
+     ],
+     "6": [
+      "11:00",
+      "22:00"
+     ],
+     "0": [
+      "13:00",
+      "18:00"
+     ]
+    },
+    "where": "Heron Bay Plaza, 227 Middle Road, Southampton",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "Jor-Jay's Takeout (food truck)",
+    "kind": "food",
+    "say": "Hours not confirmed. Listed as open until 4am at weekends",
+    "where": "Front Street parking lot, Hamilton",
+    "note": "Fish sandwiches, burgers and fish cakes",
+    "src": "gotobermuda.com food truck list and bermuda-attractions.com"
+   },
+   {
+    "name": "RUBiS Warwick Gas",
+    "kind": "gas",
+    "always": true,
+    "where": "76 South Road, Warwick",
+    "note": "Fuel at the pump with a card, 24 hours. The shop keeps shorter hours",
+    "src": "bermudayp.com listing"
+   },
+   {
+    "name": "Esso City Tigermarket",
+    "kind": "gas",
+    "where": "Hamilton",
+    "phone": "295-3776",
+    "note": "Open 24 hours, confirmed locally in November 2026",
+    "src": "Royal Gazette holiday lists, confirmed locally",
+    "always": true
+   },
+   {
+    "name": "Collector's Hill Esso Tigermarket",
+    "kind": "gas",
+    "hours": {
+     "1": [
+      "06:00",
+      "22:00"
+     ],
+     "2": [
+      "06:00",
+      "22:00"
+     ],
+     "3": [
+      "06:00",
+      "22:00"
+     ],
+     "4": [
+      "06:00",
+      "22:00"
+     ],
+     "5": [
+      "06:00",
+      "22:00"
+     ],
+     "6": [
+      "06:00",
+      "22:00"
+     ],
+     "0": [
+      "06:00",
+      "22:00"
+     ]
+    },
+    "where": "Collector's Hill, Smith's",
+    "phone": "236-6574",
+    "note": "Some lists give 11pm",
+    "src": "Royal Gazette and Bernews holiday lists"
+   },
+   {
+    "name": "Crawl Hill Esso Tigermarket",
+    "kind": "gas",
+    "hours": {
+     "1": [
+      "06:00",
+      "22:00"
+     ],
+     "2": [
+      "06:00",
+      "22:00"
+     ],
+     "3": [
+      "06:00",
+      "22:00"
+     ],
+     "4": [
+      "06:00",
+      "22:00"
+     ],
+     "5": [
+      "06:00",
+      "22:00"
+     ],
+     "6": [
+      "06:00",
+      "22:00"
+     ],
+     "0": [
+      "06:00",
+      "22:00"
+     ]
+    },
+    "where": "Crawl Hill, Hamilton Parish",
+    "phone": "293-6491",
+    "src": "bermuda.com listing"
+   },
+   {
+    "name": "Warwick Esso Tigermarket",
+    "kind": "gas",
+    "hours": {
+     "1": [
+      "06:00",
+      "22:00"
+     ],
+     "2": [
+      "06:00",
+      "22:00"
+     ],
+     "3": [
+      "06:00",
+      "22:00"
+     ],
+     "4": [
+      "06:00",
+      "22:00"
+     ],
+     "5": [
+      "06:00",
+      "22:00"
+     ],
+     "6": [
+      "06:00",
+      "22:00"
+     ],
+     "0": [
+      "06:00",
+      "22:00"
+     ]
+    },
+    "where": "Warwick",
+    "phone": "236-2595",
+    "src": "Royal Gazette holiday lists"
+   },
+   {
+    "name": "Terceira's Port Royal Esso",
+    "kind": "gas",
+    "hours": {
+     "1": [
+      "06:00",
+      "22:00"
+     ],
+     "2": [
+      "06:00",
+      "22:00"
+     ],
+     "3": [
+      "06:00",
+      "22:00"
+     ],
+     "4": [
+      "06:00",
+      "22:00"
+     ],
+     "5": [
+      "06:00",
+      "22:00"
+     ],
+     "6": [
+      "06:00",
+      "22:00"
+     ],
+     "0": [
+      "06:00",
+      "22:00"
+     ]
+    },
+    "where": "Port Royal, Southampton",
+    "phone": "234-0090",
+    "src": "bermuda.com listing"
+   },
+   {
+    "name": "Sandys Esso",
+    "kind": "gas",
+    "hours": {
+     "1": [
+      "06:30",
+      "20:00"
+     ],
+     "2": [
+      "06:30",
+      "20:00"
+     ],
+     "3": [
+      "06:30",
+      "20:00"
+     ],
+     "4": [
+      "06:30",
+      "20:00"
+     ],
+     "5": [
+      "06:30",
+      "20:00"
+     ],
+     "6": [
+      "06:30",
+      "20:00"
+     ],
+     "0": [
+      "08:00",
+      "17:00"
+     ]
+    },
+    "where": "Sandys",
+    "phone": "234-1542",
+    "src": "bermuda.com listing"
+   },
+   {
+    "name": "St George's Esso",
+    "kind": "gas",
+    "hours": {
+     "1": [
+      "07:00",
+      "19:00"
+     ],
+     "2": [
+      "07:00",
+      "19:00"
+     ],
+     "3": [
+      "07:00",
+      "19:00"
+     ],
+     "4": [
+      "07:00",
+      "19:00"
+     ],
+     "5": [
+      "07:00",
+      "19:00"
+     ],
+     "6": [
+      "07:00",
+      "19:00"
+     ]
+    },
+    "where": "St George's",
+    "phone": "297-1622",
+    "note": "Closed on Sundays",
+    "src": "bermuda.com listing"
+   },
+   {
+    "name": "Arnold's Family Market",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "06:30",
+      "00:00"
+     ],
+     "2": [
+      "06:30",
+      "00:00"
+     ],
+     "3": [
+      "06:30",
+      "00:00"
+     ],
+     "4": [
+      "06:30",
+      "00:00"
+     ],
+     "5": [
+      "06:30",
+      "00:00"
+     ],
+     "6": [
+      "06:30",
+      "00:00"
+     ],
+     "0": [
+      "06:30",
+      "00:00"
+     ]
+    },
+    "where": "St John's Road, Pembroke",
+    "note": "The latest grocery on the list: open to midnight",
+    "src": "bermuda.com listing"
+   },
+   {
+    "name": "MarketPlace, Shelly Bay",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "07:00",
+      "22:00"
+     ],
+     "2": [
+      "07:00",
+      "22:00"
+     ],
+     "3": [
+      "07:00",
+      "22:00"
+     ],
+     "4": [
+      "07:00",
+      "22:00"
+     ],
+     "5": [
+      "07:00",
+      "22:00"
+     ],
+     "6": [
+      "07:00",
+      "22:00"
+     ],
+     "0": [
+      "09:00",
+      "19:00"
+     ]
+    },
+    "where": "110 North Shore Road, Hamilton Parish",
+    "phone": "293-0966",
+    "note": "Another directory says 9pm",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "MarketPlace, Heron Bay",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "07:00",
+      "22:00"
+     ],
+     "2": [
+      "07:00",
+      "22:00"
+     ],
+     "3": [
+      "07:00",
+      "22:00"
+     ],
+     "4": [
+      "07:00",
+      "22:00"
+     ],
+     "5": [
+      "07:00",
+      "22:00"
+     ],
+     "6": [
+      "07:00",
+      "22:00"
+     ],
+     "0": [
+      "09:00",
+      "19:00"
+     ]
+    },
+    "where": "227 Middle Road, Southampton",
+    "phone": "238-1993",
+    "note": "Another directory says 9pm",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "MarketPlace, Somerset",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "07:00",
+      "22:00"
+     ],
+     "2": [
+      "07:00",
+      "22:00"
+     ],
+     "3": [
+      "07:00",
+      "22:00"
+     ],
+     "4": [
+      "07:00",
+      "22:00"
+     ],
+     "5": [
+      "07:00",
+      "22:00"
+     ],
+     "6": [
+      "07:00",
+      "22:00"
+     ],
+     "0": [
+      "09:00",
+      "19:00"
+     ]
+    },
+    "where": "48 Somerset Road, Sandys",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "Somers Supermart",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "08:00",
+      "21:30"
+     ],
+     "2": [
+      "08:00",
+      "21:30"
+     ],
+     "3": [
+      "08:00",
+      "21:30"
+     ],
+     "4": [
+      "08:00",
+      "21:30"
+     ],
+     "5": [
+      "08:00",
+      "21:30"
+     ],
+     "6": [
+      "08:00",
+      "21:30"
+     ],
+     "0": [
+      "09:00",
+      "20:00"
+     ]
+    },
+    "where": "8 Duke of York Street, St George's",
+    "phone": "297-0746",
+    "src": "bermuda-attractions.com"
+   },
+   {
+    "name": "MarketPlace, Hamilton",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "07:00",
+      "21:00"
+     ],
+     "2": [
+      "07:00",
+      "21:00"
+     ],
+     "3": [
+      "07:00",
+      "21:00"
+     ],
+     "4": [
+      "07:00",
+      "21:00"
+     ],
+     "5": [
+      "07:00",
+      "21:00"
+     ],
+     "6": [
+      "07:00",
+      "21:00"
+     ],
+     "0": [
+      "09:00",
+      "19:00"
+     ]
+    },
+    "where": "42 Church Street, Hamilton",
+    "phone": "295-6006",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "MarketPlace, Smith's",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "07:00",
+      "21:00"
+     ],
+     "2": [
+      "07:00",
+      "21:00"
+     ],
+     "3": [
+      "07:00",
+      "21:00"
+     ],
+     "4": [
+      "07:00",
+      "21:00"
+     ],
+     "5": [
+      "07:00",
+      "21:00"
+     ],
+     "6": [
+      "07:00",
+      "21:00"
+     ],
+     "0": [
+      "09:00",
+      "19:00"
+     ]
+    },
+    "where": "6 South Road, Smith's",
+    "src": "gotobermuda.com listing"
+   },
+   {
+    "name": "Lindo's Family Foods, Warwick",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "08:00",
+      "19:00"
+     ],
+     "2": [
+      "08:00",
+      "19:00"
+     ],
+     "3": [
+      "08:00",
+      "20:00"
+     ],
+     "4": [
+      "08:00",
+      "19:00"
+     ],
+     "5": [
+      "08:00",
+      "20:00"
+     ],
+     "6": [
+      "08:00",
+      "20:00"
+     ]
+    },
+    "where": "128 Middle Road, Warwick",
+    "phone": "236-1344",
+    "note": "Closed on Sundays",
+    "src": "bermuda-attractions.com and Expat Focus"
+   },
+   {
+    "name": "Lindo's Market, Devonshire",
+    "kind": "grocery",
+    "hours": {
+     "1": [
+      "08:00",
+      "19:00"
+     ],
+     "2": [
+      "08:00",
+      "19:00"
+     ],
+     "3": [
+      "08:00",
+      "20:00"
+     ],
+     "4": [
+      "08:00",
+      "19:00"
+     ],
+     "5": [
+      "08:00",
+      "20:00"
+     ],
+     "6": [
+      "08:00",
+      "20:00"
+     ]
+    },
+    "where": "4 Watlington Road, Devonshire",
+    "phone": "236-5623",
+    "note": "Closed on Sundays",
+    "src": "bermuda-attractions.com and Expat Focus"
    }
-  ]
+  ],
+  "late_note": "Food, gas and grocery hours come from directory listings and holiday notices, checked on 26 November 2026. They have not been confirmed with each business, and public holidays differ. Call before a late trip."
  },
  "school": {
   "note": "Government school dates from the Ministry of Education. Private schools differ: Warwick Academy and BHS take their spring half term from 8 to 12 February 2027.",

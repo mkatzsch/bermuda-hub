@@ -1,10 +1,15 @@
 {
  "v": 2,
- "read": "2026-11-26",
+ "read": "2026-11-29",
  "feed": "https://bios.asu.edu/taxonomy/term/26/feed",
  "events_page": "https://bios.asu.edu/about/events",
  "events": false,
  "items": [
+  {
+   "title": "See what one person can do: Remembering Dr. David Wingate",
+   "date": "2026-11-26",
+   "link": "https://bios.asu.edu/currents/remembering-dr-david-wingate"
+  },
   {
    "title": "From the Sahara to the Deep Sea: Exploring New Connections Between Iron and Carbon",
    "date": "2026-11-23",
@@ -49,11 +54,6 @@
    "title": "Marine Molecular Ecology summer course debuts at ASU BIOS",
    "date": "2026-08-20",
    "link": "https://bios.asu.edu/currents/inaugural-marine-molecular-ecology-course"
-  },
-  {
-   "title": "Investing in Bermuda's future: Bermuda Program marks 50 years of opportunity and impact",
-   "date": "2026-08-18",
-   "link": "https://bios.asu.edu/currents/bermuda-program-marks-50-years"
   }
  ]
 }

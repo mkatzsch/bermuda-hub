@@ -1,41 +1,39 @@
 {
- "field_new_date": 1795467600,
- "field_new_date_range": "Nov 23 - 29",
+ "image_url": "/sites/default/files/profiles/images/karolina-grabowska-HtTBzytfJ9I-unsplash_EA5E6280-ACFB-EC15-ECC1FE1D9E49DFD7_ea5ff96b-b805-291c-349d0c9adbacf16d.jpg",
+ "time_of_year": "November",
+ "uid": 2,
+ "event_tier": 2,
+ "host_category": [
+  "Accommodations",
+  "Hotels & Resorts"
+ ],
+ "host_title": "Hamilton Princess & Beach Club",
+ "venue": "Hamilton Princess & Beach Club",
+ "search_api_id": "entity:node/7886:en",
+ "search_api_datasource": "entity:node",
+ "objectID": "entity:node/7886:en",
+ "field_new_date_day": 20261127,
  "url": "/event/crown-anchor-thanksgiving-dinner-feast/827",
  "body": "<p>Delight in delicious options for your special Thanksgiving holiday meal.</p>\n<p>We have sumptuous dishes available at Crown &amp; Anchor from our herb-butter roasted turkey and decadent warm apple tart for dessert. Enjoy a complete two or three-course meal or choose from á la carte to satisfy your turkey cravings &ndash; so much to be thankful for.</p>\n<p><a href=\"https://www.thehamiltonprincess.com/wp-content/uploads/2026/10/CA_USThanksgiving-Dinner_Menu_Oct28.pdf\" target=\"_blank\" rel=\"noopener\">View Menu »</a></p>\n<p><strong>2-Course Menu $64<br>3-Course Menu $80<br>or Á la Carte</strong><br><em>plus gratuities</em></p>\n<p>Dinner 5pm - 10pm | November 23rd - 29th<br>Location: <a href=\"https://www.thehamiltonprincess.com/dining/monthly-offerings/locations/crown-anchor-restaurant/\">Crown &amp; Anchor Restaurant</a></p>",
+ "event_times": "From: 05:00 PM to 10:00 PM",
+ "status": true,
+ "search_api_language": "en",
+ "field_new_date": 1795813200,
+ "title": "Crown & Anchor Thanksgiving Dinner Feast",
+ "website": "https://www.thehamiltonprincess.com/dining/monthly-offerings/happy-thanksgiving-crown-anchor/",
+ "field_new_date_range": "Nov 27 - 29",
+ "node_grants": "node_access_all:0",
  "event_category": [
   "Food & Drink",
   "Holiday Celebrations",
   "Kids & Families"
  ],
- "event_times": "From: 05:00 PM to 10:00 PM",
- "field_recurrence": "Recurring weekly on Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday",
- "image_url": "/sites/default/files/profiles/images/karolina-grabowska-HtTBzytfJ9I-unsplash_EA5E6280-ACFB-EC15-ECC1FE1D9E49DFD7_ea5ff96b-b805-291c-349d0c9adbacf16d.jpg",
- "host_category": [
-  "Accommodations",
-  "Hotels & Resorts"
- ],
- "status": true,
- "title": "Crown & Anchor Thanksgiving Dinner Feast",
- "venue": "Hamilton Princess & Beach Club",
- "website": "https://www.thehamiltonprincess.com/dining/monthly-offerings/happy-thanksgiving-crown-anchor/",
- "objectID": "entity:node/7886:en",
- "node_grants": "node_access_all:0",
- "time_of_year": "November",
- "uid": 2,
- "search_api_id": "entity:node/7886:en",
- "search_api_datasource": "entity:node",
- "search_api_language": "en",
- "field_new_date_day": 20261123,
- "event_tier": 2,
  "field_dates": [
-  1795467600,
-  1795554000,
   1795640400,
   1795726800,
   1795813200,
   1795899600,
   1795986000
  ],
- "host_title": "Hamilton Princess & Beach Club"
+ "field_recurrence": "Recurring weekly on Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday"
 }

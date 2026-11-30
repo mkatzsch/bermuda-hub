@@ -247,6 +247,27 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
 .tcard button.tqo.no{border-color:#ff7a59;opacity:.75}
 .tcard button.tqo:disabled{cursor:default}
 .tcard button.tqm{background:transparent;border:0;color:#cdbbea;text-decoration:underline;padding:0;font-weight:600;font-size:13px}
+#stdlg{border:0;padding:0;margin:0;width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:none;background:#170f3a;color:#fdf3ff;font-family:inherit}
+#stdlg::backdrop{background:#170f3a}
+.stwrap{display:flex;flex-direction:column;height:100%;box-sizing:border-box;padding:12px 12px 10px;gap:8px;position:relative;max-width:900px;margin:0 auto}
+#stdlg .hubx{position:absolute;top:12px;right:12px;float:none;margin:0}
+.sthead{font-size:13px;color:#cdbbea;padding-right:92px;min-height:38px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.sthead b{color:#fdf3ff}
+.stask{font-size:15px;line-height:1.25;color:#cdbbea}
+.stask b{display:block;color:#2af0d9;font-size:24px;font-weight:800}
+.stmap{flex:1 1 auto;min-height:220px;position:relative;border:1px solid #4b2d8a;border-radius:16px;overflow:hidden;background:#150d38}
+.stmap canvas{position:absolute;left:0;top:0;touch-action:manipulation;cursor:crosshair}
+.stfoot{min-height:96px;display:flex;flex-direction:column;gap:8px}
+.stfoot p{margin:0}
+.stsay{font-size:15px;line-height:1.4}
+.stsrc{font-size:11px;color:#a596c9}
+.strow{display:flex;gap:8px;flex-wrap:wrap}
+.stgo{border:0;border-radius:999px;padding:12px 20px;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer;background:#2af0d9;color:#170f3a}
+.stgo.alt{background:transparent;border:1.5px solid #2af0d9;color:#2af0d9}
+.stlist{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.stlist button{text-align:left;border:1.5px solid #4b2d8a;background:transparent;color:#fdf3ff;border-radius:12px;padding:8px 10px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stlist button i{font-style:normal;color:#cdbbea;float:right;margin-left:6px}
+@media(max-width:420px){.stlist{grid-template-columns:1fr}}
 #tldlg{border:1.5px solid #4b2d8a;border-radius:20px;background:#1d1146;color:#fdf3ff;padding:16px;width:min(560px,94vw);max-height:88vh;overflow:auto;box-sizing:border-box}
 #tldlg::backdrop{background:rgba(10,6,30,.72)}
 #tldlg h2{margin:0 0 4px;font-size:20px}
@@ -535,7 +556,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
 .xsheet .src a{color:#cdbbea}
 #explore button:focus-visible,#explore a:focus-visible,#explore input:focus-visible{outline:3px solid #ff4fa3;outline-offset:2px}
 </style></head><body><div id="app">
-<header><h1>Bermuda Hub</h1><small>updated 26 Nov 2026</small><button type="button" id="hshare">Share</button><button type="button" id="hfind">Search</button><button type="button" id="hbug" hidden>Report</button>
+<header><h1>Bermuda Hub</h1><small>updated 29 Nov 2026</small><button type="button" id="hshare">Share</button><button type="button" id="hfind">Search</button><button type="button" id="hbug" hidden>Report</button>
 <div class="seg" role="group" aria-label="Pages in this tab"><button data-p="today" aria-pressed="false">Today</button><button data-p="planner" aria-pressed="true">Events</button><button data-p="sports" aria-pressed="false">Sports</button><button data-p="deals" aria-pressed="false">Deals</button><button data-p="list" aria-pressed="false">List</button><button data-p="weather" aria-pressed="false">Weather</button><button data-p="explore" aria-pressed="false">Places</button><button data-p="guide" aria-pressed="false">Field guide</button><button data-p="ocean" aria-pressed="false">Ocean</button><button data-p="transit" aria-pressed="false">Bus &amp; ferry</button></div></header>
 <nav class="tabbar" aria-label="Main tabs"><button type="button" data-g="today" aria-pressed="false">Today</button><button type="button" data-g="whatson" aria-pressed="false">What&#39;s on</button><button type="button" data-g="shop" aria-pressed="false">Shop &amp; eat</button><button type="button" data-g="weather" aria-pressed="false">Weather</button><button type="button" data-g="explore" aria-pressed="false">Explore</button></nav>
 <iframe id="f" src="planner.html" title="page"></iframe>
@@ -544,7 +565,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
 <section id="transit" hidden><div class="wwrap" id="bs"><p class="lnote">No bus timetable in this build yet.</p></div></section>
 <section id="explore" hidden><div class="xwrap" id="xp"><p class="lnote">Nothing to explore in this build yet.</p></div>
 <dialog id="xdlg"><button type="button" id="xx" class="hubx" aria-label="Close">Close</button><div class="xsheet" id="xsheet"></div></dialog></section>
-<section id="today" hidden><div class="twrap"><h2 class="xtitle" id="tdate">Today in Bermuda</h2><div id="ttip" hidden></div><div id="thome"></div><div class="tgrid"><div class="tcard" id="td-story" hidden></div><div class="tcard" id="td-otd" hidden></div><div class="tcard" id="td-quiz" hidden></div><div class="tcard" id="td-wx"><h3>Weather</h3><p class="tmuted">No weather in this build yet.</p></div><div class="tcard" id="td-boat" hidden></div><div class="tcard" id="td-wind" hidden></div><div class="tcard" id="td-pb" hidden></div><div class="tcard" id="td-yg" hidden></div><div class="tcard" id="td-bus" hidden></div><div class="tcard" id="td-trash" hidden></div><div class="tcard" id="td-hol" hidden></div><div class="tcard" id="td-school" hidden></div><div class="tcard" id="td-help" hidden></div><div class="tcard" id="td-roads" hidden></div><div class="tcard" id="td-power" hidden></div><div class="tcard" id="td-ae" hidden></div><div class="tcard" id="td-on"><h3>On today</h3><p class="tmuted">Nothing listed in this build.</p></div><div class="tcard" id="td-deal" hidden></div><div class="tcard" id="td-go" hidden></div></div></div></section>
+<section id="today" hidden><div class="twrap"><h2 class="xtitle" id="tdate">Today in Bermuda</h2><div id="ttip" hidden></div><div id="thome"></div><div class="tgrid"><div class="tcard" id="td-story" hidden></div><div class="tcard" id="td-otd" hidden></div><div class="tcard" id="td-quiz" hidden></div><div class="tcard" id="td-street" hidden></div><div class="tcard" id="td-wx"><h3>Weather</h3><p class="tmuted">No weather in this build yet.</p></div><div class="tcard" id="td-boat" hidden></div><div class="tcard" id="td-wind" hidden></div><div class="tcard" id="td-pb" hidden></div><div class="tcard" id="td-yg" hidden></div><div class="tcard" id="td-bus" hidden></div><div class="tcard" id="td-trash" hidden></div><div class="tcard" id="td-hol" hidden></div><div class="tcard" id="td-school" hidden></div><div class="tcard" id="td-help" hidden></div><div class="tcard" id="td-roads" hidden></div><div class="tcard" id="td-power" hidden></div><div class="tcard" id="td-ae" hidden></div><div class="tcard" id="td-on"><h3>On today</h3><p class="tmuted">Nothing listed in this build.</p></div><div class="tcard" id="td-deal" hidden></div><div class="tcard" id="td-go" hidden></div></div></div></section>
 <section id="weather" hidden><div class="wwrap" id="wx"><p class="lnote">No weather in this build yet.</p></div></section>
 <section id="list" hidden>
   <div class="lwrap">
@@ -557,6 +578,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
     <div id="lbest"></div>
   </div>
 </section>
+<dialog id="stdlg"><div class="stwrap"><button type="button" class="hubx" data-sx="1" aria-label="Close">Close</button><div class="sthead"></div><div class="stask"></div><div class="stmap"><canvas></canvas></div><div class="stfoot"></div></div></dialog>
 <dialog id="tldlg"><button type="button" id="tlx" class="hubx" aria-label="Close">Close</button><div id="tlbody"></div></dialog>
 <div id="bugw" hidden><form id="bugf" autocomplete="off"><button type="button" id="bugx" class="hubx" aria-label="Close">Close</button><h2>Something wrong?</h2><p>Tell us what broke or what is out of date. One line is plenty.</p><textarea id="bugt" maxlength="600" rows="4" placeholder="For example: the yoga times for Saturday are wrong"></textarea><input id="bugc" maxlength="80" placeholder="Your name or email, only if you want a reply"><input id="bugh" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><p id="bugn"></p><div class="bugb"><button type="submit" id="bugs">Send</button></div><p>Sent with your note: the page you were on, the build date and your phone type. Nothing else, and nothing you send is shown to other people.</p></form></div>
 <script type="application/json" id="feedback-data">{"url": "https://script.google.com/macros/s/AKfycby9pDd6q8P-msutn4l_PT62jsOxU5kKsF5jP8rPf5NXLe_bWbW_-3Pqjz-CvEWJcr0z/exec"}</script>
@@ -567,7 +589,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
 // one note every two minutes, five a day, and three error reports a day.
 (function(){
   let FB={}; try{FB=JSON.parse(document.getElementById('feedback-data').textContent)||{}}catch(e){}
-  const U=FB.url, BUILD='2.10 2026-11-26 16:57', DAY=86400000;
+  const U=FB.url, BUILD='2.16 2026-11-29 23:09', DAY=86400000;
   const get=()=>{try{return JSON.parse(localStorage.getItem('hub-bug')||'{}')||{}}catch(e){return {}}};
   const put=s=>{try{localStorage.setItem('hub-bug',JSON.stringify(s))}catch(e){}};
   let last='';
@@ -629,14 +651,24 @@ if(['#running','#cycling','#triathlon','#sailing','#powerboats','#golf'].include
 const QS=new URLSearchParams(location.search), wantPlace=(QS.get('place')||'').replace(/[^a-z0-9-]/g,''), wantEvent=(QS.get('event')||'').replace(/[^a-z0-9-]/g,'');
 if(wantPlace)p='explore'; if(wantEvent)p='planner';
 // Share one thing: the phone's share sheet where there is one, otherwise the link is copied.
-window.hubShare=function(btn,title,text,url){const was=btn.textContent, done=t=>{btn.textContent=t;setTimeout(()=>{btn.textContent=was},2500)};
-  const copy=()=>{try{navigator.clipboard.writeText(text+' '+url).then(()=>done('Link copied'),()=>done('Copy failed'))}catch(x){done('Copy failed')}};
-  if(navigator.share){try{navigator.share({title:title,text:text,url:url}).catch(err=>{if(!err||err.name!=='AbortError')copy()})}catch(x){copy()}}else copy()};
+window.hubShare=function(btn,title,text,url){
+  let d=document.getElementById('shdlg');
+  if(!d){d=document.createElement('dialog'); d.id='shdlg';
+    d.style.cssText='border:1px solid #4b2d8a;border-radius:20px;padding:18px 18px 16px;background:#241552;color:#fdf3ff;width:min(360px,calc(100vw - 40px));font-family:inherit';
+    d.innerHTML='<button type="button" class="hubx" data-sh="x" aria-label="Close" style="position:static;float:right;margin:0 0 8px 12px">Close</button><h3 style="margin:2px 0 4px;font-size:17px">Share</h3><p id="shwhat" style="margin:0 0 14px;font-size:14px;opacity:.85;clear:both"></p>'
+      +'<div style="display:grid;gap:10px">'+[['wa','WhatsApp','#25d366','#06281a'],['sms','Text message','#2af0d9','#170f3a'],['copy','Copy link','#fdf3ff','#170f3a'],['more','More...','transparent','#fdf3ff']].map(o=>'<button type="button" data-sh="'+o[0]+'" style="border:1.5px solid '+(o[2]==='transparent'?'#fdf3ff':o[2])+';background:'+o[2]+';color:'+o[3]+';border-radius:999px;padding:13px 16px;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer">'+o[1]+'</button>').join('')+'</div>';
+    document.body.appendChild(d);
+    d.addEventListener('click',e=>{if(e.target===d){d.close();return} const b=e.target.closest('button[data-sh]'); if(!b)return; const k=b.dataset.sh, S=d._s||{}, msg=S.text+' '+S.url;
+      if(k==='x'){d.close();return}
+      if(k==='wa'){window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank','noopener');d.close();return}
+      if(k==='sms'){location.href='sms:?&body='+encodeURIComponent(msg);d.close();return}
+      if(k==='copy'){const done=t=>{b.textContent=t;setTimeout(()=>{b.textContent='Copy link'},2000)}; try{navigator.clipboard.writeText(msg).then(()=>done('Copied'),()=>done('Copy failed'))}catch(x){done('Copy failed')} return}
+      if(k==='more'){d.close(); if(navigator.share){try{navigator.share({title:S.title,text:S.text,url:S.url}).catch(()=>{})}catch(x){}}}})}
+  d._s={title:title,text:text,url:url}; d.querySelector('#shwhat').textContent=text; d.querySelector('[data-sh=more]').hidden=!navigator.share;
+  try{d.showModal()}catch(x){d.setAttribute('open','')}};
 tdSec.addEventListener('click',e=>{const b=e.target.closest('button[data-go]');if(b)go(b.dataset.go)});
 // Share: always the public website address for the tab in view, so a link sent from the artifact still opens for anyone.
-document.getElementById('hshare').addEventListener('click',e=>{const b=e.currentTarget, url='https://mkatzsch.github.io/bermuda-hub/'+(location.hash||''), done=t=>{b.textContent=t;setTimeout(()=>{b.textContent='Share'},2500)};
-  const copy=()=>{try{navigator.clipboard.writeText(url).then(()=>done('Link copied'),()=>done('Copy failed'))}catch(x){done('Copy failed')}};
-  if(navigator.share){try{navigator.share({title:'Bermuda Hub',text:'The Bermuda everything app',url:url}).catch(err=>{if(!err||err.name!=='AbortError')copy()})}catch(x){copy()}}else copy()});
+document.getElementById('hshare').addEventListener('click',e=>{window.hubShare(e.currentTarget,'Bermuda Hub','Bermuda Hub, the Bermuda everything app','https://mkatzsch.github.io/bermuda-hub/'+(location.hash||''))});
 // Add to home screen: a one time tip on phones, on the website only, until it is installed or dismissed.
 (function(){const tip=document.getElementById('ttip'), ua=navigator.userAgent||''; let off=false; try{off=localStorage.getItem('hub-tip-home')==='1'}catch(e){}
   const phone=/iPhone|iPad|iPod|Android/i.test(ua), installed=(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
@@ -1860,16 +1892,31 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   if(H&&hc){
     const hm=new Date().toLocaleTimeString('en-GB',{timeZone:'Atlantic/Bermuda',hour:'2-digit',minute:'2-digit',hour12:false}).slice(0,5);
     const wd=D(today).getUTCDay(), hol=(I.holidays||[]).find(h=>h.date===today);
-    const t12=t=>{const a=t.split(':'), h=+a[0]; return (h%12||12)+(a[1]==='00'?'':':'+a[1])+(h<12?'am':'pm')};
-    const st=p=>{if(p.always)return [2,'Open all day, every day']; const h=(p.hours||{})[wd]; if(!h)return [0,'Closed today'];
-      if(hm<h[0])return [1,'Opens '+t12(h[0])+', closes '+t12(h[1])]; if(hm<h[1])return [2,'Open now until '+t12(h[1])]; return [0,'Closed now. Was open until '+t12(h[1])]};
-    const rows=(H.places||[]).map(p=>({p:p,s:st(p)})).sort((a,b)=>b.s[0]-a.s[0]||String(((b.p.hours||{})[wd]||['','99'])[1]).localeCompare(String(((a.p.hours||{})[wd]||['','99'])[1])));
-    const line=r=>'<li><b>'+esc(r.p.name)+'</b><span>'+(r.s[0]===2?'<b style="color:#2af0d9">'+r.s[1]+'</b>':r.s[1])+'. '+esc(r.p.where)+(r.p.phone?'. '+esc(r.p.phone):'')+(r.p.note?'. '+esc(r.p.note):'')+'</span></li>';
+    const t12=t=>{if(t==='00:00'||t==='24:00')return 'midnight'; const a=t.split(':'), h=+a[0]; return (h%12||12)+(a[1]==='00'?'':':'+a[1])+(h<12?'am':'pm')};
+    // Open or shut right now. Hours can run past midnight: a closing time at or before the opening time is the next
+    // morning, so last night's hours are checked first. The third value is the minutes left, used to order the list.
+    const mins=t=>+t.slice(0,2)*60+ +t.slice(3,5), nowM=mins(hm);
+    const st=p=>{if(p.always)return [2,'Open all day, every day',1e6]; if(p.say&&!p.hours)return [1,String(p.say),0]; const HH=p.hours||{}, y=HH[(wd+6)%7], h=HH[wd];
+      if(y&&mins(y[1])<=mins(y[0])&&nowM<mins(y[1]))return [2,'Open now until '+t12(y[1]),mins(y[1])-nowM];
+      if(!h)return [0,'Closed today',0]; const o=mins(h[0]), c=mins(h[1]), over=c<=o;
+      if(nowM<o)return [1,'Opens '+t12(h[0])+', closes '+t12(h[1]),0];
+      if(over||nowM<c)return [2,'Open now until '+t12(h[1]),(over?c+1440:c)-nowM];
+      return [0,'Closed now. Was open until '+t12(h[1]),0]};
+    const rows=(H.places||[]).map(p=>({p:p,s:st(p)})).sort((a,b)=>b.s[0]-a.s[0]||b.s[2]-a.s[2]);
+    const KNAME={food:'Food',gas:'Gas',grocery:'Groceries',pharmacy:'Pharmacy',urgent:'Urgent care',emergency:'Emergency'};
+    const line=(r,tag)=>'<li><b>'+esc(r.p.name)+'</b><span>'+(tag===true?esc(KNAME[r.p.kind]||'')+'. ':'')+(r.s[0]===2?'<b style="color:#2af0d9">'+r.s[1]+'</b>':r.s[1])+'. '+esc(r.p.where)+(r.p.phone?'. '+esc(r.p.phone):'')+(r.p.note?'. '+esc(r.p.note):'')+'</span></li>';
     const med=rows.filter(r=>r.p.kind!=='pharmacy'), ph=rows.filter(r=>r.p.kind==='pharmacy');
-    hc.hidden=false;
-    hc.innerHTML='<h3>Open late and urgent care</h3><p><b>Emergency: call 911.</b></p>'+(hol?'<p class="tmuted"><b>Today is a public holiday ('+esc(hol.name)+').</b> Most pharmacies close or keep short hours. Call before you go.</p>':'')
-      +'<ul class="tlist">'+med.map(line).join('')+'</ul><details><summary style="cursor:pointer;font-weight:700;color:#2af0d9;padding:6px 0">Pharmacies ('+ph.filter(r=>r.s[0]===2).length+' open now)</summary><ul class="tlist">'+ph.map(line).join('')+'</ul></details>'
-      +'<p class="tmuted">'+esc(H.note||'')+' Hours last checked '+esc(I.asof)+'.</p>';
+    // Open late is a card over the page, not a card down the Today tab: buttons at the top pick what is listed.
+    const dlg=document.getElementById('tldlg'), body=document.getElementById('tlbody');
+    const KINDS=[['open','Open now'],['food','Food'],['gas','Gas'],['grocery','Groceries'],['pharmacy','Pharmacies'],['urgent','Urgent care'],['emergency','Emergency']];
+    const paint=k=>{const list=k==='open'?rows.filter(r=>r.s[0]===2):rows.filter(r=>r.p.kind===k);
+      body.innerHTML='<h2>Open late</h2><p class="tmuted"><b style="color:#fdf3ff">Emergency: call 911.</b> It is '+t12(hm)+' in Bermuda.</p>'
+        +(hol?'<p class="tmuted"><b>Today is a public holiday ('+esc(hol.name)+').</b> Many places close or keep short hours, and these times do not allow for it. Call before you go.</p>':'')
+        +'<div class="tlc">'+KINDS.map(c=>'<button type="button" data-hk="'+c[0]+'" aria-pressed="'+(c[0]===k)+'">'+c[1]+(c[0]==='open'?' ('+rows.filter(r=>r.s[0]===2).length+')':'')+'</button>').join('')+'</div>'
+        +(list.length?'<ul class="tlist" style="margin-top:12px">'+list.map(r=>line(r,k==='open')).join('')+'</ul>':'<p style="margin-top:12px">Nothing on this list is open right now.</p>')
+        +'<p class="tmuted" style="margin-top:12px">'+((k==='food'||k==='gas'||k==='grocery'||k==='open')&&H.late_note?esc(H.late_note)+' ':'')+((k==='food'||k==='gas'||k==='grocery')?'':esc(H.note||'')+' Pharmacy and hospital hours last checked '+esc(I.asof)+'.')+'</p>'; dlg.scrollTop=0};
+    if(dlg&&body){body.addEventListener('click',e=>{const b=e.target.closest('button[data-hk]'); if(b)paint(b.dataset.hk)});
+      window.hubHelp=function(k){paint(k||'open'); try{if(!dlg.open)dlg.showModal()}catch(z){dlg.setAttribute('open','')}}}
   }
   const S=I.school, sc=document.getElementById('td-school');
   if(S&&sc){
@@ -2576,6 +2623,86 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
       const q=at(m==='k'?QK:QA); st.n=(st.d===yest?(st.n||0):0)+1; st.d=today; st.p=+b.dataset.qa; st.r=(st.r||0)+(st.p===q.c?1:0); s[m]=st; put(s); paint()});
     paint();
   })();
+  // Street game: five streets a day in one parish. A street is named, you tap where it is on a map with no
+  // names, and the nearer the tap the more points (100 a street). The parish changes every day, west to east.
+  // After a round there is also a coast round: five named bays, points, islands and rocks in the same view.
+  // Depends on: streets-data (the parish order), streets/<parish>.json beside the page (written by the build from
+  // events/data/streets.json), the td-street card, the stdlg pop up and window.hubShare. Scores, the run of days
+  // and the streets missed are kept on this phone (key hub-street). The card stays hidden when the parish file
+  // cannot be loaded, and until streets.json is marked checked (or with ?streets=1 on the address).
+  (function(){const S=read('streets-data'), c=document.getElementById('td-street'), dlg=document.getElementById('stdlg'); if(!c||!dlg||!S.order||!S.order.length)return;
+    if(!S.checked&&!/[?&]streets=1/.test(location.search))return;
+    const noon=d=>new Date(d+'T12:00:00Z'), n=Math.floor((noon(today)-noon('2026-01-01'))/86400000), at=i=>S.order[((i%S.order.length)+S.order.length)%S.order.length];
+    const key=at(n), pname=(S.names||{})[key]||key, tomorrow=(S.names||{})[at(n+1)]||'';
+    const yest=new Date(noon(today)-86400000).toISOString().slice(0,10);
+    const get=()=>{try{return JSON.parse(localStorage.getItem('hub-street')||'{}')||{}}catch(e){return {}}}, put=s=>{try{localStorage.setItem('hub-street',JSON.stringify(s))}catch(e){}};
+    const sq=p=>p>=90?'🟩':p>=60?'🟨':p>=25?'🟧':'🟥';
+    let P=null, G=null;
+    // the same five streets for everyone: a shuffle that depends only on the date
+    function rng(seed){let a=seed>>>0; return function(){a=(a+0x6D2B79F5)>>>0; let t=a; t=Math.imul(t^(t>>>15),t|1); t^=t+Math.imul(t^(t>>>7),t|61); return ((t^(t>>>14))>>>0)/4294967296}}
+    function mix(list,r){const a=list.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1)), x=a[i]; a[i]=a[j]; a[j]=x} return a}
+    function pick(practice,coast){if(coast)return mix(P.coast||[],Math.random).slice(0,5).map(x=>({n:x.n,k:x.k,t:1,pt:1,p:[[x.x,x.y,x.x,x.y]]}));
+      const ok=P.roads.filter(x=>x.q), r=practice?Math.random:rng(+today.replace(/[^0-9]/g,'')), out=[];
+      const tier=t=>mix(ok.filter(x=>x.t===t),r), T=[tier(1),tier(2),tier(3)];
+      if(practice){const st=get(), miss=(st.miss||{})[key]||{}; mix(ok.filter(x=>miss[x.n]),r).slice(0,3).forEach(x=>out.push(x))}
+      [[0,2],[1,2],[2,1]].forEach(w=>{let k=0; T[w[0]].forEach(x=>{if(k<w[1]&&out.length<5&&out.indexOf(x)<0){out.push(x);k++}})});
+      mix(ok,r).forEach(x=>{if(out.length<5&&out.indexOf(x)<0)out.push(x)});
+      return out.slice(0,5).sort((a,b)=>a.t-b.t)}
+    function card(){const st=get(), done=st.d===today&&st.k===key&&(st.sc||[]).length;
+      c.hidden=false;
+      c.innerHTML='<h3>Street game</h3>'+(done
+        ?'<p><b>'+esc(pname)+': '+st.sc.reduce((a,b)=>a+b,0)+' out of '+(st.sc.length*100)+'</b> '+st.sc.map(sq).join('')+'</p><p class="tmuted">'+(st.n>1?st.n+' days in a row. ':'')+(tomorrow?'Tomorrow: '+esc(tomorrow)+'.':'')+'</p><button type="button" data-st="practice">Practice five more</button><button type="button" data-st="share">Share</button>'
+        :'<p><b>Today: '+esc(pname)+'.</b> Five streets. Tap where each one is on the map.</p><button type="button" data-st="play">Play</button><p class="tmuted">A new parish every day. Your scores stay on this phone.</p>')}
+    function shareIt(btn){const st=get(); if(!window.hubShare||!st.sc)return; window.hubShare(btn,'Bermuda Hub street game','Bermuda Hub street game, '+pname+': '+st.sc.reduce((a,b)=>a+b,0)+' out of '+(st.sc.length*100)+' '+st.sc.map(sq).join('')+' Can you beat it?','https://mkatzsch.github.io/bermuda-hub/')}
+    c.addEventListener('click',e=>{const b=e.target.closest('button[data-st]'); if(!b||!P)return; if(b.dataset.st==='share'){shareIt(b);return} start(b.dataset.st==='practice')});
+    // the map: positions are whole metres east and north, drawn north up and fitted to the parish
+    const cv=dlg.querySelector('canvas'), ctx=cv.getContext('2d'), head=dlg.querySelector('.sthead'), ask=dlg.querySelector('.stask'), foot=dlg.querySelector('.stfoot');
+    let V={s:1,ox:0,oy:0,w:0,h:0};
+    function fit(){const box=cv.parentNode.getBoundingClientRect(), dpr=Math.min(window.devicePixelRatio||1,3), w=Math.max(200,Math.floor(box.width)), h=Math.max(200,Math.floor(box.height));
+      cv.width=w*dpr; cv.height=h*dpr; cv.style.width=w+'px'; cv.style.height=h+'px'; ctx.setTransform(dpr,0,0,dpr,0,0);
+      const b=P.bb, s=Math.min(w/(b[2]-b[0]),h/(b[3]-b[1]));
+      V={s:s,ox:(w-(b[2]-b[0])*s)/2-b[0]*s,oy:(h+(b[3]-b[1])*s)/2+b[1]*s,w:w,h:h}}
+    const px=(x,y)=>[V.ox+x*V.s,V.oy-y*V.s];
+    function trace(l,close){for(let i=0;i<l.length;i+=2){const q=px(l[i],l[i+1]); if(i)ctx.lineTo(q[0],q[1]); else ctx.moveTo(q[0],q[1])} if(close)ctx.closePath()}
+    function draw(){if(!P)return; ctx.clearRect(0,0,V.w,V.h); ctx.fillStyle='#150d38'; ctx.fillRect(0,0,V.w,V.h);
+      ctx.beginPath(); P.land.forEach(l=>trace(l,true)); ctx.fillStyle='#2a1a5e'; ctx.fill();
+      ctx.save(); ctx.beginPath(); P.edge.forEach(l=>trace(l,true)); ctx.clip(); ctx.beginPath(); P.land.forEach(l=>trace(l,true)); ctx.fillStyle='#43308f'; ctx.fill(); ctx.restore();
+      ctx.lineCap='round'; ctx.lineJoin='round';
+      ctx.beginPath(); (P.other||[]).forEach(l=>trace(l)); ctx.strokeStyle='#7461b8'; ctx.lineWidth=1; ctx.stroke();
+      [[3,'#b3a2e6',1.3],[2,'#d3c7f5',1.9],[1,'#fdf3ff',2.8]].forEach(k=>{ctx.beginPath(); P.roads.forEach(r=>{if(r.t===k[0])r.p.forEach(l=>trace(l))}); ctx.strokeStyle=k[1]; ctx.lineWidth=k[2]; ctx.stroke()});
+      if(G&&G.show&&G.show.pt){const q=px(G.show.p[0][0],G.show.p[0][1]); ctx.beginPath(); ctx.arc(q[0],q[1],15,0,6.2832); ctx.fillStyle='rgba(42,240,217,.3)'; ctx.fill(); ctx.strokeStyle='#2af0d9'; ctx.lineWidth=3.5; ctx.stroke()}
+      else if(G&&G.show){const r=G.show; ctx.beginPath(); r.p.forEach(l=>trace(l)); ctx.strokeStyle='rgba(42,240,217,.35)'; ctx.lineWidth=11; ctx.stroke(); ctx.strokeStyle='#2af0d9'; ctx.lineWidth=4.5; ctx.stroke()}
+      if(G&&G.tap){const t=px(G.tap[0],G.tap[1]); if(G.near){const q=px(G.near[0],G.near[1]); ctx.beginPath(); ctx.setLineDash([5,5]); ctx.moveTo(t[0],t[1]); ctx.lineTo(q[0],q[1]); ctx.strokeStyle='#ff8fc0'; ctx.lineWidth=2; ctx.stroke(); ctx.setLineDash([])}
+        ctx.beginPath(); ctx.arc(t[0],t[1],9,0,6.2832); ctx.fillStyle='rgba(255,79,163,.3)'; ctx.fill(); ctx.strokeStyle='#ff4fa3'; ctx.lineWidth=2.5; ctx.stroke(); ctx.beginPath(); ctx.arc(t[0],t[1],2.5,0,6.2832); ctx.fillStyle='#ff4fa3'; ctx.fill()}}
+    // how far a tap is from a street, in metres, and the nearest point on it
+    function nearest(r,x,y){let best=1e12, at=null; r.p.forEach(l=>{for(let i=0;i+3<l.length;i+=2){const ax=l[i], ay=l[i+1], dx=l[i+2]-ax, dy=l[i+3]-ay, den=dx*dx+dy*dy, t=den?Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/den)):0, qx=ax+t*dx, qy=ay+t*dy, d=(x-qx)*(x-qx)+(y-qy)*(y-qy); if(d<best){best=d; at=[qx,qy]}}}); return {d:Math.sqrt(best),at:at}}
+    const far=d=>d>=950?(d/1000).toFixed(1)+' km':(Math.round(d/10)*10)+' m';
+    function paint(){if(!G)return; const i=G.i, r=G.list[i], last=i>=G.list.length;
+      head.innerHTML='<b>'+esc(pname)+'</b> '+(G.coast?'coast names':G.practice?'practice':'street game')+(last?'':' · '+(i+1)+' of '+G.list.length)+' <span>'+G.sc.map(sq).join('')+'</span>';
+      if(last){const tot=G.sc.reduce((a,b)=>a+b,0), st=get();
+        ask.innerHTML='<b>'+tot+' out of '+(G.sc.length*100)+'</b>';
+        foot.innerHTML='<p class="stsay">'+(G.coast?'Coast round.':G.practice?'Practice round.':(st.n>1?st.n+' days in a row. ':'')+(tomorrow?'Tomorrow: '+esc(tomorrow)+'.':''))+' Tap a name to see it again.</p><div class="stlist">'+G.list.map((x,j)=>'<button type="button" data-sj="'+j+'">'+sq(G.sc[j])+' '+esc(x.n)+' <i>'+G.sc[j]+'</i></button>').join('')+'</div><div class="strow"><button type="button" class="stgo" data-sa="again">Practice five more</button>'+((P.coast||[]).length>=5?'<button type="button" class="stgo alt" data-sa="coast">Coast names</button>':'')+(G.practice?'':'<button type="button" class="stgo alt" data-sa="share">Share</button>')+'</div><p class="stsrc">Map data from OpenStreetMap contributors.</p>';
+        return}
+      ask.innerHTML=(G.done?'':'Tap where this '+(r.pt&&r.k?esc(r.k)+' ':'')+'is: ')+'<b>'+esc(r.n)+'</b>';
+      foot.innerHTML=G.done?'<p class="stsay"><b>'+(G.pts>=95?'Spot on.':G.pts>=60?'Close.':G.pts>=25?'Not far off.':'That one is lit up for you.')+'</b> '+(G.pts>=95?'':far(G.dist)+' away. ')+G.pts+' points.</p><div class="strow"><button type="button" class="stgo" data-sa="next">'+(i+1<G.list.length?'Next street':'See my score')+'</button></div>':'<p class="stsay">Tap the map once. The nearer you are, the more points.</p>'}
+    function start(practice,coast){G={list:pick(practice,coast),i:0,sc:[],practice:practice||!!coast,coast:!!coast,done:false,show:null,tap:null,near:null}; if(!G.list.length)return;
+      if(!dlg.open){if(dlg.showModal)dlg.showModal(); else dlg.setAttribute('open','')} paint(); fit(); draw()}
+    function finish(){if(G.practice)return; const st=get(); if(st.d===today&&st.k===key)return; st.n=(st.d===yest?(st.n||0):0)+1; st.d=today; st.k=key; st.sc=G.sc.slice(); put(st); card()}
+    cv.addEventListener('click',e=>{if(!G||G.done||G.i>=G.list.length)return; const b=cv.getBoundingClientRect(), x=(e.clientX-b.left-V.ox)/V.s, y=(V.oy-(e.clientY-b.top))/V.s, r=G.list[G.i], hit=nearest(r,x,y);
+      const free=Math.max(r.pt?150:40,14/V.s), over=Math.max(0,hit.d-free), pts=Math.max(0,Math.round(100*Math.exp(-over/400)));
+      G.done=true; G.tap=[x,y]; G.near=hit.at; G.show=r; G.dist=hit.d; G.pts=pts<3?0:pts; G.sc.push(G.pts);
+      const st=get(), M=st.miss||{}, mine=M[key]||{}; if(!r.pt){if(G.pts<60)mine[r.n]=1; else delete mine[r.n]; M[key]=mine; st.miss=M; put(st)}
+      paint(); draw()});
+    dlg.addEventListener('click',e=>{const b=e.target.closest('button'); if(!b)return;
+      if(b.dataset.sx){dlg.close();return}
+      if(b.dataset.sj!=null){G.show=G.list[+b.dataset.sj]; G.tap=null; G.near=null; draw(); return}
+      if(b.dataset.sa==='share'){shareIt(b);return}
+      if(b.dataset.sa==='again'){start(true);return}
+      if(b.dataset.sa==='coast'){start(true,true);return}
+      if(b.dataset.sa==='next'){G.i+=1; G.done=false; G.show=null; G.tap=null; G.near=null; if(G.i>=G.list.length)finish(); paint(); fit(); draw()}});
+    window.addEventListener('resize',()=>{if(dlg.open&&P){fit();draw()}});
+    fetch('streets/'+key+'.json').then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.roads||d.roads.filter(x=>x.q).length<5)return; P=d; card()}).catch(()=>{});
+  })();
   // what this phone opens most: counted here, kept on the phone only
   const useGet=()=>{try{return JSON.parse(localStorage.getItem('hub-use')||'{}')||{}}catch(e){return {}}};
   window.hubUsed=function(k,id,label){if(!id||id==='today')return; const U=useGet(), key=k+':'+id, u=U[key]||{k:k,id:id,l:label,n:0}; u.n+=1; u.t=Date.now(); u.l=label||u.l; U[key]=u; try{localStorage.setItem('hub-use',JSON.stringify(U))}catch(e){} paintUse()};
@@ -2594,7 +2721,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   if(N.power&&N.power.total)KEEP.push('td-power');
   if((N.roads||[]).some(r=>r.date===today))KEEP.push('td-roads');
   if(hol&&hd<=1)KEEP.push('td-hol');
-  KEEP.push((otdHit||!stEl||stEl.hidden)?'td-otd':'td-story','td-quiz');
+  KEEP.push((otdHit||!stEl||stEl.hidden)?'td-otd':'td-story','td-quiz','td-street');
   const more=document.createElement('details'), inner=document.createElement('div');
   more.className='tmore'; inner.className='tgrid'; more.innerHTML='<summary>More for today: weather, roads, somewhere to go, boats, buses, trash days and more</summary>'; more.appendChild(inner);
   Array.from(grid.children).forEach(c=>{if(KEEP.indexOf(c.id)<0)inner.appendChild(c)});
@@ -2602,6 +2729,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   grid.parentNode.insertBefore(more,grid.nextSibling);
   function to(t){
     if(t.indexOf('go:')===0){window.hubGo(t.slice(3));window.scrollTo(0,0);return}
+    if(t==='card:td-help'&&window.hubHelp){window.hubHelp();return}
     const c=document.getElementById(t.slice(5)); if(!c)return;
     if(more.contains(c))more.open=true;
     const d=c.querySelector('details'); if(d&&t==='card:td-help')d.open=true;
