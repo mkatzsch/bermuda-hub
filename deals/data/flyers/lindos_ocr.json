@@ -1,9 +1,489 @@
 {
- "source": "november-25-2026-specials november-24-2026-specials november-18-2026-specials",
+ "source": "december-1-2016-specials november-25-2026-specials november-24-2026-specials",
  "valid": "",
- "read": "2026-11-30",
+ "read": "2026-12-01",
  "by": "ocr",
  "items": [
+  {
+   "section": "Grocery",
+   "item": "Lamb Cutlets",
+   "unit": "",
+   "regular": null,
+   "price": 27.99,
+   "conf": 0.83
+  },
+  {
+   "section": "Grocery",
+   "item": "Fresh COD Fillets",
+   "unit": "",
+   "regular": null,
+   "price": 34.99,
+   "conf": 0.48
+  },
+  {
+   "section": "Deli",
+   "item": "Leidy' s Hardwood Smoked Premium Spiral Sliced Hams",
+   "unit": "",
+   "regular": null,
+   "price": 5.99,
+   "conf": 0.67
+  },
+  {
+   "section": "Deli",
+   "item": "Cut down on Prep Timel Raw, Pre-Cut Cubed for Pie Chicken",
+   "unit": "",
+   "regular": null,
+   "price": 56.99,
+   "conf": 0.57
+  },
+  {
+   "section": "Deli",
+   "item": "Cubed for Pie Pork",
+   "unit": "",
+   "regular": null,
+   "price": 4.49,
+   "conf": 0.54
+  },
+  {
+   "section": "Deli",
+   "item": "Sliced from the Black Oak Ham",
+   "unit": "",
+   "regular": null,
+   "price": 9.8,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Kent English Honey Baked Ham",
+   "unit": "",
+   "regular": null,
+   "price": 21.75,
+   "conf": 0.67
+  },
+  {
+   "section": "Deli",
+   "item": "fudes Home Roasted Turkey Breast",
+   "unit": "",
+   "regular": null,
+   "price": 14.5,
+   "conf": 0.62
+  },
+  {
+   "section": "Deli",
+   "item": "Oven Classic Turkey Breast",
+   "unit": "",
+   "regular": null,
+   "price": 15.5,
+   "conf": 0.3
+  },
+  {
+   "section": "Deli",
+   "item": "Red Tractor English Hood Whipped Cream",
+   "unit": "6.5 oz can",
+   "regular": null,
+   "price": 4.16,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Whole Chickens $8.99/lb. Butter Salted, Unsalted",
+   "unit": "pkg",
+   "regular": null,
+   "price": 6.76,
+   "conf": 0.49
+  },
+  {
+   "section": "Deli",
+   "item": "Sargento Shredded Cheese",
+   "unit": "8 oz pkg",
+   "regular": null,
+   "price": 4.6899999999999995,
+   "conf": 0.48
+  },
+  {
+   "section": "Deli",
+   "item": "Seeline %iez Key Chocolate 19 oz. Lemon Meringue 23 oz Dessert Done?",
+   "unit": "",
+   "regular": null,
+   "price": 11.3,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Watson Dieiz& Pastrami",
+   "unit": "",
+   "regular": null,
+   "price": 16.5,
+   "conf": 0.85
+  },
+  {
+   "section": "Deli",
+   "item": "Organic. lisle",
+   "unit": "",
+   "regular": null,
+   "price": 5.99,
+   "conf": 0.63
+  },
+  {
+   "section": "Deli",
+   "item": "Finlandia Swiss Cheese",
+   "unit": "",
+   "regular": null,
+   "price": 18.5,
+   "conf": 0.81
+  },
+  {
+   "section": "Deli",
+   "item": "Stock UP ON Pantry Buys Organic.lisle",
+   "unit": "can",
+   "regular": null,
+   "price": 3.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Organic. Tisle",
+   "unit": "14 oz",
+   "regular": null,
+   "price": 5.99,
+   "conf": 0.38
+  },
+  {
+   "section": "Deli",
+   "item": "(rgjanic.lisle",
+   "unit": "16 pack",
+   "regular": null,
+   "price": 65.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "12 Pack/12 OZ. Cans Cola Soda",
+   "unit": "",
+   "regular": null,
+   "price": 18.1,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Dietz& Watson Corned Beef",
+   "unit": "",
+   "regular": null,
+   "price": 16.5,
+   "conf": 0.84
+  },
+  {
+   "section": "Deli",
+   "item": "12 Pack/ Schweppes Ginger Ale",
+   "unit": "12 Oz. CANS",
+   "regular": null,
+   "price": 11.8,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Root Beer; Choice",
+   "unit": "",
+   "regular": null,
+   "price": 5.45,
+   "conf": 0.41
+  },
+  {
+   "section": "Deli",
+   "item": "¢ 12 Pack/12 OZ. Cans Orange Soda",
+   "unit": "",
+   "regular": null,
+   "price": 19.35,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Linz Roast Beef",
+   "unit": "",
+   "regular": null,
+   "price": 25.5,
+   "conf": 0.53
+  },
+  {
+   "section": "Household",
+   "item": "Toilet Paper 4 roll",
+   "unit": "",
+   "regular": null,
+   "price": 5.65,
+   "conf": 0.85
+  },
+  {
+   "section": "Household",
+   "item": "Specialist Window Cleaner",
+   "unit": "750 ml bottle",
+   "regular": null,
+   "price": 3.39,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Select-a-Size {iora Paper Towels paol",
+   "unit": "",
+   "regular": null,
+   "price": 14.13,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Specialist Carpet Cleaner",
+   "unit": "",
+   "regular": null,
+   "price": 3.39,
+   "conf": 0.27
+  },
+  {
+   "section": "Grocery",
+   "item": "Spice Islands Ground Ginger",
+   "unit": "1.9 0z bottle",
+   "regular": null,
+   "price": 6.99,
+   "conf": 0.63
+  },
+  {
+   "section": "Grocery",
+   "item": "Spice Islands Poultry Seasoning",
+   "unit": "1.4 oz bottle",
+   "regular": null,
+   "price": 6.35,
+   "conf": 0.53
+  },
+  {
+   "section": "Grocery",
+   "item": "authentic flavors from around the globe. Spice Islands Rosemary Leaves",
+   "unit": "0.85 oz bottle",
+   "regular": null,
+   "price": 5.29,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Spice Islands Garlic Salt",
+   "unit": "3 oz bottle",
+   "regular": null,
+   "price": 51.66,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "lea. Spice Islands Beau Monde Seasoning 3.5 02",
+   "unit": "bottle",
+   "regular": null,
+   "price": 12.33,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Spice Islands Crushed Red Pepper 1.4 Oz",
+   "unit": "bottle bottle",
+   "regular": null,
+   "price": 4.95,
+   "conf": 0.63
+  },
+  {
+   "section": "Grocery",
+   "item": "Spice Islands Red Curry Powder",
+   "unit": "bottle",
+   "regular": null,
+   "price": 6.29,
+   "conf": 0.46
+  },
+  {
+   "section": "Grocery",
+   "item": "Spice Islands Herbs Provence",
+   "unit": "0.6 oz bottle",
+   "regular": null,
+   "price": 6.19,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Spice Islands Louisiana Style Cajun Seasoning",
+   "unit": "2.3 0z bottle",
+   "regular": null,
+   "price": 5.39,
+   "conf": 0.63
+  },
+  {
+   "section": "Grocery",
+   "item": "Chocolate Covered Digestives Milk Dark",
+   "unit": "200 gm pkg",
+   "regular": null,
+   "price": 4.75,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "eebler Club Crackers Original",
+   "unit": "",
+   "regular": null,
+   "price": 6.09,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Jacobs Sweet Chili Bites pkg",
+   "unit": "125 gm",
+   "regular": null,
+   "price": 4.65,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Punch Fruit Juicy Red packl",
+   "unit": "10 oz. box",
+   "regular": null,
+   "price": 5.99,
+   "conf": 0.38
+  },
+  {
+   "section": "Grocery",
+   "item": "Custard Cream 150 gm.$ Raisin Bran",
+   "unit": "pkg 16.1 oz box",
+   "regular": null,
+   "price": 5.35,
+   "conf": 0.51
+  },
+  {
+   "section": "Grocery",
+   "item": "Garlic & Herb",
+   "unit": "",
+   "regular": null,
+   "price": 4.15,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Sans",
+   "unit": "",
+   "regular": null,
+   "price": 67.01,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Froot Loops With ginal Marshmallows",
+   "unit": "9.3 oz box",
+   "regular": null,
+   "price": 74.09,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Hunger Smart Nutritional Shakes Vanilla, Chocolate; Choice Strawberry",
+   "unit": "",
+   "regular": null,
+   "price": 7.45,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Trappeys Blackeye Peas with Bacon",
+   "unit": "15.5 0Z can",
+   "regular": null,
+   "price": 3.25,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Ritz Crackers 10.3 oz. [iploc Freezer Gallon Size",
+   "unit": "Bags",
+   "regular": null,
+   "price": 6.99,
+   "conf": 0.59
+  },
+  {
+   "section": "Household",
+   "item": "Lavender Drawstring Tall Kitchen Bags Christmas Air Fresheners Scents Only",
+   "unit": "7.3 oz. pkg",
+   "regular": null,
+   "price": 3.25,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Hydrating Foam Oil, Hydrating Your Choice",
+   "unit": "12 oz bottle",
+   "regular": null,
+   "price": 49.15,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Raspberry Lemon, Your Original, Orange Choice",
+   "unit": "16 oz bottle",
+   "regular": null,
+   "price": 34.2,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Mold & Mildew Remover 32 Oz. spray",
+   "unit": "",
+   "regular": null,
+   "price": 86.91,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Wipes",
+   "unit": "",
+   "regular": null,
+   "price": 99.91,
+   "conf": 0.31
+  },
+  {
+   "section": "Household",
+   "item": "Overnight with Wings Extra Heavy Aveeno Daily Lotion Daily Moisture",
+   "unit": "",
+   "regular": null,
+   "price": 6.22,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Mouthwash Ultra Clean Cool Mint; Total Care Fresh Mint Total Care Zero liter",
+   "unit": "bottle",
+   "regular": null,
+   "price": 1.3599999999999999,
+   "conf": 0.4
+  },
+  {
+   "section": "Household",
+   "item": "Clean Up Spray",
+   "unit": "24 oz. bottle",
+   "regular": null,
+   "price": 6.85,
+   "conf": 0.4
+  },
+  {
+   "section": "Pet",
+   "item": "Toilet Bowl Cleaner Tough, Rain, Fresh, GEL",
+   "unit": "24 oz. bottle",
+   "regular": null,
+   "price": 4.59,
+   "conf": 0.4
+  },
+  {
+   "section": "Pet",
+   "item": "picks Purina Beggin' Strips Select Varieties",
+   "unit": "6 oz",
+   "regular": null,
+   "price": 5.65,
+   "conf": 0.4
+  },
+  {
+   "section": "Pet",
+   "item": "Dry Dog Lamb & Rice Chicken & Rice",
+   "unit": "8 lb bag",
+   "regular": null,
+   "price": 2.38,
+   "conf": 0.4
+  },
   {
    "section": "Grocery",
    "item": "Nescafe Clasico Roast Dark 15 ob",
@@ -899,114 +1379,22 @@
    "regular": null,
    "price": 12.0,
    "conf": 0.32
-  },
-  {
-   "section": "Grocery",
-   "item": "Lemon Enhancing Polish",
-   "unit": "3 pack, cans",
-   "regular": null,
-   "price": 27.19,
-   "conf": 0.66
-  },
-  {
-   "section": "Grocery",
-   "item": "Gampbelli Tomato Soup",
-   "unit": "12 pack, 10.5 oz cans",
-   "regular": null,
-   "price": 19.99,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Vienna Sausages",
-   "unit": "18 pack, 4.6 oz cans",
-   "regular": null,
-   "price": 17.75,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "oats over night Variety Pack",
-   "unit": "8 pack",
-   "regular": null,
-   "price": 24.59,
-   "conf": 0.85
-  },
-  {
-   "section": "Grocery",
-   "item": "Mark Commercial Trash Liners",
-   "unit": "3 pack",
-   "regular": null,
-   "price": 50.25,
-   "conf": 0.5
-  },
-  {
-   "section": "Grocery",
-   "item": "Dan-Os Seasoning Original",
-   "unit": "20 oz bottle",
-   "regular": null,
-   "price": 15.27,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Brown Sugar BBQ Sauce Honey Almond Granola",
-   "unit": "32 0Z pkg",
-   "regular": null,
-   "price": 10.15,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Farms Coconut Oil",
-   "unit": "40 oz bottle",
-   "regular": null,
-   "price": 21.99,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Nylabone Chews Best Nubz Dog Chews",
-   "unit": "22 pack",
-   "regular": null,
-   "price": 27.55,
-   "conf": 0.78
-  },
-  {
-   "section": "Grocery",
-   "item": "Classico Pasta Sauce Tomato & Basil",
-   "unit": "3 pack, 32 Oz bottles",
-   "regular": null,
-   "price": 12.89,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "ats ver night lover bella Griddle",
-   "unit": "",
-   "regular": null,
-   "price": 82.49,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Discreet XL Adult Underwear",
-   "unit": "",
-   "regular": null,
-   "price": 50.69,
-   "conf": 0.13
-  },
-  {
-   "section": "Grocery",
-   "item": "Tiles EVO Laundry Detergent",
-   "unit": "",
-   "regular": null,
-   "price": 3.45,
-   "conf": 0.4
   }
  ],
  "ocr": {
   "images": [
+   {
+    "file": "CHRISTMAS-DECEMBER-1st-2026.jpg",
+    "lines": 338,
+    "low": 53,
+    "items": 29
+   },
+   {
+    "file": "BGA-DECEMBER-1st-2026.jpg",
+    "lines": 456,
+    "low": 84,
+    "items": 31
+   },
    {
     "file": "LNL-NOVEMBER-25th-2026.jpg",
     "lines": 142,
@@ -1024,12 +1412,6 @@
     "lines": 727,
     "low": 123,
     "items": 63
-   },
-   {
-    "file": "LNL-NOVEMBER-18th-2026.jpg",
-    "lines": 166,
-    "low": 31,
-    "items": 13
    }
   ],
   "readers": [

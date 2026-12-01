@@ -1,7 +1,13 @@
 {
  "v": 4,
- "read": "2026-11-30T06:20:26",
+ "read": "2026-12-01T06:19:46",
  "roads": [
+  {
+   "title": "Tourism road map still on course to be unveiled in 2027",
+   "date": "2026-11-30",
+   "link": "https://www.royalgazette.com/tourism/news/article/20261130/tourism-road-map-still-on-course-to-be-unveiled-in-2027/",
+   "src": "The Royal Gazette"
+  },
   {
    "title": "Lane Closure On Middle Road For Repairs",
    "date": "2026-11-27",
@@ -12,12 +18,6 @@
    "title": "Somerset Bridge set for weekend lane closure",
    "date": "2026-11-27",
    "link": "https://www.royalgazette.com/transport/news/article/20261127/somerset-bridge-set-for-weekend-lane-closure/",
-   "src": "The Royal Gazette"
-  },
-  {
-   "title": "Work on Flatts pedestrian bridge gets back on track",
-   "date": "2026-11-27",
-   "link": "https://www.royalgazette.com/general/news/article/20261127/work-on-flatts-pedestrian-bridge-gets-back-on-track/",
    "src": "The Royal Gazette"
   },
   {
@@ -51,11 +51,11 @@
    "src": "Bernews"
   }
  ],
- "roads_read": "2026-11-30T06:20:26",
+ "roads_read": "2026-12-01T06:19:46",
  "power": {
   "total": 0,
   "parishes": {},
-  "map_updated": "Nov 30, 2026 - 06:00 AM"
+  "map_updated": "Dec 01, 2026 - 06:15 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",
