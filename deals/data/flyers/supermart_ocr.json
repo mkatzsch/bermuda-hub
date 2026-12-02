@@ -1,279 +1,303 @@
 {
- "source": "11/25-11/29",
- "valid": "11/25-11/29",
- "read": "2026-12-01",
+ "source": "12/2-12/6",
+ "valid": "12/2-12/6",
+ "read": "2026-12-02",
  "by": "ocr",
  "items": [
   {
-   "section": "Butcher's Block",
-   "item": "Medium Shrimp",
+   "section": "Grocery",
+   "item": "Scottish Salmon",
    "unit": "",
    "regular": null,
-   "price": 15.19,
+   "price": 23.99,
    "conf": 0.4
   },
   {
-   "section": "Butcher's Block",
-   "item": "Oxtongue",
+   "section": "Grocery",
+   "item": "Striploin Steak",
    "unit": "",
    "regular": null,
-   "price": 33.99,
+   "price": 29.19,
    "conf": 0.4
   },
   {
-   "section": "Butcher's Block",
-   "item": "Sliced Cicken",
+   "section": "Grocery",
+   "item": "Jumbo Shrimp",
    "unit": "",
    "regular": null,
-   "price": 9.69,
+   "price": 22.99,
    "conf": 0.4
   },
   {
-   "section": "Butcher's Block",
-   "item": "Diced Chicken",
-   "unit": "",
-   "regular": null,
-   "price": 9.69,
-   "conf": 0.4
-  },
-  {
-   "section": "Butcher's Block",
-   "item": "Ground Lamb",
-   "unit": "",
-   "regular": null,
-   "price": 11.49,
-   "conf": 0.4
-  },
-  {
-   "section": "Dairy",
-   "item": "almond Chocolatb din 28 FL 02 (1.75 PT} (828 mL)",
-   "unit": "",
-   "regular": null,
-   "price": 9.99,
-   "conf": 0.16
-  },
-  {
-   "section": "Dairy",
-   "item": "Stonyfield Yogurt Organic Vanilla Lowfat Lowat Yogurt",
-   "unit": "",
-   "regular": null,
-   "price": 32.02,
-   "conf": 0.4
-  },
-  {
-   "section": "Dairy",
-   "item": "Pillsbury Mini Pizza Crust Crusts Pizza",
-   "unit": "",
-   "regular": null,
-   "price": 6.43,
-   "conf": 0.4
-  },
-  {
-   "section": "Dairy",
-   "item": "Grape Tomatoes",
+   "section": "Grocery",
+   "item": "Hamburger Patties",
    "unit": "",
    "regular": null,
    "price": 8.49,
    "conf": 0.4
   },
   {
+   "section": "Grocery",
+   "item": "TOP Round Ground",
+   "unit": "",
+   "regular": null,
+   "price": 5.99,
+   "conf": 0.75
+  },
+  {
    "section": "Dairy",
-   "item": "Imported Cauliflower",
+   "item": "almond Malr Vanilla) Organic mceeorenrs Gao 28 FL 02 (1.75 PT) (828 mL}",
    "unit": "",
    "regular": null,
-   "price": 7.99,
+   "price": 28.02,
    "conf": 0.4
   },
   {
-   "section": "Frozen",
-   "item": "True Tide Whole Cooked Lobster",
+   "section": "Dairy",
+   "item": "FulL FAT",
    "unit": "",
    "regular": null,
-   "price": 2.37,
+   "price": 64.02,
    "conf": 0.4
   },
   {
-   "section": "Frozen",
-   "item": "Freshly Baked Lemon Tarts",
+   "section": "Dairy",
+   "item": "Pillsbury Best Chocolate Chip Cookies Cookie Dough",
    "unit": "",
    "regular": null,
-   "price": 5.29,
+   "price": 9.89,
    "conf": 0.4
   },
   {
-   "section": "Frozen",
-   "item": "Mini Mince PIE",
-   "unit": "",
-   "regular": null,
-   "price": 18.0,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Drink",
-   "unit": "",
-   "regular": null,
-   "price": 5.49,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Grocery Specials Barritts Ginger Beer",
-   "unit": "",
-   "regular": null,
-   "price": 5.49,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Barritts Diet Ginger Beer",
-   "unit": "",
-   "regular": null,
-   "price": 3.48,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Barritts Club Soda",
-   "unit": "",
-   "regular": null,
-   "price": 5.49,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Barritis Grapefruit Sparkling Grape Fruit i Alcoholic Soft Drink",
-   "unit": "",
-   "regular": null,
-   "price": 5.49,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Candy Kitten Wild Strawberry",
-   "unit": "",
-   "regular": null,
-   "price": 7.99,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "PAT Poodle Orginal Curry Original Curry",
-   "unit": "",
-   "regular": null,
-   "price": 3.99,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Biona Jelly Dinos biong Jelly DiNOS",
+   "section": "Dairy",
+   "item": "Imported Leeks",
    "unit": "",
    "regular": null,
    "price": 6.99,
    "conf": 0.4
   },
   {
-   "section": "Beer",
-   "item": "PAT Poodle Bombay BAD BOY KiNG AD Boy&",
+   "section": "Dairy",
+   "item": "Green Seedless Grapes",
    "unit": "",
    "regular": null,
-   "price": 3.99,
+   "price": 5.59,
    "conf": 0.4
   },
   {
-   "section": "Beer",
-   "item": "Sparkle Waundry Detergent Sheets Sparkle hard-working laundry detergent sheets",
+   "section": "Dairy",
+   "item": "Celery Hearts",
    "unit": "",
    "regular": null,
-   "price": 12.99,
+   "price": 5.99,
    "conf": 0.4
   },
   {
-   "section": "Beer",
-   "item": "Waitrose Waitrose Stem Ginger Fudge Stem Ginger Fudge",
+   "section": "Frozen",
+   "item": "Apple Turnover",
    "unit": "",
    "regular": null,
-   "price": 6.89,
+   "price": 6.29,
    "conf": 0.4
   },
   {
-   "section": "Beer",
-   "item": "Waitrose Pure SET Honey P A RTN E R $",
-   "unit": "454g",
-   "regular": null,
-   "price": 5.29,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Pineapple Spindrift Pineapple spindrift Sparkling",
+   "section": "Frozen",
+   "item": "Chicken POT PIE",
    "unit": "",
    "regular": null,
-   "price": 8.99,
+   "price": 9.72,
    "conf": 0.4
   },
   {
-   "section": "Beer",
-   "item": "Heinz NAS Baked Beanz Snapped Beanz",
+   "section": "Frozen",
+   "item": "Ling Ling POT Stickers lingling Chicken",
    "unit": "",
    "regular": null,
-   "price": 9.29,
+   "price": 12.48,
    "conf": 0.4
   },
   {
-   "section": "Beer",
-   "item": "TUC Cheese Sandwich (Cheese TUc",
+   "section": "Frozen",
+   "item": "Food FOR Life Gluten Free Brown Rice Bread",
+   "unit": "",
+   "regular": null,
+   "price": 11.39,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Pillsbury Toaster Apple Strudle Sing",
+   "unit": "",
+   "regular": null,
+   "price": 7.49,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Colmans English Mustard",
+   "unit": "",
+   "regular": null,
+   "price": 4.49,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Sparkle Laundry Detergent Sheets Spatkle",
+   "unit": "",
+   "regular": null,
+   "price": 111.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Grocery Specials Robertson Mincemeat Mincemeat Robertsons",
+   "unit": "",
+   "regular": null,
+   "price": 41.16,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Waitrose Chicken Consomme Soup",
+   "unit": "",
+   "regular": null,
+   "price": 3.2,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Natural",
+   "unit": "",
+   "regular": null,
+   "price": 2.18,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "ECO ALL Varieties Soaps ECO Warrior",
+   "unit": "",
+   "regular": null,
+   "price": 1.99,
+   "conf": 0.68
+  },
+  {
+   "section": "Frozen",
+   "item": "Waitrose Chamomile Hand Soap",
+   "unit": "",
+   "regular": null,
+   "price": 2.5,
+   "conf": 0.76
+  },
+  {
+   "section": "Frozen",
+   "item": "Waitrose Dark Chocolate Digestive Cookies Dark Chocolate",
+   "unit": "",
+   "regular": null,
+   "price": 4.35,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Napolina Penne Pasta",
+   "unit": "",
+   "regular": null,
+   "price": 5.15,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Napolina Fusilli Pasta",
+   "unit": "",
+   "regular": null,
+   "price": 5.15,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Nesqik Chocolate Powder Nesquik",
+   "unit": "",
+   "regular": null,
+   "price": 11.49,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Itsu Chick N Ramen Noodles",
+   "unit": "",
+   "regular": null,
+   "price": 4.75,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Green Giant Heart OF Palm",
+   "unit": "",
+   "regular": null,
+   "price": 5.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Nesqik Strawberry Powder Strawberry Nesquik",
+   "unit": "300g",
+   "regular": null,
+   "price": 11.49,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "cUrry",
+   "unit": "",
+   "regular": null,
+   "price": 4.75,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Handkerchief",
+   "unit": "",
+   "regular": null,
+   "price": 0.1,
+   "conf": 0.5
+  },
+  {
+   "section": "Frozen",
+   "item": "Barbecue",
    "unit": "",
    "regular": null,
    "price": 4.99,
    "conf": 0.4
   },
   {
-   "section": "Beer",
-   "item": "Twinning Superblend Turmeric (Turmeri",
+   "section": "Frozen",
+   "item": "Arnotts Shapes Chicken Crackers Fried Chicken",
    "unit": "",
    "regular": null,
-   "price": 7.19,
+   "price": 17.56,
    "conf": 0.4
   },
   {
-   "section": "Beer",
-   "item": "ES GRE BT Over dl",
+   "section": "Frozen",
+   "item": "Dettol ALL Varieties Body Washes Dettoll",
    "unit": "",
    "regular": null,
-   "price": 6.99,
-   "conf": 0.4
-  },
-  {
-   "section": "Beer",
-   "item": "Persil XL Mega Pack BIO 4 IN",
-   "unit": "",
-   "regular": null,
-   "price": 22.99,
-   "conf": 0.85
-  },
-  {
-   "section": "Beer",
-   "item": "Mcvities Ginger Nuts Cookies MVities , Ginger Nuts",
-   "unit": "",
-   "regular": null,
-   "price": 25.06,
+   "price": 11.99,
    "conf": 0.4
   }
  ],
  "ocr": {
   "images": [
    {
-    "file": "11-25-11-29-39311f_48bd87948ab04969abd58fc624b20637~mv2.png",
+    "file": "12-2-12-6-39311f_48bd87948ab04969abd58fc624b20637~mv2.png",
     "lines": 6,
     "low": 1,
     "items": 0
    },
    {
-    "file": "11-25-11-29-39311f_6d1883435fde4be3856d2b7461172a2e~mv2.png",
-    "lines": 265,
-    "low": 34,
-    "items": 32
+    "file": "12-2-12-6-39311f_29bc6b240f654331bcd7264077a1490d~mv2.jpg",
+    "lines": 261,
+    "low": 36,
+    "items": 35
    }
   ],
   "readers": [

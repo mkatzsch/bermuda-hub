@@ -225,7 +225,7 @@ dialog::backdrop{background:rgba(10,25,35,.55)}
   <section>
     <h2>Sources</h2>
     <ul class="src" id="sources"></ul>
-    <p class="legendline">Covers December 2026 to February 2027. Last refreshed 1 December 2026 by Tidewatch; refreshed every other Monday, with cinema showtimes updated on Fridays. Listings change, so confirm with the organiser before you set out, especially anything marked Check. Not covered: private Facebook groups such as the Bermuda Mother's Group (members only), and BermudaTix, which could not be read this time.</p>
+    <p class="legendline">Covers December 2026 to February 2027. Last refreshed 2 December 2026 by Tidewatch; refreshed every other Monday, with cinema showtimes updated on Fridays. Listings change, so confirm with the organiser before you set out, especially anything marked Check. Not covered: private Facebook groups such as the Bermuda Mother's Group (members only), and BermudaTix, which could not be read this time.</p>
   </section>
 </div>
 
@@ -286,7 +286,7 @@ for(const f of FILMS){
 }
 const SCREENINGS_V = [{"m": 12, "d": 13, "cat": "general", "t": "8pm", "name": "Cinema Under the Stars: Love Actually (sold out)", "time": "8pm", "venue": "The Loren at Pink Beach", "ages": "Adults", "cost": "$35", "status": "full", "note": "Sold out on ptix; ask The Loren about returns.", "link": "https://www.ptix.bm/Event/8927"}, {"m": 12, "d": 20, "cat": "family", "t": "8pm", "name": "Cinema Under the Stars: The Grinch", "time": "Snacks from 7:30pm, film 8pm", "venue": "The Loren at Pink Beach", "ages": "Family friendly", "cost": "$35 incl. snacks", "status": "ok", "note": "Still on sale on 9 Nov.", "link": "https://www.ptix.bm/Event/8928/The-Grinch"}, {"m": 12, "d": 21, "cat": "family", "t": "8pm", "name": "Cinema Under the Stars: Elf", "time": "8pm", "venue": "The Loren at Pink Beach", "ages": "Family friendly", "cost": "$35", "status": "ok", "note": "Monday night, in the school holidays.", "link": "https://www.ptix.bm/Event/8929/Elf"}, {"m": 1, "d": 11, "cat": "general", "t": "7pm", "name": "Cinema Under the Stars: Moulin Rouge!", "time": "Drinks and food 6:30pm, film 7pm", "venue": "Maree Lounge, The Loren at Pink Beach", "ages": "Adults", "cost": "$35 incl. snacks and popcorn", "status": "ok", "note": "First film of the 2027 series, now on Mondays at 7pm and indoors for the winter.", "link": "https://www.ptix.bm/Event/9112/Moulin-Rouge"}, {"m": 1, "d": 25, "cat": "general", "t": "7pm", "name": "Cinema Under the Stars: The Hundred-Foot Journey", "time": "Drinks and food 6:30pm, film 7pm", "venue": "Maree Lounge, The Loren at Pink Beach", "ages": "Adults", "cost": "$35 incl. snacks and popcorn", "status": "ok", "note": "Next in the series: When Harry Met Sally on Mon 8 Feb and About Time on Mon 22 Feb.", "link": "https://www.ptix.bm/Event/9113/The-Hundred-Foot-Journey"}];
 EVENTS_V.push(...SCREENINGS_V);
-const TODAY_M = 12, TODAY = 1;
+const TODAY_M = 12, TODAY = 2;
 const ORD = m => m < TODAY_M - 3 ? m + 12 : (m > TODAY_M + 6 ? m - 12 : m);
 const MONTHS = {"12": {"name": "December", "short": "Dec", "first": 2, "days": 31, "breaks": [17, 18, 21, 22, 23, 24, 28, 29, 30, 31], "breakLabel": "School hols", "year": 2026}, "1": {"name": "January", "short": "Jan", "first": 5, "days": 31, "breaks": [1, 4], "breakLabel": "School hols", "year": 2027}, "2": {"name": "February", "short": "Feb", "first": 1, "days": 28, "breaks": [], "breakLabel": "", "year": 2027}};
 let MONTH = 12;

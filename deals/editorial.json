@@ -1,378 +1,318 @@
 {
- "asof": "2026-11-24",
+ "asof": "2026-12-01",
  "best": [
   {
    "s": "ld",
-   "p": "16.99",
+   "p": "5.99",
    "u": "/lb",
-   "n": "Top sirloin steaks (Thanksgiving flyer)",
-   "w": "Flyer to Sat 28 Nov, so it holds for a Tuesday or Wednesday shop with 5% off on top ($16.14). Supermart's $15.99/lb sirloin ended Sunday and its new flyer is not out; the last MarketPlace ad had no steak. Top sirloin roasts are $15.99/lb on the same flyer."
+   "n": "Leidy's hardwood smoked spiral sliced hams (Holiday flyer)",
+   "w": "New Holiday Savings flyer, prices valid to Sat 2 Jan 2027, with 5% off on Tuesday and Wednesday on top ($5.69). The deli hams on the same page are $9.80/lb (Hillshire Black Oak) and $21.75/lb (Kent honey baked), and Supermart's English ham was $18.99/lb in November. Nothing like it on the MarketPlace ad."
+  },
+  {
+   "s": "mp",
+   "p": "2.29",
+   "u": "/lb",
+   "n": "Perdue Oven Stuffer roaster",
+   "w": "Bi-weekly ad to Sun 6 Dec, reg $3.49/lb (34% off), 5% off on Tuesday and Wednesday on top. Lindo's Red Tractor English whole chickens are $8.99/lb on the Holiday flyer, so a Perdue roaster is less than a third of the price per pound."
+  },
+  {
+   "s": "mp",
+   "p": "2.50",
+   "u": "/200 g",
+   "n": "Président butter, salted or unsalted",
+   "w": "Ad to 6 Dec, reg $5.99 (58% off), the cheapest butter anywhere this week: $5.67 a pound against Kerrygold 200 g $4.79 on the MarketPlace shelf, Cabot 1 lb $6.25 at Lindo's and Land O Lakes $8.45 a pound last month. Buy for the freezer."
   },
   {
    "s": "ld",
-   "p": "7.29",
-   "u": "/lb",
-   "n": "Frozen lamb legs (Thanksgiving flyer)",
-   "w": "Flyer to 28 Nov. Still the cheapest roast on any flyer by a wide margin; previously frozen lamb racks are $25.99/lb plain or $26.99/lb mint. No lamb on the MarketPlace shelf list or the Supermart flyer."
+   "p": "18.10",
+   "u": "/12 pack",
+   "n": "RC Cola or Schweppes ginger ale, 12 x 12 oz cans",
+   "w": "Holiday flyer to 2 Jan. The same 12 packs are on the MarketPlace ad at $20.99 (reg $25.99), so Lindo's is $2.89 cheaper before the Tuesday and Wednesday 5%. Sunkist orange 12 pack is $19.35 at Lindo's against $22.99 at MarketPlace."
   },
   {
    "s": "ld",
-   "p": "5.40",
-   "u": "/1300 g",
-   "n": "Seara halal whole chickens, frozen",
-   "w": "Flyer to 28 Nov. A 2.9 lb bird for $5.40 is about $1.88/lb, well under MarketPlace's $3.25/lb family pack thighs and $4.99/lb Tyson breast. Freezer aisle on the Thanksgiving flyer; Cornish hens 18 oz are $7.20 next to them."
+   "p": "1.95",
+   "u": "/10.3 oz",
+   "n": "Nabisco Ritz crackers",
+   "w": "Holiday flyer brands page to 2 Jan: the Nabisco line is cut hard, with Ritz 10.3 oz $1.95, Oreo 13.29 oz $4.25, Chips Ahoy! 13 oz $4.35 and Honey Maid Fresh Stacks $5.20. Keebler Club crackers are $6.09 on the same page, so Ritz is the one to grab."
+  },
+  {
+   "s": "mp",
+   "p": "10.99",
+   "u": "/190 g",
+   "n": "Nescafé Classic instant coffee",
+   "w": "Ad to 6 Dec, reg $15.99. Lindo's Holiday flyer has the 94 g jar at $7.25, which is $7.71 per 100 g against $5.78 at MarketPlace, so the big jar wins; Nescafé Gold 200 g is $16.99 (reg $24.99) and the decaf 95 g $8.79 on the same ad."
+  },
+  {
+   "s": "mp",
+   "p": "1.50",
+   "u": "/5 oz",
+   "n": "Bowl & Basket chunk light tuna, in water or oil",
+   "w": "Ad to 6 Dec, reg $2.49 (40% off). Lindo's Field Day white albacore 5 oz is $3.99 on the Organic Aisle shelf of the flyer, a different grade but more than twice the price."
   },
   {
    "s": "mp",
    "p": "5.49",
    "u": "/lb",
-   "n": "Ground beef, USDA family pack",
-   "w": "Everyday shelf price and a 90 day low (it was $5.79 until mid November). Pronto's ground beef is $7.99/lb and Miles $10.99/lb. Not an ad item, so it should still be there Tuesday and Wednesday with 5% off."
+   "n": "USDA ground beef, family pack",
+   "w": "Shelf price on Tuesday's read, still its 90 day low (it has been $5.79). Pronto's extra lean is $7.99/lb and Miles only lists the Beyond plant based at $10.99. No beef on either flyer this week; Lindo's lamb cutlets are $27.99/lb and ribeye steaks $32.99/lb."
+  },
+  {
+   "s": "ld",
+   "p": "6.25",
+   "u": "/1 lb",
+   "n": "Cabot butter, salted or unsalted",
+   "w": "Holiday flyer to 2 Jan. The best pound block this week (Land O Lakes was $8.45 last month, Kerrygold 200 g $4.79 at MarketPlace works out to $10.86 a pound), beaten only by the Président 200 g packs at $2.50 on the MarketPlace ad."
   },
   {
    "s": "mp",
-   "p": "3.25",
+   "p": "6.99",
    "u": "/lb",
-   "n": "Chicken thighs, store family pack",
-   "w": "Everyday shelf price. Lindo's Tyson bone-in thighs 5 lb bag at $18.45 works out to $3.69/lb, Miles lists thighs at $11.50 and Pronto's only match is a $22.69 tray, so MarketPlace keeps this row."
+   "n": "Pork spareribs, baby back",
+   "w": "Ad to 6 Dec, reg $7.99. Lindo's cubed pork for pie is $4.49/lb on the Holiday flyer if it is pie rather than ribs you are after."
   },
   {
    "s": "ld",
-   "p": "8.45",
-   "u": "/1 lb",
-   "n": "Land O Lakes butter sticks, salted or unsalted",
-   "w": "Flyer to 28 Nov. Per gram it beats MarketPlace's Kerrygold 200 g at $4.79 (about $10.87 a pound) and Lindo's own Kerrygold 454 g at $9.20 on the Great Brands page. Pie crust, cinnamon rolls and crescent rolls are on the same page for the baking."
+   "p": "11.59",
+   "u": "/2.5 lb",
+   "n": "Tyson boneless skinless chicken thighs",
+   "w": "Holiday flyer to 2 Jan, $4.64/lb. Pronto's Tyson 5 lb bag is $22.69 ($4.54/lb) and MarketPlace's bone in family pack thighs are $3.25/lb, so this is the handy size rather than the cheapest; Lindo's cubed chicken for pie is $6.99/lb."
   },
   {
-   "s": "ld",
-   "p": "1.99",
-   "u": "/10.5 oz can",
-   "n": "Campbell's cream of mushroom soup",
-   "w": "Flyer to 28 Nov; the green bean casserole can. Stove Top stuffing is $4.49, Pepperidge Farm stuffing $5.25, Heinz gravy $3.55, French's fried onions 25 oz $3.95 and Libby's pumpkin 29 oz $5.99 on the same spread, all to 28 Nov."
-  },
-  {
-   "s": "ld",
-   "p": "2.29",
-   "u": "/5.3 oz cup",
-   "n": "Chobani Greek yogurt",
-   "w": "Flyer to 28 Nov. MarketPlace's everyday Chobani is $2.84, Price Rite $2.89 and Miles $3.25, so 55c a cup less before the 5% Tuesday and Wednesday discount."
-  },
-  {
-   "s": "ld",
-   "p": "7.65",
-   "u": "/52 oz",
-   "n": "Tree Ripe orange juice, no pulp",
-   "w": "Flyer to 28 Nov, about 14.7c an ounce. The best juice price of the week was Supermart's 59 oz at $6.99 but that flyer ended Sunday; Pronto's Tropicana 46 oz is $8.59 (18.7c an ounce) and Miles' $9.15."
-  },
-  {
-   "s": "ld",
-   "p": "12.49",
-   "u": "/102 oz",
-   "n": "Arm and Hammer 2X laundry detergent, 68 loads",
-   "w": "Autumn page, to 28 Nov. About 18c a load against MarketPlace's everyday Tide 25 oz at $7.79 (41c a load) and Lindo's Next Level Tide EVO 66 tiles at $34.45 (52c)."
-  },
-  {
-   "s": "ld",
-   "p": "5.85",
-   "u": "/4 rolls",
-   "n": "Scott 1000 sheet bathroom tissue",
-   "w": "Great Brands page, to 28 Nov. MarketPlace's Charmin 4 mega rolls are $9.99 and Pronto's $10.39; different paper, but the cheapest four pack on the island this week."
-  },
-  {
-   "s": "ld",
-   "p": "18.15",
-   "u": "/12 pack",
-   "n": "Schweppes ginger ale or RC Cola, 12 oz cans",
-   "w": "Thanksgiving flyer, to 28 Nov; $1.51 a can. Pepsi, Mountain Dew, Starry, Mug and Cherry Pepsi are $18.45 and Sunkist $19.35; Coke and Diet Coke 6 packs on the Great Brands page are $10.65 and $9.69, which is $1.62 to $1.78 a can. MarketPlace's 10 pack Coke ad ended Sunday."
+   "s": "mp",
+   "p": "7.49",
+   "u": "/32 oz",
+   "n": "Lysol mold and mildew remover",
+   "w": "Ad to 6 Dec, reg $8.49. Lindo's has Tilex 32 oz at $8.69 on the brands page, so MarketPlace wins by $1.20; Lysol lemon all purpose and bleach cleaners are $7.49 too."
   }
  ],
  "vs": [
   [
-   "Sirloin steak, per lb",
+   "RC Cola, 12 pack 12 oz cans",
    "ld",
-   "16.99 (top sirloin, flyer to 28 Nov)",
-   "sm",
-   "15.99 (flyer ended Sun 22 Nov)",
-   "ld"
-  ],
-  [
-   "Sirloin roast, per lb",
-   "ld",
-   "15.99 (top sirloin roasts, flyer to 28 Nov)",
-   "sm",
-   "16.49 (flyer ended Sun 22 Nov)",
-   "ld"
-  ],
-  [
-   "Salmon fillets, per lb",
-   "ld",
-   "24.99 (fresh, flyer to 28 Nov)",
-   "sm",
-   "24.99 (Faroe Island, flyer ended Sun 22 Nov)",
-   "ld"
-  ],
-  [
-   "Chicken thighs, bone-in, per lb",
+   "18.10 (Holiday flyer to 2 Jan)",
    "mp",
-   "3.25 (store family pack, everyday)",
+   "20.99 (ad to 6 Dec, reg 25.99)",
+   "ld"
+  ],
+  [
+   "Schweppes ginger ale, 12 pack",
    "ld",
-   "3.69 (Tyson 5 lb bag $18.45, flyer to 28 Nov)",
+   "18.10 (Holiday flyer to 2 Jan)",
+   "mp",
+   "20.99 (ad to 6 Dec, reg 25.99)",
+   "ld"
+  ],
+  [
+   "Sunkist orange soda, 12 pack",
+   "ld",
+   "19.35 (Holiday flyer to 2 Jan)",
+   "mp",
+   "22.99 (ad to 6 Dec, reg 26.99)",
+   "ld"
+  ],
+  [
+   "Nescafé Classic instant, per 100 g",
+   "mp",
+   "5.78 (190 g jar $10.99, ad to 6 Dec)",
+   "ld",
+   "7.71 (94 g jar $7.25, flyer to 2 Jan)",
+   "mp"
+  ],
+  [
+   "Butter, per 200 g",
+   "mp",
+   "2.50 (Président, ad to 6 Dec)",
+   "ld",
+   "2.76 (Cabot 1 lb $6.25, flyer to 2 Jan)",
    "mp"
   ],
   [
    "Whole chicken, per lb",
-   "ld",
-   "1.88 (Seara halal 1300 g $5.40, frozen, flyer to 28 Nov)",
    "mp",
-   "4.99 (Tyson boneless breast, everyday, nearest shelf line)",
-   "ld"
-  ],
-  [
-   "Butter per 200 g",
+   "2.29 (Perdue Oven Stuffer, ad to 6 Dec)",
    "ld",
-   "3.72 (Land O Lakes 1 lb $8.45, flyer to 28 Nov)",
-   "mp",
-   "4.79 (Kerrygold 200 g, everyday)",
-   "ld"
-  ],
-  [
-   "Kerrygold per 200 g",
-   "ld",
-   "4.05 (454 g $9.20, flyer to 28 Nov)",
-   "mp",
-   "4.79 (200 g, everyday)",
-   "ld"
-  ],
-  [
-   "Orange juice per oz",
-   "ld",
-   "14.7c (Tree Ripe 52 oz $7.65, flyer to 28 Nov)",
-   "pr",
-   "18.7c (Tropicana 46 oz $8.59, everyday)",
-   "ld"
-  ],
-  [
-   "Orange juice per oz",
-   "sm",
-   "11.8c (Tree Ripe 59 oz $6.99, flyer ended Sun 22 Nov)",
-   "ld",
-   "14.7c (Tree Ripe 52 oz $7.65, flyer to 28 Nov)",
-   "ld"
-  ],
-  [
-   "Greek yogurt cup 5.3 oz",
-   "ld",
-   "2.29 (Chobani, flyer to 28 Nov)",
-   "mp",
-   "2.84 (Chobani, everyday)",
-   "ld"
-  ],
-  [
-   "Pasta 16 oz",
-   "mp",
-   "2.49 (Bowl & Basket spaghetti, everyday)",
-   "ld",
-   "2.79 (Ronzoni elbows, flyer to 28 Nov)",
+   "8.99 (Red Tractor English, flyer to 2 Jan)",
    "mp"
   ],
   [
-   "Pasta per 500 g",
+   "Canned tuna, 5 oz",
    "mp",
-   "2.75 (Bowl & Basket spaghetti 16 oz $2.49, everyday)",
+   "1.50 (Bowl & Basket chunk light, ad)",
    "ld",
-   "2.75 (Tamma macaroni 500 g, autumn page to 28 Nov)",
-   "tie"
+   "3.99 (Field Day white albacore, flyer)",
+   "mp"
   ],
   [
-   "Peanut butter 16 oz",
-   "ml",
-   "4.95 (Jif, everyday)",
+   "Mold and mildew remover, 32 oz",
+   "mp",
+   "7.49 (Lysol, ad to 6 Dec)",
+   "ld",
+   "8.69 (Tilex, flyer to 2 Jan)",
+   "mp"
+  ],
+  [
+   "Boneless skinless chicken thighs, per lb",
+   "pr",
+   "4.54 (Tyson 5 lb $22.69, shelf)",
+   "ld",
+   "4.64 (Tyson 2.5 lb $11.59, flyer)",
+   "pr"
+  ],
+  [
+   "Toilet paper, 4 roll pack",
+   "ld",
+   "5.65 (Fiora, flyer to 2 Jan)",
+   "mp",
+   "9.99 (Charmin mega rolls, shelf)",
+   "ld"
+  ],
+  [
+   "Sparkling water, 8 x 12 oz",
    "sm",
-   "4.99 (Jif, flyer ended Sun 22 Nov)",
-   "ml"
-  ],
-  [
-   "Laundry detergent per load",
-   "ld",
-   "18c (Arm & Hammer 102 oz $12.49, 68 loads, flyer to 28 Nov)",
+   "8.99 (Spindrift pineapple, flyer ended 29 Nov)",
    "mp",
-   "41c (Tide liquid 25 oz $7.79, 19 loads, everyday)",
-   "ld"
-  ],
-  [
-   "Toilet paper 4 rolls",
-   "ld",
-   "5.85 (Scott 1000, flyer to 28 Nov)",
-   "mp",
-   "9.99 (Charmin mega rolls, everyday)",
-   "ld"
-  ],
-  [
-   "Cat food per can or pouch",
-   "ld",
-   "1.45 (Fancy Feast 3 oz can, flyer to 28 Nov)",
-   "sm",
-   "1.00 (Waitrose 12 x 85 g $11.99, flyer ended Sun 22 Nov)",
-   "ld"
-  ],
-  [
-   "Cola 12 oz cans, per can",
-   "ld",
-   "1.51 (RC or Schweppes 12 pack $18.15, flyer to 28 Nov)",
-   "ld",
-   "1.78 (Coca-Cola 6 pack $10.65, Great Brands page to 28 Nov)",
-   "ld"
-  ],
-  [
-   "Apples, 3 lb bag",
-   "sm",
-   "8.29 (Gala, flyer ended Sun 22 Nov)",
-   "mp",
-   "8.99 (Honeycrisp or Fuji, ad ended Sun 22 Nov)",
+   "11.49 (Spindrift, ad to 6 Dec)",
    "sm"
   ],
   [
-   "Dish soap, Dawn 14.7 oz",
-   "pr",
-   "4.49 (everyday)",
+   "Amy's organic meals",
+   "ld",
+   "5.99 (soups 14 oz, flyer to 2 Jan)",
    "mp",
-   "4.99 (everyday)",
-   "pr"
+   "8.99 (bowls 9.5 oz, ad, reg 11.99)",
+   "tie"
+  ],
+  [
+   "Cat food, per can",
+   "ld",
+   "1.45 (Fancy Feast 3 oz, flyer to 2 Jan)",
+   "mp",
+   "10.99 (Friskies 50.4 oz dry bag, ad)",
+   "tie"
   ]
  ],
  "farms": [
   {
    "n": "Wadson's Farm (Southampton)",
-   "when": "Posted Tue 10 Nov, read 24 Nov, weekly",
-   "t": "The first nine week CSA session has started (sign-ups were still open on 10 Nov for farm pick up, Saturday pick up in Paget or delivery to St. George's; wadsonsfarm.com/wadsons-farm-csa-sign-up). The farm shop has bok choy, the first of the brassicas, plus sunflowers; pumpkins and cut flowers were the October posts. Farm market at 10 Luke's Pond Road (238-1862). No prices posted."
+   "when": "Posted Fri 27 Nov, read 30 Nov, weekly",
+   "t": "Holiday turkey orders are open: fresh, local, pasture raised birds for the Christmas table, ordered at wadsonsfarm.com/product/holiday-turkey-order (price on the order page). The nine week CSA session is running (farm pick up, Saturday pick up in Paget or delivery to St. George's). Farm market at 10 Luke's Pond Road (238-1862)."
   },
   {
    "n": "Amaral Farms (Devonshire)",
-   "when": "Posted Fri 6 Nov, read 24 Nov, weekly",
-   "t": "The newest post the collector could see is the 10 Sep carrots post (\"stay tuned for the market reopening in the fall\"); the earlier 6 Nov opening post was read signed in on 20 Nov. Fall season 2026 is open: the farm market on Middle Road, Devonshire, runs Saturdays 6:30am to noon (535-1080). No prices posted."
+   "when": "Posted Fri 6 Nov, read 30 Nov, weekly",
+   "t": "Fall season 2026 is open: the farm market on Middle Road, Devonshire, runs Saturdays 6:30am to noon (535-1080). No newer post and no prices posted."
   },
   {
    "n": "J&J Produce",
-   "when": "Posted 27 Jun, read 24 Nov, weekly",
-   "t": "Still the 27 Jun closing post: the farm market shut for the summer and reopens in November at Astwood Park, with J&J produce in the grocery stores meanwhile. No reopening date posted yet as of 24 Nov; the Botanical Gardens farmers' market runs Saturdays November to May."
+   "when": "Posted 27 Jun, read 30 Nov, weekly",
+   "t": "Still the 27 Jun closing post: the farm market shut for the summer and reopens in November at Astwood Park, with J&J produce in the grocery stores meanwhile. No reopening date posted as of 30 Nov, so try Astwood Park on a Saturday or ask the produce manager; the Botanical Gardens farmers' market runs Saturdays November to May."
   },
   {
    "n": "Passion Fields (Hamilton, honey and beekeeping)",
-   "when": "Posted Mon 5 Oct, read 24 Nov, weekly",
-   "t": "Newest post is about new queens and the Brazilian pepper honey flow running to mid November, so fresh honey should follow. Raw Bermuda honey $25 a pound, cash, sold Friday mornings from 9am at the Trimingham Hill lay-by until it runs out (from the pinned posts)."
+   "when": "Posted Mon 5 Oct, read 30 Nov, weekly",
+   "t": "Newest post is still the new queens and the Brazilian pepper honey flow to mid November, so fresh honey should be about. Raw Bermuda honey $25 a pound, cash, Friday mornings from 9am at the Trimingham Hill lay-by until it runs out (from the pinned posts)."
   },
   {
    "n": "Food Forest (Somerset)",
-   "when": "Posted Tue 17 Nov, read 24 Nov, weekly",
-   "t": "Posted an organic farming and compost clip on Tue 17 Nov (\"where nothing goes to waste\"); no produce list or prices. Somerset."
+   "when": "Posted Tue 17 Nov, read 30 Nov, weekly",
+   "t": "Still the organic farming and compost clip of 17 Nov; no produce list or prices. 45 Middle Road, Somerset (261-4769)."
   },
   {
    "n": "D.R. Farms",
-   "when": "Last post 31 Jan 2026, read 24 Nov, weekly",
-   "t": "A wordless 20 second video from 31 Jan 2026 is the newest post, after the image-only posts of late 2025. No current information (338-1383)."
+   "when": "Last post 31 Jan 2026, read 30 Nov, weekly",
+   "t": "A wordless 20 second video from 31 Jan 2026 is still the newest post. No current information (338-1383)."
   },
   {
    "n": "Bermuda Farmers' Market (Botanical Gardens, Saturdays)",
    "when": "Page inactive since 2015",
-   "t": "The Saturday market at the Botanical Gardens runs November to May, so the season should be open now; the Facebook page points to a newer Instagram account for vendor news."
+   "t": "The Saturday market at the Botanical Gardens runs November to May, so the season is open; the Facebook page points to a newer Instagram account for vendor news. The English Market had local corn at $11.99 a bag on Sat 29 Nov, a sign of what is coming off the fields."
   }
  ],
  "others": [
   {
    "n": "Arnold's Markets (Pembroke and St. George's)",
-   "when": "Posted Thu 5 Nov",
-   "t": "Both the Arnold's Markets and Arnold's Discount Warehouse pages still show the 5 Nov image post, which turns out to be the Remembrance Day hours table (no prices). The 15% off storewide day is the first Tuesday of the month, so the next one is Tue 1 Dec (Maxi Mart, Sandys, and Arnold's Family Market, Pembroke; excludes specials, alcohol and cigarettes)."
+   "when": "Posted Wed 25 Nov",
+   "t": "The 15% off storewide day is today, Tue 1 Dec, 8am to 10pm at Maxi Mart (Hog Bay Level, Sandys) and Arnold's Family Market (St. John's Road, Pembroke), excluding items on special, alcohol and cigarettes (image post, 25 Nov). The next one should be Tue 5 Jan. The Discount Warehouse page still shows the 5 Nov hours table."
   },
   {
    "n": "Price Rite Bermuda",
-   "when": "Posted Thu 19 Nov",
-   "t": "\"Forget Black Friday, Pink Weekend is coming\" (19 Nov) still has no date or prices; the 8 Nov post says PriceRite Warwick now serves illy coffee. No flash sale post was visible signed in on 24 Nov; flash sales run Wednesday to Saturday, so call 295-7111. pricerite.bm/deals-2/ again loaded only navigation."
+   "when": "Page unavailable on 1 Dec",
+   "t": "The Facebook page at profile 100066411115632 now returns \"this content isn't available\" signed out and signed in, and a page search finds only the US Price Rite chain, so the Pink Weekend tease (19 Nov) could not be followed up. pricerite.bm/deals-2/ again loaded only navigation. Flash sales run Wednesday to Saturday, so call 295-7111 (Warwick now serves illy coffee)."
   },
   {
    "n": "Supermart (Front Street)",
-   "when": "Posted Mon 23 Nov",
-   "t": "The 2026 holiday dessert menu post and a Waitrose Blueprint Romanian pinot noir plug are the newest; the daily feature posts from the Wed 18 to Sun 22 Nov flyer (Cornish pasties, Waitrose No.1 focaccia) ran to Friday. The Wed 25 to Sun 29 Nov flyer was not posted by Tuesday 7am. Turkey pre-order pick up 24 to 26 Nov."
+   "when": "Posted Fri 27 Nov",
+   "t": "Newest posts are the Create-A-Treat gingerbread house kits (27 Nov) and the reward card draw ($250 gift certificate for spending $20 or more with the card, last winner 16930, next draw Mon 30 Nov). The Wed 2 to Sun 6 Dec flyer was not on supermart.bm or Facebook by Tuesday 6am; the Wed 25 to Sun 29 Nov flyer is in the table as a guide. Specials run Wednesday to Sunday; Front Street is open Sundays 9am to 7pm, Somers in St. George's 8am to 7pm."
   },
   {
    "n": "Pronto (Pronto City Market, Hamilton)",
    "when": "Posted Tue 10 Nov",
-   "t": "Unchanged: Remembrance Day hours post, then the 4 Nov Grab & Go loyalty card launch (a stamp for every $10 spent on Grab & Go breakfast and lunch items, the 11th meal free up to $15.99). Everyday prices in the staples table are from the 20 Nov collector read."
+   "t": "Unchanged: Remembrance Day hours post, then the 4 Nov Grab & Go loyalty card launch (a stamp per $10 on Grab & Go breakfast and lunch, the 11th meal free up to $15.99). Everyday prices in the staples table are from Tuesday's collector read; $5 delivery on orders over $100."
   },
   {
    "n": "The English Market (Hamilton)",
-   "when": "Posted Wed 18 Nov",
-   "t": "Stuffed lobster ready to bake (18 Nov video) and Mazza spreads (17 Nov); product posts with no prices. No sale."
+   "when": "Posted Sat 29 Nov",
+   "t": "Local corn $11.99 a bag (29 Nov video), after the stuffed lobster (18 Nov) and Mazza spreads (17 Nov). Product posts, no sale."
   },
   {
    "n": "Marks & Spencer (Reid Street)",
-   "when": "Posted Mon 23 Nov",
-   "t": "Readable signed in: bow detail mini dress, mini orange Jaffa cakes, checked wool coat, metallic co-ord and velvet peplum top; party season product posts, no prices or sale."
+   "when": "Posted about 30 Nov",
+   "t": "Not readable signed out; signed in the newest post is M&S holiday crackers for the Christmas table, after the party season fashion and Jaffa cakes posts. No prices or sale."
   },
   {
    "n": "Phoenix Stores",
-   "when": "Posted Fri 20 Nov",
-   "t": "An early closure notice on Fri 20 Nov (image only, no text). Senior Appreciation Day (20% off for 60 and over) was Wed 18 Nov and the Christmas Drop ran 16 to 19 Nov, both over. No new promotion images on phoenixstores.com on 24 Nov."
+   "when": "Posted Sun 29 Nov",
+   "t": "A Sunday hours image (29 Nov) and the early closure notice of 20 Nov; nothing on the Christmas Drop since the week of 16 Nov. No new promotion images on phoenixstores.com on 1 Dec. 59 Front posted the same Sunday hours image."
   },
   {
    "n": "People's Pharmacy",
    "when": "Posted Fri 20 Nov",
-   "t": "Skip Hop baby range (bath, diaper bags, activity gyms, nursery) is the 20 Nov post; tgin curly hair care (19 Nov) and Little Tikes toys for Christmas before that. No prices or sale."
+   "t": "Still the cold versus flu talk show clip (20 Nov) and the Skip Hop baby range. No prices or sale."
   }
  ],
  "rdeals": [
   {
-   "shop": "Astwood Dickinson",
-   "cat": "Jewellery",
-   "what": "Black Friday sale: up to 75% off jewellery and watches, from Sat 21 Nov until Sat 28 Nov. 25 Front Street, 292-5805.",
-   "meta": "Posted Sat 21 Nov; ends Sat 28 Nov"
+   "shop": "Masters Home Centre",
+   "cat": "Hardware / home",
+   "what": "Christmas Giveaway Draw, $75,000 of prizes: one entry ticket per $10 spent from 12 Nov to 24 Dec, with draws on Fri 4, 11 and 18 Dec (late night shopping to 7:30pm on the 11th and 18th) and the $25,000, $15,000 and $10,000 shopping sprees drawn Thu 24 Dec at 3pm. The same poster prints the standing 10% off Discount Thursdays and 15% off Senior Wednesdays (excluding red ticket sale items). The November Specials poster ended Mon 30 Nov and no December poster was on masters.bm on 1 Dec.",
+   "meta": "masters.bm, collector checked 1 Dec; first draw Fri 4 Dec, entries to 24 Dec"
   },
   {
-   "shop": "Sunglass and Watch Shop",
-   "cat": "Clothing",
-   "what": "Black Friday week: up to 70% off sunglasses and watches, with discounts storewide, until Sat 28 Nov. 15 Reid Street, 9am to 5pm.",
-   "meta": "Posted Sat 21 Nov; ends Sat 28 Nov"
-  },
-  {
-   "shop": "Flatts Menswear (Bermudiana Arcade)",
-   "cat": "Clothing",
-   "what": "Storewide sale Thu 26 to Sat 28 Nov: CityLab, Dickies, Gildan and others 15% off at checkout, select fashion items 25% off; not on purchase orders, no holds after Wednesday. Some items on sale Mon 23 to Wed 25 Nov too.",
-   "meta": "Posted Sun 22 Nov; Thu 26 to Sat 28 Nov"
-  },
-  {
-   "shop": "Crisson Jewellers",
-   "cat": "Jewellery",
-   "what": "Black Friday week: up to 40% off Pandora (limited time, T&Cs apply) plus Black Friday deals on gifts; 16 Queen Street and crisson.com, 295-2351.",
-   "meta": "Posted Fri 20 Nov; Black Friday is 27 Nov, no end date given"
+   "shop": "Cassine",
+   "cat": "Clothing / gifts",
+   "what": "Shop from home: Cassine's first TV shopping show aired live Mon 30 Nov at 8pm on ZBM TV9, replay Thu 3 Dec at 8pm, also streamed on BermudaToday. Gifting goodies for everyone on the list; prices on the show.",
+   "meta": "Posted Sun 29 Nov; replay Thu 3 Dec 8pm"
   },
   {
    "shop": "Waterfront Man and Vineyard Vines Bermuda",
    "cat": "Clothing",
-   "what": "25% off when you spend $200 or more with a Butterfield Mastercard, after registering at mcrewards.butterfieldgroup.com. 29 Front Street.",
+   "what": "25% off when you spend $200 or more with a Butterfield Mastercard, after registering at mcrewards.butterfieldgroup.com. 29 Front Street. The Black Friday weekend extension (75% off select Polo, Peter Millar, Hugo Boss and Psycho Bunny, 25% off Brooks Brothers, 15% off Traeger and Ooni) ended Sun 29 Nov.",
    "meta": "Posted Fri 20 Nov; no end date given"
   },
   {
-   "shop": "Masters Home Centre",
-   "cat": "Hardware / home",
-   "what": "Christmas Giveaway Draw, $75,000 of prizes: one entry ticket per $10 spent from 12 Nov to 24 Dec, with draws on Fri 4, 11 and 18 Dec (late night shopping to 7:30pm on the 11th and 18th) and the $25,000, $15,000 and $10,000 shopping sprees drawn Thu 24 Dec at 3pm. The same poster prints the standing 10% off Discount Thursdays and 15% off Senior Wednesdays (excluding red ticket sale items). November Specials poster still live to Mon 30 Nov: Avanti 0.7 cu ft microwave $148.99 (reg $185), Nutribullet 600W $123.99 (reg $149.95), Black+Decker 5 cup coffee maker $54.99, 5 tier shelving $114.99 and more.",
-   "meta": "masters.bm, collector found the new giveaway poster 20 Nov; specials end Mon 30 Nov, draw entries to 24 Dec"
+   "shop": "Noah's Ark",
+   "cat": "Pets",
+   "what": "Christmas savings for every kind of pet: holiday sales at both Noah's Ark locations and online at noahsark.bm, with delivery. Prices in store and on the site.",
+   "meta": "Posted Fri 27 Nov; no end date given"
   },
   {
    "shop": "Gibbons Company",
    "cat": "Department / kids",
-   "what": "Prime Deals: 25% off the Little Tikes Cape Cottage playhouse and 30% off all infant and children's outerwear for a limited time, in store (21 Reid Street) and at gibbons.bm/promotions; not repeated in this week's posts, so check the promotions page. Open Mon to Sat 9:30am to 6pm, Sun noon to 5pm.",
+   "what": "Prime Deals: 25% off the Little Tikes Cape Cottage playhouse and 30% off all infant and children's outerwear for a limited time, in store (21 Reid Street) and at gibbons.bm/promotions; not repeated in the newest posts (a City of Hamilton Christmas lights share on 29 Nov), so check the promotions page. Open Mon to Sat 9:30am to 6pm, Sun noon to 5pm.",
    "meta": "Posted about 15 Nov; limited time, no end date given"
   },
   {
-   "shop": "Rowe Spurling Paint",
-   "cat": "Hardware / home",
-   "what": "Color Care white paint and primer: $35 a gallon or $135 for a 5 gallon pail. Flat, eggshell or semi-gloss. Not re-read this week (page address not on file).",
-   "meta": "Posted Sat 7 Nov; no end date given"
+   "shop": "The Tuck Shop (Southampton)",
+   "cat": "Novelty / cakes",
+   "what": "Gingerbread: pre-decorated houses in three sizes for a mantle, entry or business, and decorate your own kits (pre-assembled with white icing), plus gingy people, penguins and candy canes. Call to order; prices not posted.",
+   "meta": "Posted Sun 29 Nov; through the season"
   },
   {
-   "shop": "Pic-a-Pet",
-   "cat": "Pets",
-   "what": "Thankful Paws spa package (blueberry facial, deep conditioning, paw treatment, nail trim and a free bandana) with 10% off all dog treats when you buy the package. Price not posted; book through the page or 292-4554.",
-   "meta": "Posted Fri 6 Nov, still the newest post on 24 Nov; no end date given"
+   "shop": "Salt + Cedar",
+   "cat": "Beauty / gifts",
+   "what": "Advent Goody Bag pre-orders pick up the first week of December (a Three Ships canvas bag with 12 beauty goodies, price on saltandcedar.bm). Taza chocolate is back for the holidays (27 Nov).",
+   "meta": "Posted Sat 14 and Fri 27 Nov; pick up this week"
   },
   {
    "shop": "Spencer Deals (SDL)",
@@ -381,22 +321,28 @@
    "meta": "sdl.bm, read 10 Nov; no end date"
   },
   {
-   "shop": "Salt + Cedar",
-   "cat": "Beauty / gifts",
-   "what": "Fourth annual Advent Goody Bag on pre-order (a Three Ships canvas bag with 12 beauty goodies), pick up the first week of December; price on saltandcedar.bm. New holiday nail colours (Amour, Bliss, Emerald, Green Flash gel) in from 14 Nov.",
-   "meta": "Posted Sat 14 Nov; pre-order now, pick up first week of December"
+   "shop": "Rowe Spurling Paint",
+   "cat": "Hardware / home",
+   "what": "Color Care white paint and primer: $35 a gallon or $135 for a 5 gallon pail. Flat, eggshell or semi-gloss. Not re-read (page address not on file).",
+   "meta": "Posted Sat 7 Nov; no end date given"
   },
   {
-   "shop": "Supermart",
-   "cat": "Grocery",
-   "what": "Thanksgiving turkey pre-orders: Bell & Evans organic $12.99/lb (10 to 14 lb), Bell & Evans natural $7.99/lb (12 to 22 lb), Plainville natural $7.49/lb (8 to 22 lb). Email meat@supermart.bm or call 292-2906 ext 2135; pick up 24, 25 or 26 Nov.",
-   "meta": "Posted Mon 2 Nov; pick up 24 to 26 Nov, this week"
+   "shop": "Pic-a-Pet",
+   "cat": "Pets",
+   "what": "Thankful Paws spa package (blueberry facial, deep conditioning, paw treatment, nail trim and a free bandana) with 10% off all dog treats when you buy the package. Price not posted; book through the page or 292-4554.",
+   "meta": "Posted Fri 6 Nov, still the newest post on 30 Nov; no end date given"
   },
   {
    "shop": "MarketPlace",
    "cat": "Christmas trees",
-   "what": "Fresh Christmas trees on sale since Thu 19 Nov at Shelly Bay, Heron Bay, Somerset, Shopping Centre, Harrington Hundreds and Paget: 6 to 7 ft $119, 7 to 8 ft $149, 8 to 9 ft $199. Brighton Nurseries (Bermuda Green Thumb) has Quebec Fraser firs arriving by refrigerated container in a few weeks, no pre-orders, price not posted.",
-   "meta": "MarketPlace post Fri 13 Nov, shared by Price Rite; on sale from Thu 19 Nov"
+   "what": "Fresh Christmas trees at Shelly Bay, Heron Bay, Somerset, Shopping Centre, Harrington Hundreds and Paget: 6 to 7 ft $119, 7 to 8 ft $149, 8 to 9 ft $199. Brighton Nurseries (Bermuda Green Thumb) posted a video on 29 Nov, which may be the Quebec Fraser firs arriving; no prices in the text.",
+   "meta": "MarketPlace post Fri 13 Nov; on sale since Thu 19 Nov"
+  },
+  {
+   "shop": "PW Marine",
+   "cat": "Boating",
+   "what": "Gift cards from $25 to $150 for the boater, online at pwmarine.bm or in store.",
+   "meta": "Posted Thu 26 Nov; through Christmas"
   },
   {
    "shop": "Pronto City Market",
@@ -408,13 +354,13 @@
  "rstanding": [
   {
    "n": "Masters Home Centre",
-   "when": "From masters.bm, poster read 20 Nov",
-   "t": "10% off Discount Thursdays and 15% off Senior Discount Wednesdays, excluding red ticket (sale) items, as printed on the 2026 Christmas giveaway poster. November Specials poster live to 30 Nov; Christmas draw entries to 24 Dec."
+   "when": "From masters.bm, poster checked 1 Dec",
+   "t": "10% off Discount Thursdays and 15% off Senior Discount Wednesdays, excluding red ticket (sale) items, as printed on the 2026 Christmas giveaway poster. Draw entries to 24 Dec; the November Specials poster has ended."
   },
   {
    "n": "Arnold's Markets",
-   "when": "Posted 26 Oct; next Tue 1 Dec",
-   "t": "15% off storewide on the first Tuesday of the month, 8am to 10pm at Maxi Mart (Sandys) and Arnold's Family Market (Pembroke), excluding specials, alcohol and cigarettes. The next one should be Tue 1 Dec. The 25% figure once quoted was not confirmed."
+   "when": "Posted 25 Nov; today Tue 1 Dec, next Tue 5 Jan",
+   "t": "15% off storewide on the first Tuesday of the month, 8am to 10pm at Maxi Mart (Sandys) and Arnold's Family Market (Pembroke), excluding items on special, alcohol and cigarettes. Today, Tue 1 Dec, is one; the next should be Tue 5 Jan."
   },
   {
    "n": "Sportseller",
@@ -428,8 +374,8 @@
   },
   {
    "n": "Phoenix Stores and 59 Front Street",
-   "when": "Posted 2, 9 and 17 Nov",
-   "t": "The Christmas Drop: a new short deal every week, Monday to Thursday, through the run-up to Christmas (#PhoenixFirst). Week two (9 to 12 Nov) was Bobbi Brown 50% off at 59 Front; week three (16 to 19 Nov) was posted as an image with the deal in the picture, and 59 Front ran a local vendor showcase on 18 Nov. Check the Phoenix and 59 Front pages on Monday mornings."
+   "when": "Posted 2, 9 and 17 Nov; nothing since",
+   "t": "The Christmas Drop (#PhoenixFirst) ran a new short deal each week, Monday to Thursday, through mid November; no drop has been posted since the week of 16 Nov, and the newest posts on both pages are Sunday hours images (29 Nov). Check the pages on Monday mornings."
   },
   {
    "n": "Gosling's Limited",
@@ -468,118 +414,118 @@
    "shops": [
     {
      "n": "Gibbons Company",
-     "when": "Posted 20 Nov, weekly",
-     "t": "Shared Palm Lane's holiday home new arrivals (20 Nov); Prime Deals (25% off the Little Tikes playhouse, 30% off infant and children's outerwear) from about 15 Nov is listed above. Facebook: https://www.facebook.com/GibbonsCompany/"
+     "when": "Posted 29 Nov, weekly",
+     "t": "Shared the City of Hamilton's Christmas lights video (29 Nov); the Prime Deals (playhouse and children's outerwear) from mid November are listed above. Facebook: https://www.facebook.com/GibbonsCompany/"
     },
     {
      "n": "A.S. Cooper",
      "when": "Facebook dormant since Oct 2020, parked (next check January)",
-     "t": "No current posts. ascooper.bm to be tried on the January parked-tier run."
+     "t": "No current posts. A page search on 1 Dec turned up A.S. Cooper & Sons, Ltd. at https://www.facebook.com/ascooperandsons (women's clothing, 100% recommend), to be read on the January parked-tier run."
     },
     {
      "n": "Marks & Spencer",
-     "when": "Posted 23 Nov, weekly",
-     "t": "Party season fashion and food posts (bow mini dress, checked coat, Jaffa cakes). No sale. Facebook: https://www.facebook.com/MarksandSpencerBermuda"
+     "when": "Posted about 30 Nov, weekly",
+     "t": "Holiday crackers and party season fashion posts; readable only signed in. No sale. Facebook: https://www.facebook.com/MarksandSpencerBermuda"
     },
     {
      "n": "English Sports Shop",
-     "when": "Posted 8 Nov, weekly",
-     "t": "Still the Bermuda photo feature (8 Nov) and the Alan Paine knitwear launch. No sale. Facebook: https://www.facebook.com/EnglishSportsShop/"
+     "when": "Posted 26 Nov, weekly",
+     "t": "An image only post on 26 Nov (not readable signed out) after the Alan Paine knitwear launch. No sale seen. Facebook: https://www.facebook.com/EnglishSportsShop/"
     },
     {
      "n": "Sportseller",
      "when": "Posted 15 Jan, weekly (sale page)",
-     "t": "Not re-read this week (page address not on file). Still the January 30% sale post; the next annual sale should be January 2027."
+     "t": "Not re-read (page address not on file). The annual January sale (30% off everything except Garmin) should come round again in January 2027."
     },
     {
      "n": "Makin' Waves",
      "when": "Posted 24 Jul, monthly",
-     "t": "Still the Bogg Bag feature. No sale."
+     "t": "Page found on 1 Dec by search: still the Bogg Bag feature (24 Jul). Surf shop, 11 Church Street. Facebook: https://www.facebook.com/makin.waves.9"
     },
     {
      "n": "TABS",
-     "when": "Posted 21 Aug, monthly",
-     "t": "Still the Bermuda shorts collection link. No sale."
+     "when": "Posted 13 Nov, weekly",
+     "t": "Page found on 1 Dec by search: \"Something festive is coming to TABS\" (13 Nov). Facebook: https://www.facebook.com/TABS.BermudaShorts"
     },
     {
      "n": "Laced",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "A Laced page turned up by web search but Facebook redirected to a login screen before it could be read; match unconfirmed. Facebook: https://www.facebook.com/p/Laced-100035046981242/"
+     "when": "Posted 28 Nov, weekly",
+     "t": "Read signed in on 1 Dec: a \"first look\" post of 28 Nov from the Hamilton shop, so the page is the right one and moves to the weekly tier. Facebook: https://www.facebook.com/p/Laced-100035046981242/"
     },
     {
      "n": "Milan Milan",
-     "when": "Posted 12 Nov, weekly",
-     "t": "Vegan pumpkin spice cake is still the November cake of the month (12 Nov). Facebook: https://www.facebook.com/MilanMilanBda/"
+     "when": "Posted 24 Nov, weekly",
+     "t": "Festive season post (wines, gifts, Italian pastries); the vegan pumpkin spice cake was November's cake of the month. Facebook: https://www.facebook.com/MilanMilanBda/"
     },
     {
      "n": "Waterfront Man",
-     "when": "Posted 20 Nov, weekly",
-     "t": "Menswear, 29 Front Street. 25% off with a Butterfield Mastercard on $200 or more (see offers above). Facebook: https://www.facebook.com/waterfrontman/"
+     "when": "Posted 27 Nov, weekly",
+     "t": "Black Friday savings extended through the weekend to 29 Nov (over); the Butterfield Mastercard 25% offer stands (see offers above). Facebook: https://www.facebook.com/waterfrontman/"
     },
     {
      "n": "Boyle, W.J. & Son",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Shoes, Queen Street. Web search found no Facebook page."
+     "when": "Not found, attempt 3, parked",
+     "t": "Shoes, Queen Street. Facebook page search signed in on 1 Dec found nothing; parked after three misses."
     },
     {
      "n": "Flatts Menswear (Bermudiana Arcade)",
-     "when": "Posted 22 Nov, weekly",
-     "t": "Storewide sale Thu 26 to Sat 28 Nov, 15% off CityLab, Dickies and Gildan and 25% off select fashion (see offers above). Facebook: https://www.facebook.com/p/Flatts-Menswear-Bermuda-100063477849836/"
+     "when": "Posted 25 Nov, weekly",
+     "t": "\"Nice and cozy\" product image (25 Nov); the storewide sale of 26 to 28 Nov is over. Facebook: https://www.facebook.com/p/Flatts-Menswear-Bermuda-100063477849836/"
     },
     {
      "n": "Stash (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Fashion and beauty. Web search found no page (Sargasso Sea lists a Stash Holistic Farmacy at 57 Front Street, a different shop)."
+     "when": "Not found, attempt 3, parked",
+     "t": "Fashion and beauty. Page search on 1 Dec found only the Washington Mall page and a Somerset \"Working Stash\"; parked after three misses."
     },
     {
      "n": "Sidekicks (Washington Mall)",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "A Side Kicks Footwear Shop page turned up by web search; not yet read, match unconfirmed. Facebook: https://www.facebook.com/p/Side-kicks-Footwear-Shop-100066787007790/"
+     "when": "Last post Sep 2022, parked",
+     "t": "Read signed in on 1 Dec: a Side kicks Footwear Shop page whose newest post (a thank you to customers) is from September 2022. Parked. Facebook: https://www.facebook.com/p/Side-kicks-Footwear-Shop-100066787007790/"
     },
     {
      "n": "Pirate's Port Ladies (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Women's clothing. Only Pirate's Port Marine came up."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found nothing; parked after three misses."
     },
     {
      "n": "Jazzy Boutique (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Women's clothing. Only overseas pages of the same name found."
+     "when": "Page found 1 Dec, unconfirmed, monthly",
+     "t": "A Jazzy's Boutique page (women's clothing, 806 followers, no location shown) turned up by search; not yet read, match unconfirmed. Facebook: https://www.facebook.com/jazzysboutique07"
     },
     {
      "n": "Revelation Clothing Boutique (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Clothing. Many same-name pages, none Bermuda."
+     "when": "Page found 1 Dec, unconfirmed, monthly",
+     "t": "A Revelation Clothing page (clothing brand, 157 followers) turned up by search; not yet read, match unconfirmed. Facebook: https://www.facebook.com/profile.php?id=100086461376246"
     },
     {
      "n": "Little Angels (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Children's clothing. Only overseas pages found."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found only overseas pages of the same name; parked after three misses."
     },
     {
      "n": "Accessory Box (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Accessories. No Bermuda page found."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found only a Botswana shop of the same name; parked after three misses."
     },
     {
      "n": "MyStiques (Bermudiana Arcade)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Accessories, purses, phone cases, small tech. No page found."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found nothing; parked after three misses."
     },
     {
      "n": "Washington Mall (mall page)",
-     "when": "Posted 22 Nov, weekly",
-     "t": "Bermy Cards and the Pokemon and Collectibles Show in the mall on Sat 21 Nov; holiday shopping kick-off with extended hours coming. No discount. Facebook: https://www.facebook.com/washingtonmallbda"
+     "when": "Posted 27 Nov, weekly",
+     "t": "New Layered Lara Bra at Holidae (27 Nov), after the Allure Adorn feature; the mall page plugs one tenant at a time. Facebook: https://www.facebook.com/washingtonmallbda"
     },
     {
      "n": "Atelerie",
-     "when": "Posted 20 Nov, weekly",
-     "t": "The holiday edit has arrived (Doen, Baum und Pferdgarten, Sea NY, Ulla Johnson), online at atelerietheshop.com. No discount. Facebook: https://www.facebook.com/atelerie/"
+     "when": "Posted 29 Nov, weekly",
+     "t": "Christmas table range (pinecone tablecloths, pomegranate napkins, painted candlesticks, runners to tree skirts) at 9 Reid Street. No sale. Facebook: https://www.facebook.com/atelerie/"
     },
     {
      "n": "Cassine",
-     "when": "Posted 21 Nov, weekly",
-     "t": "Pajama party video (21 Nov) after the 19 Nov Holiday Launch Party; no discount posted. Facebook: https://www.facebook.com/cassine.shop/"
+     "when": "Posted 29 Nov, weekly",
+     "t": "TV shopping show on ZBM TV9, replay Thu 3 Dec 8pm (see offers above). Facebook: https://www.facebook.com/cassine.shop/"
     },
     {
      "n": "Coral Coast Clothing",
@@ -593,18 +539,18 @@
     },
     {
      "n": "Urban Cottage",
-     "when": "Posted 4 Nov, weekly",
-     "t": "Still the 4 Nov new arrivals video; no sale. Moves to the monthly check if nothing new by 4 Dec. Facebook: https://www.facebook.com/p/Urban-Cottage-Bermuda-100083282615286/"
+     "when": "Posted 25 Nov, weekly",
+     "t": "\"All your favourites are back with some new additions\" (25 Nov video). No sale. Facebook: https://www.facebook.com/p/Urban-Cottage-Bermuda-100083282615286/"
     },
     {
      "n": "Island Trading",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Facebook: https://www.facebook.com/IslandTradingBda/"
+     "when": "Posted 28 Nov, weekly",
+     "t": "Read signed in on 1 Dec: home decor pieces in an island garden (28 Nov), so the page is live and moves to the weekly tier. No sale. Facebook: https://www.facebook.com/IslandTradingBda/"
     },
     {
      "n": "Big Savings Zone",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Discount store. Facebook: https://www.facebook.com/BigSavingsZone/"
+     "when": "Last post 2020, parked",
+     "t": "Read signed in on 1 Dec: the newest post is the 2020 closure notice (closed until Phase 3), nothing since. Parked. Facebook: https://www.facebook.com/BigSavingsZone/"
     },
     {
      "n": "Palm Lane Bermuda",
@@ -628,8 +574,8 @@
     },
     {
      "n": "Masters",
-     "when": "masters.bm promotions page, collector checked 20 Nov, weekly",
-     "t": "New Christmas giveaway poster found by the collector on 20 Nov (see offers above); November Specials poster still live to 30 Nov. Site: https://masters.bm/special-promotions/"
+     "when": "masters.bm promotions page, collector checked 1 Dec, weekly",
+     "t": "Christmas draw poster live, November specials ended 30 Nov, no December poster yet. https://masters.bm/special-promotions/"
     },
     {
      "n": "Baptiste",
@@ -648,8 +594,8 @@
     },
     {
      "n": "Brighton Nurseries",
-     "when": "Posted 18 Nov (as Bermuda Green Thumb), weekly",
-     "t": "The Quebec Fraser fir Christmas trees arrive by refrigerated container in a few weeks (28 Oct post), no pre-orders needed; an 18 Nov image post with no caption. Facebook: https://www.facebook.com/rocksandsucculents/"
+     "when": "Posted 29 Nov (as Bermuda Green Thumb), weekly",
+     "t": "A 36 second video on 29 Nov with no text; the Fraser firs were due by refrigerated container. Facebook: https://www.facebook.com/rocksandsucculents/"
     },
     {
      "n": "BAC Group",
@@ -663,8 +609,8 @@
     },
     {
      "n": "grow.bm",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Garden and hydroponics supplies. No Facebook page found by web search."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found nothing; parked after three misses."
     },
     {
      "n": "Price Busters",
@@ -673,8 +619,8 @@
     },
     {
      "n": "Kit n Caboodle",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Kitchen and homewares. Only overseas pages of the same name found."
+     "when": "Page found 1 Dec, unconfirmed, monthly",
+     "t": "A Kit N Caboodle page (shopping and retail, 1.9K followers, no location shown) turned up by search; not yet read, match unconfirmed. Facebook: https://www.facebook.com/kit.n.caboodle.7"
     },
     {
      "n": "Gibbons Home Store (Washington Mall)",
@@ -688,8 +634,8 @@
     },
     {
      "n": "The Harbourmaster (Washington Mall)",
-     "when": "Posted 20 Jan, monthly",
-     "t": "Still the January closing-down post (up to 50% off). Nothing newer, so the shop has probably closed; call 295-5333. Facebook: https://www.facebook.com/theharbourmasterbermuda/"
+     "when": "Closed, posted 20 Jan, parked",
+     "t": "Read signed in on 1 Dec: the January post says goodbye after almost 51 years as Bermuda's luggage and leather goods store, so the shop has closed. Parked. Facebook: https://www.facebook.com/theharbourmasterbermuda/"
     }
    ]
   },
@@ -708,38 +654,38 @@
     },
     {
      "n": "One Communications",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Facebook page found by web search; not yet read. Facebook: https://www.facebook.com/onecommbda/"
+     "when": "Posted 30 Nov, weekly",
+     "t": "Read signed in on 1 Dec: a look back at Thanksgiving (30 Nov). Posts regularly, so it moves to the weekly tier; no offer in the text. Facebook: https://www.facebook.com/onecommbda/"
     },
     {
      "n": "Digicel",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Facebook page found by web search; not yet read. Facebook: https://www.facebook.com/DigicelBermuda/"
+     "when": "Posted 26 Nov, weekly",
+     "t": "Read signed in on 1 Dec: Black Friday 27 and 28 Nov only, iPhone 17 or 17 Pro Max on Postpaid Plus at $125 a month (was $155) plus a free gift; over. Moves to the weekly tier. Facebook: https://www.facebook.com/DigicelBermuda/"
     },
     {
      "n": "Audio Visual Electronics",
-     "when": "Posted 22 Nov, weekly",
-     "t": "An electronics.bm link post (Element TVs) on 22 Nov; no prices in the post. Back on the weekly tier."
+     "when": "Posted 29 Nov, weekly",
+     "t": "electronics.bm sale link (29 Nov), no items or prices in the post. Facebook: https://www.facebook.com/audiovisualelectronics/"
     },
     {
      "n": "Sound Stage (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Electronics and music. No Bermuda page found by web search."
+     "when": "Page found 1 Dec, monthly",
+     "t": "Found by search: Sound Stage, DVD and video store, 20 Church Street (the Washington Mall address), so the match looks right; not yet read. Facebook: https://www.facebook.com/TheNewSoundStage"
     },
     {
      "n": "Sound Decision Ltd",
      "when": "Last post 26 Dec 2025, monthly",
-     "t": "Audio and electronics, 61 Church Street, 292-8158. Still the holiday hours post. Facebook: https://www.facebook.com/bdasounddecision/"
+     "t": "Read signed in on 1 Dec: still the Christmas 2025 hours post. 61 Church Street. Facebook: https://www.facebook.com/bdasounddecision/"
     },
     {
      "n": "Satronics Enterprises Ltd",
-     "when": "Posted 10 Mar, monthly",
-     "t": "Refrigeration, TV and electronics, 8 North Street. Still the March image post; also on Sargasso Sea. Facebook: https://www.facebook.com/satronicsenterprises/"
+     "when": "Posted 30 Nov, weekly",
+     "t": "Read signed in on 1 Dec: an image only post on 30 Nov, so the page is active again and moves to the weekly tier. Facebook: https://www.facebook.com/satronicsenterprises/"
     },
     {
      "n": "Gear and Gadget",
-     "when": "Posted 5 Oct, monthly",
-     "t": "Still the 5 Oct video post, no sale; more than 30 days old, so it moves to the monthly check. Facebook: https://www.facebook.com/GNGBermuda/"
+     "when": "Posted 27 Nov, weekly",
+     "t": "Read signed in on 1 Dec: \"Black Friday Unlocked\" (27 Nov, details in the video), over. Moves to the weekly tier. Facebook: https://www.facebook.com/GNGBermuda/"
     },
     {
      "n": "Bluewave (Washington Mall)",
@@ -748,13 +694,13 @@
     },
     {
      "n": "CPR Cell Phone Repair (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Only the US franchise pages came up."
+     "when": "Page found 1 Dec, monthly",
+     "t": "Found by search: CPR Cell Phone Repair Bermuda (local business, 24 followers); not yet read. Facebook: https://www.facebook.com/profile.php?id=100063650726131"
     },
     {
      "n": "Logic (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "No Bermuda page found by web search."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found nothing; parked after three misses."
     }
    ]
   },
@@ -763,13 +709,13 @@
    "shops": [
     {
      "n": "Phoenix Stores",
-     "when": "Posted 17 Nov, weekly",
-     "t": "Senior Appreciation Day 20% off was Wed 18 Nov and the Christmas Drop ran 16 to 19 Nov, both over. Facebook: https://www.facebook.com/phoenixstores.bm"
+     "when": "Posted 29 Nov, weekly",
+     "t": "Sunday hours image (29 Nov); no Christmas Drop since mid November. Facebook: https://www.facebook.com/phoenixstores.bm"
     },
     {
      "n": "People's Pharmacy",
-     "when": "Posted 19 Nov, weekly",
-     "t": "tgin curly hair care now stocked, Little Tikes toys in for Christmas, People's Card discount reminder. No sale. Facebook: https://www.facebook.com/PeoplesPharmacyBermuda"
+     "when": "Posted 20 Nov, weekly",
+     "t": "Cold versus flu talk show clip (20 Nov). No sale. Facebook: https://www.facebook.com/PeoplesPharmacyBermuda"
     },
     {
      "n": "My Pharmacy",
@@ -784,27 +730,27 @@
     {
      "n": "Natural Mystic Hub",
      "when": "Posted 1 Sep, monthly",
-     "t": "Health food shop, 56 Reid Street, 295-8875. Still the Mystic salads post; menu on the Eats side. Facebook: https://www.facebook.com/p/Natural-Mystic-Hub-100049167347010/"
+     "t": "Read signed in on 1 Dec: still the Mystic Salads are back post (1 Sep). Facebook: https://www.facebook.com/p/Natural-Mystic-Hub-100049167347010/"
     },
     {
      "n": "Argus Optical Company",
-     "when": "Posted 2 Mar, monthly",
-     "t": "Glasses and eye care, 11 Parliament Street. Still the new optometrist post. Facebook: https://www.facebook.com/p/Argus-Optical-Sunwear-100057327105563/"
+     "when": "Last post Dec 2020, parked",
+     "t": "Read signed in on 1 Dec: the newest post is a Black Friday 2020 promotion, so the page is dormant. Parked. Facebook: https://www.facebook.com/p/Argus-Optical-Sunwear-100057327105563/"
     },
     {
      "n": "Sunglass and Watch Shop",
-     "when": "Posted 21 Nov, weekly",
-     "t": "Black Friday week, up to 70% off sunglasses and watches to Sat 28 Nov (see offers above). 15 Reid Street. Back on the weekly tier."
+     "when": "Posted 26 Nov, weekly",
+     "t": "Black Friday (up to 70% off, extra 10% off sunglasses) ended Sat 28 Nov. 15 Reid Street, 8am to 5pm. Facebook: https://www.facebook.com/sunglassandwatchshop/"
     },
     {
      "n": "Lili Bermuda (The Bermuda Perfumery)",
-     "when": "Newest visible post 5 Sep, monthly",
-     "t": "The 2 Nov VIP50 post is no longer visible signed out; the newest post shown is the 5 Sep US Open feature, so the page moves to the monthly check. Facebook: https://www.facebook.com/LiliBermuda/"
+     "when": "Posted 29 Nov, weekly",
+     "t": "Read signed in on 1 Dec: free gift this weekend only with eau de parfum (29 Nov, over). Posts weekly, so it moves to the weekly tier. Facebook: https://www.facebook.com/LiliBermuda/"
     },
     {
      "n": "Salt + Cedar",
-     "when": "Posted 22 Nov, weekly",
-     "t": "\"Platinum Party Glow loading\" teaser (22 Nov); the Advent Goody Bag pre-order (14 Nov) is listed above."
+     "when": "Posted 27 Nov, weekly",
+     "t": "Taza chocolate is back for the holidays (27 Nov); Advent Goody Bag pick up this week (see offers above). Facebook: https://www.facebook.com/saltandcedarbda/"
     }
    ]
   },
@@ -823,38 +769,38 @@
     },
     {
      "n": "The Chef Shop (International Imports)",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "An International Imports (The Chef's Shop) page turned up by web search; not yet read. Facebook: https://www.facebook.com/profile.php?id=677933389244354"
+     "when": "Unofficial page, no posts, parked",
+     "t": "The address on file is an unofficial Facebook place page (44 Par-La-Ville Road, 292-1661) with no posts, read signed in on 1 Dec. Parked; the shop has no page of its own that search can find."
     },
     {
      "n": "59 Front Street",
-     "when": "Posted 20 Nov, weekly",
-     "t": "\"A Pink Christmas\" Supriya Beauty post (20 Nov); no prices."
+     "when": "Posted 29 Nov, weekly",
+     "t": "Sunday hours image (29 Nov). Facebook: https://www.facebook.com/fiftyninefront/"
     },
     {
      "n": "Treats Limited (Washington Mall)",
-     "when": "Posted 18 Nov, weekly",
-     "t": "Crystal and Cane flavour of the week: Emerald Isle (pear, green apple and lime), 18 Nov."
+     "when": "Posted 29 Nov, weekly",
+     "t": "Peelerz matcha strawberry and cherry blossom candy (29 Nov). No sale. Facebook: https://www.facebook.com/TreatsLimited/"
     },
     {
      "n": "Exotica (Washington Mall)",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Gifts. No Bermuda page found by web search."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found nothing; parked after three misses."
     },
     {
      "n": "Ocean Ave (Washington Mall)",
-     "when": "Could not read 3 Nov, attempt 2, monthly",
-     "t": "Facebook still shows \"content isn't available\" signed out. Facebook: https://www.facebook.com/oceanavebda/"
+     "when": "Last post Aug 2023, parked",
+     "t": "Read signed in on 1 Dec: the newest post is from August 2023. Parked. Facebook: https://www.facebook.com/oceanavebda/"
     },
     {
      "n": "Flying Colours",
-     "when": "Posted 4 Nov, weekly",
-     "t": "Still the 4 Nov \"selling fast\" video; no sale. Moves to the monthly check if nothing new by 4 Dec. Facebook: https://www.facebook.com/flyingcoloursbermuda/"
+     "when": "Posted 27 Nov, weekly",
+     "t": "Black Friday 20% off sweatshirts and sweatpants ended Sat 28 Nov. Facebook: https://www.facebook.com/FlyingColoursBermuda/"
     },
     {
      "n": "The Stationery Store / Home Department",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Facebook: https://www.facebook.com/stationerystorebda/"
+     "when": "Last post Sep 2025, parked",
+     "t": "Read signed in on 1 Dec: the newest item is a cover photo change of 9 Sep 2025, over a year ago. Parked. Facebook: https://www.facebook.com/stationerystorebda/"
     }
    ]
   },
@@ -873,28 +819,28 @@
     },
     {
      "n": "Front Street Liquors",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "No Facebook page found by web search."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found nothing; parked after three misses."
     },
     {
      "n": "Discovery Wines",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "5 Bakery Lane, 296-9463, also on Sargasso Sea. Facebook: https://www.facebook.com/profile.php?id=105191659645182"
+     "when": "Unofficial page, no posts, parked",
+     "t": "The address on file is an unofficial place page (discoverywines.bm, 296-9463) with no posts, read signed in on 1 Dec. Parked."
     },
     {
      "n": "Two Rock Wines",
-     "when": "Could not read 3 Nov (18+ login wall), monthly",
-     "t": "Facebook page is behind an 18+ login wall signed out. Facebook: https://www.facebook.com/tworockwines/"
+     "when": "Posted 27 Nov, weekly",
+     "t": "Read signed in on 1 Dec: Black Friday sale post (27 Nov, details in the image), over. Posts seasonally, so it moves to the weekly tier. 8 Harvey Road. Facebook: https://www.facebook.com/tworockwines/"
     },
     {
      "n": "Chatham House (cigars)",
      "when": "Posted 22 Jan, monthly",
-     "t": "Cigar shop. Still a January humidor post. Facebook: https://www.facebook.com/people/Chatham-House-Bermuda/100063282036352/"
+     "t": "Read signed in on 1 Dec: still the Quai d'Orsay travel humidor post (22 Jan). Facebook: https://www.facebook.com/people/Chatham-House-Bermuda/100063282036352/"
     },
     {
      "n": "The Smoke Shop",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Facebook: https://www.facebook.com/SmokShopHam (also on Sargasso Sea)"
+     "when": "Last post Apr 2022, parked",
+     "t": "Read signed in on 1 Dec: custom tumblers $12 to $15 (April 2022) is the newest post. Parked. Facebook: https://www.facebook.com/SmokShopHam"
     }
    ]
   },
@@ -908,8 +854,8 @@
     },
     {
      "n": "Lifestyle Furniture",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Facebook page found by web search; not yet read. Facebook: https://www.facebook.com/LifestyleFurnitureBDA/"
+     "when": "Last post Jan 2023, parked",
+     "t": "Read signed in on 1 Dec: the page's newest post is the January 2023 grand opening giveaway, and the page now carries the Ashley Furniture Homestore Bermuda name. Parked. Facebook: https://www.facebook.com/LifestyleFurnitureBDA/"
     },
     {
      "n": "Orange Bay Company",
@@ -918,8 +864,8 @@
     },
     {
      "n": "Habitat ReStore",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Habitat for Humanity ReStore shop. Facebook: https://www.facebook.com/ReStoreBermuda/"
+     "when": "Last post Feb 2023, parked",
+     "t": "Read signed in on 1 Dec: a February 2023 fundraiser is the newest post. Parked. Facebook: https://www.facebook.com/ReStoreBermuda/"
     },
     {
      "n": "Spencer Deals",
@@ -928,23 +874,23 @@
     },
     {
      "n": "The Island Shop",
-     "when": "Posted 22 Nov, weekly",
-     "t": "Festive Bermuda cushion and a reminder that the Christmas Boat Parade is Sat 12 Dec (22 Nov). No sale."
+     "when": "Posted 29 Nov, weekly",
+     "t": "Barbara's beaded coin purses as stocking stuffers (29 Nov). No sale. Facebook: https://www.facebook.com/TheIslandShopBermuda/"
     },
     {
      "n": "1609 Design",
-     "when": "Posted 18 Dec 2025, monthly",
-     "t": "Home and gift shop. The 10th anniversary 10% off was December 2025. Facebook: https://www.facebook.com/1609design/"
+     "when": "Posted 27 Jul, monthly",
+     "t": "Read signed in on 1 Dec: still the Cup Match 2026 post (27 Jul). Old Cellar Lane, 47 Front Street. Facebook: https://www.facebook.com/1609design/"
     },
     {
      "n": "BSR Furniture Gallery",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Facebook: https://www.facebook.com/p/BSR-Furniture-100090572682396/"
+     "when": "Wrong page, attempt 3, parked",
+     "t": "The BSR Furniture page on file turned out to be an Indonesian wedding chair maker (read signed in on 1 Dec), and no Bermuda page was found. Parked."
     },
     {
      "n": "Frameworks",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Picture framing at ESC Limited. Facebook: https://www.facebook.com/frameworksbda/"
+     "when": "Last post Nov 2023, parked",
+     "t": "Read signed in on 1 Dec: a November 2023 status update (content no longer available) is the newest post. Parked. Facebook: https://www.facebook.com/frameworksbda/"
     }
    ]
   },
@@ -953,13 +899,13 @@
    "shops": [
     {
      "n": "Crisson",
-     "when": "Posted 23 Nov, weekly",
-     "t": "Crisson Silver gift post (23 Nov); Black Friday week up to 40% off Pandora is listed above."
+     "when": "Posted 29 Nov, weekly",
+     "t": "Holiday wish list new arrivals video (29 Nov); the Black Friday Pandora week is over. Facebook: https://www.facebook.com/crissonbermuda/"
     },
     {
      "n": "Astwood Dickinson",
-     "when": "Posted 21 Nov, weekly",
-     "t": "Black Friday sale, up to 75% off jewellery and watches to Sat 28 Nov (see offers above). 25 Front Street."
+     "when": "Posted 27 Nov, weekly",
+     "t": "Longines HydroConquest campaign video (27 Nov); the Black Friday sale ended Sat 28 Nov. Facebook: https://www.facebook.com/astwooddickinson/"
     },
     {
      "n": "Swiss Timing Ltd (Washington Mall)",
@@ -969,17 +915,17 @@
     {
      "n": "Alexandra Mosher Studio Jewellery",
      "when": "Posted 26 Oct, monthly",
-     "t": "Still the 26 Oct studio post; over 30 days without a post, so checked monthly from 1 Dec. 5 Front Street."
+     "t": "Still the 26 Oct studio video; 36 days without a post, so monthly. Facebook: https://www.facebook.com/alexandramosherstudio"
     },
     {
      "n": "Walker Christopher",
-     "when": "Posted 9 Sep, monthly",
-     "t": "Sapphire, emerald and ruby bezel-set bracelets and eternity bands; no sale. Facebook: https://www.facebook.com/walkerchrisbda/"
+     "when": "Last post Dec 2024, parked",
+     "t": "Read signed in on 1 Dec: diamond bangles (3 Dec 2024) is the newest post, about two years old. Parked. Facebook: https://www.facebook.com/walkerchrisbda/"
     },
     {
      "n": "Davidrose Jewelry",
-     "when": "Posted 22 Nov, weekly",
-     "t": "The Mary Prince Ring (22 Nov), in store or online; no price in the post."
+     "when": "Posted 26 Nov, weekly",
+     "t": "New Diamond Martini Studs, in store only (26 Nov). No sale. Facebook: https://www.facebook.com/DavidroseStudio/"
     }
    ]
   },
@@ -988,23 +934,23 @@
    "shops": [
     {
      "n": "The Tuck Shop",
-     "when": "Posted 22 Nov, weekly",
-     "t": "Organic extra virgin olive oil feature (22 Nov); no prices. Southampton."
+     "when": "Posted 29 Nov, weekly",
+     "t": "Gingerbread houses and kits to order (see offers above). Facebook: https://www.facebook.com/tuckshopbermuda/"
     },
     {
      "n": "Hamma Galleries",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Art gallery. Facebook: https://www.facebook.com/p/Hamma-Galleries-100034534342427/"
+     "when": "Posted 10 Nov, weekly",
+     "t": "Read signed in on 1 Dec: Remembrance Day closure notice (10 Nov); under 30 days, so weekly. Facebook: https://www.facebook.com/p/Hamma-Galleries-100034534342427/"
     },
     {
      "n": "Windjammer Gallery",
-     "when": "Not found, attempt 1, monthly retry",
-     "t": "Art gallery. No Facebook page found by web search."
+     "when": "Not found, attempt 2, monthly retry",
+     "t": "Page search on 1 Dec found nothing; one more try in January."
     },
     {
      "n": "Masterworks Shop",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "Museum shop at Masterworks, Botanical Gardens. Facebook: https://www.facebook.com/masterworksmuseum/"
+     "when": "Posted 30 Nov, weekly",
+     "t": "Read signed in on 1 Dec: the museum page posts most days (Story Time at the Museum, 30 Nov); nothing on the shop. Weekly. Facebook: https://www.facebook.com/masterworksmuseum/"
     }
    ]
   },
@@ -1013,23 +959,23 @@
    "shops": [
     {
      "n": "Pet Shop Bermuda",
-     "when": "Page found 3 Nov, could not read (login redirect), monthly",
-     "t": "A \"The Pet Shop Hamilton\" page and a Pet Stop page turned up by web search; neither read yet. Facebook: https://www.facebook.com/thepetfoodshophamilton/"
+     "when": "Posted 26 May, monthly",
+     "t": "Read signed in on 1 Dec: The Pet Shop Hamilton's newest post is 15% off kennels and blankets from 26 May, long past. Facebook: https://www.facebook.com/thepetfoodshophamilton/"
     },
     {
      "n": "Pic-a-Pet",
      "when": "Posted 6 Nov, weekly",
-     "t": "Still the Thankful Paws spa package with 10% off dog treats (see offers above). 28 Queen Street."
+     "t": "Still the Thankful Paws spa package (see offers above). Facebook: https://www.facebook.com/picapetbermuda/"
     },
     {
      "n": "Noah's Ark",
-     "when": "Posted 7 Nov, weekly",
-     "t": "\"Beginning to look a lot like\" Christmas stock post (7 Nov); no prices. 3 Marsh Lane, Devonshire."
+     "when": "Posted 27 Nov, weekly",
+     "t": "Christmas savings for every pet, in store and at noahsark.bm (see offers above). Facebook: https://www.facebook.com/NoahsArkBermuda/"
     },
     {
      "n": "Boats and Barks",
-     "when": "Posted 22 Nov, weekly",
-     "t": "New goodies unboxed daily, Fri to Wed 10am to 5pm, or online at boatsnbarks.com with delivery (22 Nov)."
+     "when": "Posted 25 Nov, weekly",
+     "t": "WOOF Pupsicle treats, free island wide delivery from boatsnbarks.com (25 Nov). Facebook: https://www.facebook.com/boatsnbarks/"
     }
    ]
   },
@@ -1038,23 +984,23 @@
    "shops": [
     {
      "n": "Marine Locker",
-     "when": "Posted 29 Aug, monthly",
-     "t": "Video post; Sea-Doo 2027 lineup shared 24 Aug. No sale. Facebook: https://www.facebook.com/marinelocker/"
+     "when": "Posted 1 Sep, monthly",
+     "t": "Read signed in on 1 Dec: still the Labour Day sale post (1 Sep). Facebook: https://www.facebook.com/marinelocker/"
     },
     {
      "n": "PW Marine",
-     "when": "Posted 19 Nov, weekly",
-     "t": "Seasonal engine service reminder (19 Nov); no offer."
+     "when": "Posted 26 Nov, weekly",
+     "t": "Gift cards $25 to $150 (see offers above). Facebook: https://www.facebook.com/pwmarinebermuda/"
     },
     {
      "n": "Isolated Surf Shop",
      "when": "Last post 6 Dec 2025, monthly",
-     "t": "Still the surf contest post. Facebook: https://www.facebook.com/isolatedsurf/"
+     "t": "Read signed in on 1 Dec: still the end of the 2025 season post. Facebook: https://www.facebook.com/isolatedsurf/"
     },
     {
      "n": "Winners Edge Bike Shop",
      "when": "Last post 6 Dec 2025, monthly",
-     "t": "Still the December image post. Facebook: https://www.facebook.com/winnersedgebermuda/"
+     "t": "Read signed in on 1 Dec: an image only post of 6 Dec 2025 is the newest. Facebook: https://www.facebook.com/winnersedgebermuda/"
     }
    ]
   },
@@ -1063,18 +1009,18 @@
    "shops": [
     {
      "n": "The Princess Resort Shop",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Only the Hamilton Princess hotel page came up."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found only the Hamilton Princess hotel page and Bermuda Born (bags, at the Resort Shop); parked after three misses."
     },
     {
      "n": "Pink Cabana",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "Only the Hamilton Princess hotel page came up."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found nothing; parked after three misses."
     },
     {
      "n": "Blank Canvas",
-     "when": "Not found, attempt 2, monthly retry",
-     "t": "No Bermuda page found by web search."
+     "when": "Not found, attempt 3, parked",
+     "t": "Page search on 1 Dec found only overseas pages of the same name; parked after three misses."
     }
    ]
   }
@@ -1191,7 +1137,7 @@
      "dl": "Sargasso Sea (Hamilton), Hook (St. George's)",
      "menu": "https://mrchickenbda.com",
      "fb": "https://www.facebook.com/mrchickenbermuda",
-     "t": "Hiring posts on 12 and 15 Nov for Hamilton and Somerset; no deals. The codfish breakfast plug (7 Nov) was the last food post.",
+     "t": "Hiring posts on 12, 15 and 23 Nov for Hamilton and Somerset; no deals. The codfish breakfast plug (7 Nov) was the last food post.",
      "mids": [
       "260192"
      ]
@@ -1270,7 +1216,7 @@
      "dl": "Own delivery (island-wide)",
      "menu": "http://www.fourstar.bm",
      "fb": "https://www.facebook.com/FourstarBermuda/",
-     "t": "Pizza plus Indian, Chinese and grill menus from the same hubs. November pizza of the month is Chicken Tikka (10 in and 14 in), order at foodhub.bm; no price posted."
+     "t": "Pizza plus Indian, Chinese and grill menus from the same hubs. November's pizza of the month (Chicken Tikka) ended 30 Nov; December's not yet posted. Order at foodhub.bm."
     },
     {
      "n": "Pizza House",
@@ -1282,7 +1228,7 @@
      "dl": "Takeout only; Sargasso Sea",
      "menu": "https://sargassosea.app/en/store/Shelly-Bay-Pizza-House/1537569",
      "fb": "https://www.facebook.com/pizzahousebermuda/",
-     "t": "Southside 441-293-5700. Monthly and daily specials in store. Facebook page showed \"content isn't available\" on 20 Nov even when signed in, so it may be restricted or gone; Sargasso Sea lists a Shelly Bay Pizza House.",
+     "t": "Southside 441-293-5700. Monthly and daily specials in store. The Facebook address on file is dead (not found on 30 Nov); Sargasso Sea lists a Shelly Bay Pizza House.",
      "mids": [
       "1537569"
      ]
@@ -1312,7 +1258,7 @@
      "dl": "Sargasso Sea",
      "menu": "https://specialityinn.bm/menus/",
      "fb": "https://www.facebook.com/SpecialityInn",
-     "t": "Pasta Extravaganza Mon to Wed; all-day breakfast. The specials page (updated 14 Nov) carries the American Thanksgiving 2026 menu and Family Pack Meals, prices in the images only. Facebook feed showed older posts on 17 Nov.",
+     "t": "Pasta Extravaganza Mon to Wed; all-day breakfast. The specials page (read 1 Dec) still shows the Thanksgiving menu, Family Pack Meals and a pizza kit, prices in the images only. Closed Sundays and public holidays.",
      "mids": [
       "303824"
      ]
@@ -1357,7 +1303,7 @@
      "dl": "Sargasso Sea",
      "menu": "http://www.latrattoria.bm",
      "fb": "https://www.facebook.com/LaTrattoriaBermuda",
-     "t": "Wood-fired oven. November set menu Autunno sull'Oceano to 30 Nov: two courses $35 at lunch, three courses $59 at dinner. latrattoria.bm/specials has the senior discount and buffet posters.",
+     "t": "Wood-fired oven. Panto nights 3 to 12 Dec: open for dinner from 4:30pm, 10% off for ticket holders on show days. The latrattoria.bm specials page was empty on 1 Dec.",
      "mids": [
       "289743"
      ]
@@ -1497,7 +1443,7 @@
      "dl": "Sargasso Sea",
      "menu": "http://www.loriental.bm/",
      "fb": "https://www.facebook.com/LOrientalBermuda/",
-     "t": "Sushi bar and teppanyaki; takeout available. Asian buffet Mon and Tue evenings through November, Japan featured 16, 17, 23 and 24 Nov: $49.75, $59.75 with dessert, children $25.",
+     "t": "Sushi bar and teppanyaki; takeout available. Asian buffet Mon and Tue evenings: $49.75, $59.75 with dessert, children $25; December's featured cuisine not yet posted.",
      "mids": [
       "189098"
      ]
@@ -1554,7 +1500,7 @@
      "dl": "",
      "menu": "http://www.harbourfront.bm",
      "fb": "https://www.facebook.com/HarbourfrontBM",
-     "t": "Sushi bar inside the seafood restaurant."
+     "t": "Sushi bar inside the seafood restaurant. Thanksgiving specials ran 26 Nov; reservations 295-4207."
     },
     {
      "n": "Yashi at Henry VIII",
@@ -1565,8 +1511,8 @@
      "hrs": "Mon–Sat 12–10pm; Sun 12–3pm and 5:30–10pm",
      "dl": "Sargasso Sea",
      "menu": "http://www.henrys.bm/",
-     "fb": "https://www.facebook.com/henrysbermuda/",
-     "t": "Sushi bar inside the pub.",
+     "fb": "https://www.facebook.com/henryviiibermuda",
+     "t": "Sushi bar inside the pub. The henrysbermuda address is dead; a page search on 1 Dec found Henry VIII Bermuda (restaurant, 1.4K followers) at https://www.facebook.com/henryviiibermuda, not yet read.",
      "mids": [
       "298626"
      ]
@@ -1722,7 +1668,7 @@
      "dl": "Sargasso Sea",
      "menu": "https://sargassosea.app/en/store/spot-restaurant-and-bar/1092062",
      "fb": "https://www.facebook.com/Spot-Restaurant-Bar-100617708925841/",
-     "t": "Counter diner since 1941; Sunday codfish breakfast. Facebook posted on 13 Nov (fresh Bermuda lobster and local wahoo) and 6 Nov, so it is open; Sargasso Sea showed it closed on the evening of 16 Nov, so phone 292-6293 for delivery.",
+     "t": "Counter diner since 1941; Sunday codfish breakfast. Facebook posted a thank you clip on 27 Nov and lobster and wahoo posts in mid November, so it is open; phone 292-6293 for delivery.",
      "mids": []
     },
     {
@@ -1750,7 +1696,7 @@
      "dl": "",
      "menu": "http://www.islandcuisine.org/",
      "fb": "https://www.facebook.com/islandcuisinesouthampton/",
-     "t": "Breakfast all day. Image posts to 16 Nov (dine in or take out, 238-3287); no deal."
+     "t": "Breakfast all day. Family meals $48 per meal, dine in or take out, 238-3287 (26 Nov)."
     },
     {
      "n": "Munchies By The Sea",
@@ -1777,7 +1723,7 @@
      "dl": "Hook",
      "menu": "https://www.wahoosbermuda.com",
      "fb": "https://www.facebook.com/wahoosbermuda",
-     "t": "Fish chowder and daily blackboard specials; Bermuda lobster menu in season (post about 15 Nov). Christmas party bookings open at wahoosbermuda.com."
+     "t": "Fish chowder and daily blackboard specials; Bermuda lobster menu in season. Thanksgiving dinner was $48 a head; Christmas party bookings open at wahoosbermuda.com."
     },
     {
      "n": "St. David's Seafood & Grill",
@@ -2972,7 +2918,7 @@
      "dl": "",
      "menu": "",
      "fb": "",
-     "t": "Southern-style fried chicken, macaroni pie; page not yet found. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "Southern-style fried chicken, macaroni pie; page not yet found. Facebook page search signed in on 1 Dec found nothing; next try in January."
     },
     {
      "n": "Snackie Lady",
@@ -2984,7 +2930,7 @@
      "dl": "",
      "menu": "",
      "fb": "",
-     "t": "Fried chicken, fish and Bermudian sides; page not yet found. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "Fried chicken, fish and Bermudian sides; page not yet found. Facebook page search signed in on 1 Dec found nothing; next try in January."
     },
     {
      "n": "Huck's / Country Kitchen",
@@ -2996,7 +2942,7 @@
      "dl": "",
      "menu": "",
      "fb": "",
-     "t": "No page found. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "No page found. Facebook page search signed in on 1 Dec found nothing; next try in January."
     },
     {
      "n": "Chops Express",
@@ -3008,7 +2954,7 @@
      "dl": "",
      "menu": "",
      "fb": "",
-     "t": "Hot lunches and rotisserie counter; page not yet found. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "Hot lunches and rotisserie counter; page not yet found. Facebook page search signed in on 1 Dec found nothing; next try in January."
     },
     {
      "n": "Take Five Express",
@@ -3020,7 +2966,7 @@
      "dl": "",
      "menu": "",
      "fb": "",
-     "t": "Old Washington Mall site is now Buzz; may be closed. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "Old Washington Mall site is now Buzz; may be closed. Facebook page search signed in on 1 Dec found nothing; next try in January."
     },
     {
      "n": "MISO",
@@ -3032,7 +2978,7 @@
      "dl": "",
      "menu": "",
      "fb": "",
-     "t": "Made-to-order rolls and poke; page not yet found. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "Made-to-order rolls and poke; page not yet found. Facebook page search signed in on 1 Dec found nothing; next try in January."
     },
     {
      "n": "Little India / Sultan's Curry",
@@ -3044,7 +2990,7 @@
      "dl": "",
      "menu": "",
      "fb": "",
-     "t": "Express curry counter; not on the Jan 2025 government list, so may have closed. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "Express curry counter; not on the Jan 2025 government list, so may have closed. Facebook page search signed in on 1 Dec found nothing; next try in January."
     },
     {
      "n": "Solo Pizza",
@@ -3056,7 +3002,7 @@
      "dl": "",
      "menu": "",
      "fb": "",
-     "t": "Express pizzeria; not on the Jan 2025 government list, so may have closed. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "Express pizzeria; not on the Jan 2025 government list, so may have closed. Facebook page search signed in on 1 Dec found nothing; next try in January."
     },
     {
      "n": "FryDay's",
@@ -3068,7 +3014,7 @@
      "dl": "",
      "menu": "https://frydaysbouncepark.com",
      "fb": "",
-     "t": "Burgers, wings, shakes; only the Dockyard bounce park site found so far. Retry 3 Nov: Facebook search is not available signed out and web search found no page (attempt 2)."
+     "t": "Burgers, wings, shakes. A page search signed in on 1 Dec found two small FryDays Bermuda pages (https://www.facebook.com/profile.php?id=100063647404588 with 159 followers, and a 2 follower page); neither read yet, match unconfirmed."
     }
    ]
   }
@@ -3077,56 +3023,62 @@
   {
    "shop": "La Trattoria",
    "cat": "Pizza / Italian",
-   "what": "Thanksgiving buffet on Thu 26 Nov: turkey, ham and pizza in one place, $32.50 at lunch and $39.75 at dinner plus service charge, the last buffet until 2027; call 295-1877 or book online and mention 'Buffet' (latrattoria.bm/reservation). A Thanksgiving takeout menu for lunch or dinner is also on (295-1877 or info@trattoria.bm). The November set menu, Autunno sull'Oceano, runs to 30 Nov (two courses $35 at lunch, three courses $59 at dinner). The latrattoria.bm specials page also shows a 15% senior discount card and a pizza, pasta and salad buffet image (no days or prices in the text; call 295-1877).",
-   "meta": "Facebook posts 19 and 20 Nov, website read 24 Nov; buffet Thu 26 Nov, set menu to 30 Nov"
-  },
-  {
-   "shop": "L'Oriental",
-   "cat": "Sushi / Asian",
-   "what": "All you can eat Asian buffet every Monday and Tuesday evening, Japan featured on 23 and 24 Nov (tonight is the last Japan night): $49.75 a person, $59.75 with dessert, children 10 and under $25, plus service charge. Book on 296-4477 or loriental.bm/reservations and mention 'Buffet'. Sake is now served on the balcony over Bermudiana Road (20 Nov post).",
-   "meta": "Facebook posts 16 to 20 Nov; Tue 24 Nov is the last Japan night"
+   "what": "Panto nights: open for dinner from 4:30pm on the BMDS pantomime days, Thu 3 to Sat 12 Dec, and ticket holders get 10% off on the day or night of the show they are attending. Call 295-1877 or book at latrattoria.bm/reservation. The November set menu and the Thanksgiving buffet are over; the website specials page now shows only the newsletter sign up.",
+   "meta": "Facebook post 27 Nov, website read 1 Dec; 3 to 12 Dec"
   },
   {
    "shop": "Misaki Sushi",
    "cat": "Sushi",
-   "what": "Daily specials posted each morning on Facebook as a menu image. Saturday and Sunday specials (21 Nov) were seven special rolls (salmon, tempura, yellowtail, wahoo, tuna, torched salmon belly nigiri) plus a special lobster roll at $29 and four bowls: grilled local bonito with Korean BBQ sauce $26, panko crusted local wahoo $26, grilled local red hind with stir fry veggies $28 and Szechuan grilled shrimp $25. Tuesday to Friday specials followed the same pattern. 5 Burnaby Street, 296-7254; open 11am to 9:30pm Mon to Sat, Sunday 4 to 9pm.",
-   "meta": "Facebook posts 17 to 21 Nov, read signed in 24 Nov; a new sheet each day"
+   "what": "Daily specials posted each morning on Facebook as a menu image (Monday Specials on 30 Nov, Saturday and Sunday Specials on 28 Nov); recent sheets ran special rolls plus local fish bowls at $25 to $28 and a lobster roll at $29. 5 Burnaby Street, 296-7254; open 11am to 9:30pm Mon to Sat, Sunday 4 to 9pm.",
+   "meta": "Facebook posts 28 and 30 Nov, read signed in 1 Dec; a new sheet each day"
+  },
+  {
+   "shop": "Harbourfront",
+   "cat": "Sushi / seafood",
+   "what": "Thanksgiving specials ran with the regular a la carte menu on Thu 26 Nov (dinner only that day). Reservations 295-4207 or harbourfront.bm/reservations.",
+   "meta": "Facebook post 25 Nov; Thanksgiving over, watch for the Christmas menu"
+  },
+  {
+   "shop": "Wahoo's Bistro & Patio",
+   "cat": "Local takeout",
+   "what": "Three course Thanksgiving dinner was $48 a person plus 18% service (26 Nov, over). Christmas party bookings open for groups of 10 to 180 on the harbour in St. George's at wahoosbermuda.com; Bermuda lobster menu in season.",
+   "meta": "Facebook posts 18 and 26 Nov"
+  },
+  {
+   "shop": "Island Cuisine",
+   "cat": "Local takeout",
+   "what": "Family meals at $48 per meal, dine in or take out, 238-3287 (26 Nov image post).",
+   "meta": "Facebook post 26 Nov; no end date"
   },
   {
    "shop": "Four Star",
    "cat": "Pizza",
-   "what": "Pizza of the month for November: the Indian pizza (Chicken Tikka) in 10 in and 14 in, November only. Order at foodhub.bm, call in, walk in or delivery.",
-   "meta": "Facebook post 20 Nov; to 30 Nov"
-  },
-  {
-   "shop": "Milan Milan",
-   "cat": "Food / gifts",
-   "what": "Vegan pumpkin spice cake (pecans, spiced frosting) is the November cake of the month, by the slice in the cafe. The Thanksgiving doughnut pre-order closed Fri 20 Nov.",
-   "meta": "Facebook post 12 Nov; through November"
+   "what": "The November pizza of the month (Chicken Tikka Indian pizza) ended 30 Nov; no December pizza posted by Mon 30 Nov. Order at foodhub.bm, call in, walk in or delivery.",
+   "meta": "Facebook post 20 Nov; watch for December's pizza"
   },
   {
    "shop": "Speciality Inn",
    "cat": "Pizza / family",
-   "what": "American Thanksgiving 2026 menu and Family Pack Meals are on the specials page (prices only in the images, call 236-3133). Pasta Extravaganza runs Monday to Wednesday. The Facebook page's newest post is from April.",
-   "meta": "specialityinn.bm, same images as 14 Nov, fetched 24 Nov; Facebook dormant since April"
+   "what": "Specials page still carries the American Thanksgiving 2026 menu, Family Pack Meals and a pizza kit poster (prices only in the images, call 236-3133). Pasta Extravaganza runs Monday to Wednesday. Open Mon and Tue 7am to 9pm, Wed to Sat 7am to 10pm, closed Sundays and public holidays. The Facebook page's newest post is from April.",
+   "meta": "specialityinn.bm, read 1 Dec; Facebook dormant since April"
+  },
+  {
+   "shop": "L'Oriental",
+   "cat": "Sushi / Asian",
+   "what": "All you can eat Asian buffet every Monday and Tuesday evening ($49.75 a person, $59.75 with dessert, children 10 and under $25, plus service charge); Japan was November's feature and December's cuisine was not posted by 30 Nov. Book on 296-4477 or loriental.bm/reservations and mention 'Buffet'. Sake is served on the balcony (20 Nov post).",
+   "meta": "Facebook posts 16 to 20 Nov; December feature not yet posted"
+  },
+  {
+   "shop": "Milan Milan",
+   "cat": "Food / gifts",
+   "what": "Festive season gifting: selected wines, gifts and Italian pastries in the Hamilton shop (24 Nov). The November cake of the month (vegan pumpkin spice) is over and December's was not posted.",
+   "meta": "Facebook post 24 Nov"
   },
   {
    "shop": "Pronto City Market",
    "cat": "Grocery / lunch",
    "what": "Grab & Go loyalty card: a stamp for every $10 spent on Grab & Go breakfast and lunch items, and the 11th meal is free (up to $15.99). Free card at the counter.",
    "meta": "Facebook post Wed 4 Nov; ongoing"
-  },
-  {
-   "shop": "Supermart (for the table)",
-   "cat": "Thanksgiving",
-   "what": "Turkey pre-orders: Plainville natural $7.49/lb, Bell & Evans natural $7.99/lb, Bell & Evans organic $12.99/lb; order by email or phone, pick up 24 to 26 Nov. Details on the groceries side.",
-   "meta": "Facebook post Mon 2 Nov; pick up 24 to 26 Nov, this week"
-  },
-  {
-   "shop": "Wahoo's Bistro & Patio",
-   "cat": "Local takeout",
-   "what": "Christmas party bookings open for groups of 10 to 180 on the harbour in St. George's (18 Nov), and the Bermuda lobster season menu (ask the chef what is on when you arrive). Book at wahoosbermuda.com.",
-   "meta": "Facebook posts 18 Nov"
   },
   {
    "shop": "Generosa's Portuguese Cuisine",
@@ -3144,7 +3096,7 @@
   {
    "n": "Misaki Sushi",
    "when": "Daily, posted each morning",
-   "t": "Special rolls and local fish bowls ($25 to $28) change daily and are posted as a menu image on Facebook; 5 Burnaby Street, 296-7254."
+   "t": "Special rolls and local fish bowls ($25 to $28) change daily and are posted as a menu image on Facebook each morning; 5 Burnaby Street, 296-7254."
   },
   {
    "n": "House of India",
@@ -3154,7 +3106,7 @@
   {
    "n": "L'Oriental",
    "when": "Mon and Tue evenings",
-   "t": "Asian buffet $49.75, $59.75 with dessert, children 10 and under $25, plus service charge; Japan was the featured cuisine to 24 Nov, December's feature not yet posted. 296-4477."
+   "t": "Asian buffet $49.75, $59.75 with dessert, children 10 and under $25, plus service charge; Japan was November's featured cuisine, December's not yet posted. 296-4477."
   },
   {
    "n": "Speciality Inn",
@@ -3184,7 +3136,7 @@
   {
    "n": "Sargasso Sea app",
    "when": "Mon–Thu 8am–11pm, Fri–Sat to midnight, Sun to 11pm",
-   "t": "Island delivery app; $10 minimum order at most places. The store list on 24 Nov had 183 storefronts (unchanged from 16 Nov); this page carries 115 food menus, refreshed 15 Nov, next full refresh on the first run of December. sargassosea.app"
+   "t": "Island delivery app; $10 minimum order at most places. The store list on 1 Dec had 183 storefronts (unchanged since 16 Nov); this page carries 115 food menus, refreshed 15 Nov, with the next full refresh due when they are 28 days old. sargassosea.app"
   },
   {
    "n": "Hook app",
@@ -3199,12 +3151,12 @@
  ],
  "all_extra": [],
  "prose": {
-  "ld_note": "Three flyer posts are live (24, 18 and 17 Nov) and all four flyer images print prices valid through Sat 28 Nov, so these hold for a Tuesday or Wednesday shop: the two page Thanksgiving flyer (17 and 24 Nov) with top sirloin steaks $16.99/lb, top sirloin roasts $15.99/lb, frozen lamb legs $7.29/lb, fresh red snapper fillets $17.99/lb, salmon $24.99/lb, Seara halal whole chickens 1300 g $5.40, Cornish hens $7.20, Campbell's cream of mushroom soup $1.99, Land O Lakes butter $8.45 a pound and Tree Ripe orange juice 52 oz $7.65; the new Great Deals on Great Brands page (24 Nov) with Tyson bone-in thighs 5 lb $18.45, Kerrygold 454 g $9.20, Pillsbury dough, Betty Crocker mixes, Crisco oil $10.19, Scott 4 roll $5.85 and Coke 6 packs; the Autumn Savings page (17 Nov) with Spice Islands spices, coffee, cereal, drinks, cleaning, Vicks and pet lines; and the Lindo's Next Level bulk page (18 Nov). 201 lines in all. The flyers were machine read on the laptop on Tuesday morning (199 lines from EasyOCR and Tesseract, with 120 flagged doubtful and the Thanksgiving spread counted twice) and then every image was re-read by hand the same morning because the OCR list mixed product names and carried impossible prices (a $182.75 bottle, $97.20 shredded cheese); 133 of the hand read prices matched an OCR line, the other 68 were corrected or added. The 10 Nov Kraft Heinz and LNL pages have dropped off the Lindo's site, so Anchor butter, Palmolive 20 oz, Viva towels and the bulk pancake mix are no longer listed. Deli cheese and chicken breast lines marked Devonshire only are at Lindo's Market, not Family Foods. 5% off on Tuesdays and Wednesdays through 2026 (excludes alcohol, cigarettes, pharmacy, magazines and general merchandise).",
-  "sm_note": "The flyer in the table is the Wed 18 to Sun 22 Nov one (35 lines): sirloin steak $15.99/lb, stir fry beef strips $15.49/lb, sirloin roast $16.49/lb, English ham $18.99/lb, Faroe Island salmon $24.99/lb, green cabbage $1.49/lb, broccoli $3.69/lb, Gala apples $8.29 a 3 lb bag, Tree Ripe orange juice 59 oz $6.99, Jif 16 oz $4.99, Barritts 4 packs $5.49 and Waitrose cat food 12 pouches $11.99. It ended on Sunday and the Wed 25 to Sun 29 Nov flyer had not been posted by Tuesday morning, on the website or on Facebook (checked in the browser pane at 7am; the newest posts are the 2026 holiday dessert menu and a Waitrose Blueprint Romanian pinot noir plug), so for a Wednesday shop treat these as last week's guide and check supermart.bm or the Front Street door on the way in; the collector will pick the new flyer up and the OCR will read it the morning after it appears. This flyer was transcribed by hand on 17 Nov and machine read again on the laptop on 24 Nov (33 lines, 30 flagged doubtful): every OCR price agreed with the hand list except Jacob's cream crackers ($4.79, not $4.19) and Barritts tonic water ($5.49, not $5.73), so the hand list stands. Thanksgiving turkey pre-orders (from $7.49/lb) are being picked up 24 to 26 Nov. Supermart specials run Wednesday to Sunday; Waitrose range is exclusive to Supermart.",
-  "staples_overall": "Overall: MarketPlace is cheapest on 18 of the 26 staple rows on Tuesday's read, with eggs at $2.89 a dozen, store family pack thighs $3.25/lb, Tyson breast $4.99/lb, family pack ground beef $5.49/lb (a 90 day low, down from $5.79), Kerrygold 200 g $4.79, Tide 25 oz $7.79 and Charmin 4 mega rolls $9.99, and 5% off on top on Tuesday and Wednesday. Pronto wins six rows (Kraft cheddar block $5.49, Pepperidge Farm bread $8.29, Cheerios $8.89, Dawn $4.49, the only Tropicana 46 oz at $8.59 and a Corn Flakes 12 oz listing at $5.92 that still looks like a unit price) and Miles two (Jif $4.95 and Dave's Killer Powerseed $8.75); Miles returned prices on only 16 rows, so several of its cells are blank rather than beaten. Pronto's Charmin 6 mega rolls is back to $13.09, its 90 day low. Against the flyers, Lindo's Chobani cups at $2.29 (to 28 Nov) beat MarketPlace's $2.84 and Lindo's Land O Lakes at $8.45 a pound beats MarketPlace's Kerrygold per gram; Supermart's Tree Ripe 59 oz $6.99 was the best orange juice but that flyer ended Sunday.",
-  "farms_sub": "Newest public Facebook post from each farm, read by the collector on Mon 23 Nov (signed out) and checked on Tue 24 Nov. Nothing new this week: Wadson's CSA post of 10 Nov is still the latest, Food Forest posted an organic farming clip on 17 Nov, Amaral's newest is the 10 Sep carrots post (the Saturday market is open for the fall), Passion Fields is still at 5 Oct, J&J has not yet posted its November reopening at Astwood Park and D.R. Farms is still silent since January. The Botanical Gardens farmers' market runs Saturdays November to May. Farms post what is in season rather than prices, so this is a \"what to look for\" list.",
-  "others_sub": "Newest public Facebook post from each, read by the collector on Mon 23 Nov and re-read in the browser pane on Tue 24 Nov for Supermart, Price Rite and Marks and Spencer, plus standing discounts. Price Rite's \"Pink Weekend\" tease (19 Nov) still has no date or prices, and no flash sale post was visible; Supermart has not posted the 25 to 29 Nov flyer yet; Phoenix posted an early closure notice on Fri 20 Nov (image only); Marks and Spencer is readable signed in and is all party season fashion, no sale. Arnold's next 15% off day is Tue 1 Dec.",
-  "rshops_sub": "Newest post from each shop in the weekly sweep, grouped by category. Each shop's line ends with its tier: weekly (web store or a post in the last 30 days), monthly (checked on the first run of each month, including shops not yet found) or parked (no post in over a year, checked in January, April, July and October). This was a weekly sweep: the laptop collector read 63 weekly tier pages signed out on Mon 23 Nov (grocery, farms, 26 retail shops and 20 eats pages) and Claude re-read 9 pages signed in on Tue 24 Nov; the collector also re-read the Red Laser, Gosling's, Masters, Phoenix, P-Tech and Annex Toys sites on Tuesday morning with no new uploads. Black Friday week is the story: Sunglass and Watch Shop (up to 70% off to Sat 28 Nov), Astwood Dickinson (up to 75% off to Sat 28 Nov), Flatts Menswear (storewide sale Thu 26 to Sat 28 Nov) and Crisson's Pandora week join the Waterfront Man Butterfield offer and Masters' Christmas draw above. Palm Lane turned up as a Facebook page through a Gibbons share on 20 Nov (holiday home new arrivals), so it is no longer \"not found\". Ten weekly shops whose page address was never recorded could not be read (Gorham's, Baptiste, Rowe Spurling Paint, Sportseller, Bermuda Bookstore, A.S. Cooper, Makin' Waves, TABS, Aberfeldy and Burrows Lightbourn) and carry their earlier note. Alexandra Mosher (26 Oct) has now gone 30 days without a post and moves to the monthly tier; Urban Cottage and Flying Colours (both 4 Nov) follow on 4 Dec if nothing appears. The monthly tier shops and the 19 not yet found are next checked on Tue 1 Dec; parked shops in January.",
-  "eats_sub": "Quick food across the island: fast food, chicken and jerk, pizza, sushi, Indian, Chinese and local takeout, with hours, phone, delivery and menu links. Deals and notices at the top come from each place's newest public Facebook post, website specials page and Sargasso Sea listing: the collector read 20 eats pages signed out on Mon 23 Nov, Claude re-read Misaki, Kebobs and the four unreadable pages signed in on Tue 24 Nov, and the Speciality Inn and La Trattoria specials pages were fetched the same morning. Pizza House, Rustico, Coconut Rock and Henry VIII all return \"content isn't available\" on Facebook even signed in, so their addresses on file are dead. New this week: Misaki's posted daily specials with weekend bowls at $25 to $28 and a lobster roll at $29, Four Star's Indian pizza of the month to 30 Nov, and La Trattoria's Thanksgiving buffet on Thu 26 Nov; L'Oriental's Japan buffet nights end tonight. Hours are from listings and can drift, so a call before a long ride is worth it."
+  "ld_note": "New Holiday Savings flyer posted 1 Dec: two pages, both printed \"prices valid until January 2nd 2027\", so they hold for every Tuesday or Wednesday shop through Christmas. The meat and deli page has boneless ribeye steaks $32.99/lb, lamb cutlets $27.99/lb, fresh cod fillets $34.99/lb, Leidy's spiral sliced hams $5.99/lb, cubed chicken for pie $6.99/lb and pork $4.49/lb, Red Tractor English whole chickens $8.99/lb, Tyson boneless thighs 2.5 lb $11.59, Cabot butter $6.25 a pound, Hood whipped cream $4.19, Sara Lee creme pies $11.30, Red Baron pizzas $8.20, Ardo frozen veg 1 kg $6.89 to $9.00, RC and Schweppes 12 packs $18.10, wines and spirits and Fiora paper. The brands page is Spice Islands jars ($4.95 to $7.59), Nescafé 94 g $7.25, McVitie's, Kellogg's, Nabisco (Ritz $1.95, Oreo $4.25), Keebler, Hawaiian Punch, Glucerna, Glad, Ziploc, Tilex, Lysol, Clorox, Arm & Hammer, CeraVe, Always, Aveeno, Listerine and Purina lines. 91 lines in all. The flyers were machine read on the laptop on Tuesday morning (172 OCR lines, 108 flagged doubtful, because the three expired November pages were still in the post list) and then both new pages were re-read by hand the same morning because the OCR list again mixed product names and carried impossible prices ($51.66 garlic salt, $74.09 Froot Loops): 52 of the 91 hand read prices matched an OCR line, the other 39 were corrected or added. The 24 and 25 Nov pages (Great Deals on Great Brands, Lindo's Next Level bulk and the Thanksgiving spread) all printed 28 Nov end dates and have been dropped, so the top sirloin, frozen lamb legs, Scott tissue and bulk Nescafé are no longer listed. Deli lines marked Devonshire only are at Lindo's Market, not Family Foods. 5% off on Tuesdays and Wednesdays through 2026 (excludes alcohol, cigarettes, pharmacy, magazines and general merchandise).",
+  "sm_note": "The flyer in the table is the Wed 25 to Sun 29 Nov one (32 lines): ox tongue $33.99/lb, medium shrimp $15.49/lb, diced or sliced chicken $9.69/lb, ground lamb $11.49/lb, grape tomatoes $8.49 a pint, imported cauliflower $7.99, Pillsbury mini pizza crusts $6.49, Stonyfield organic vanilla yogurt 32 oz $9.89, Malk chocolate almond milk $9.99, lemon tarts $5.29, mini mince pies $18 a dozen, True Tide cooked lobster 350 g $26.79, Barritts 4 packs $5.49, Pot Noodle $3.99, Waitrose honey 454 g $5.29, Heinz no added sugar snap pots $9.29, Spindrift pineapple 8 pack $8.99, Twinings teas $6.99 to $7.79, McVitie's Ginger Nuts $4.80, Sparkle laundry sheets $12.99 and Persil XL 48 count $22.99. It ended on Sunday and the Wed 2 to Sun 6 Dec flyer had not been posted by Tuesday 6am, on the website or on Facebook (checked signed in; the newest posts are the gingerbread house kits and the $250 reward card draw), so for a Wednesday shop treat these as last week's guide and check supermart.bm or the Front Street door on the way in; the collector will pick the new flyer up and the OCR will read it the morning after it appears. This flyer was machine read on the laptop (32 lines, 31 flagged doubtful) and re-read by hand from the website image on 1 Dec because the OCR had the lobster at $2.37 and the yogurt at $32.02: 26 of the 32 hand read prices matched an OCR line, the other 6 were corrected. Supermart specials run Wednesday to Sunday; Waitrose range is exclusive to Supermart; both stores open Sundays (Front Street 9am to 7pm, Somers 8am to 7pm).",
+  "staples_overall": "Overall: MarketPlace is cheapest on 18 of the 26 staple rows on Tuesday's read, with eggs at $2.89 a dozen, store family pack thighs $3.25/lb, Tyson breast $4.99/lb, family pack ground beef $5.49/lb (still its 90 day low), Kerrygold 200 g $4.79, Tide 25 oz $7.79 and Charmin 4 mega rolls $9.99, and 5% off on top on Tuesday and Wednesday. Pronto wins six rows (Kraft cheddar block $5.49, Pepperidge Farm bread $8.29, Cheerios $8.89, Dawn $4.49, the only Tropicana 46 oz at $8.59 and Corn Flakes 12 oz, which jumped from $5.92 to $7.89 overnight, so the old figure was a unit price; Palmolive is tied at $3.59) and Miles two (Jif $4.95 and Dave's Killer Powerseed $8.75); Miles returned prices on only 16 rows. Pronto's Charmin 6 mega rolls stays at its 90 day low of $13.09. Against the flyers, Lindo's Cabot butter at $6.25 a pound beats the MarketPlace shelf Kerrygold per gram but the Président 200 g packs at $2.50 on the MarketPlace ad beat everything; Lindo's Fiora 4 roll at $5.65 is the cheapest toilet paper listed; Supermart's Barritts 4 packs at $5.49 were the best soft drink deal but that flyer ended Sunday.",
+  "farms_sub": "Newest public Facebook post from each farm, read by the collector on Mon 30 Nov (signed out) and checked on Tue 1 Dec. New this week: Wadson's opened holiday turkey orders on 27 Nov (pasture raised, order on wadsonsfarm.com). Otherwise unchanged: Food Forest's organic farming clip (17 Nov), Amaral's fall market opening (6 Nov, Saturdays 6:30am to noon), Passion Fields at 5 Oct, J&J still without a reopening post for Astwood Park and D.R. Farms silent since January. The Botanical Gardens farmers' market runs Saturdays November to May, and The English Market had local corn at $11.99 a bag on Saturday. Farms post what is in season rather than prices, so this is a \"what to look for\" list.",
+  "others_sub": "Newest public Facebook post from each, read by the collector on Mon 30 Nov and re-read in the browser pane signed in on Tue 1 Dec for Price Rite, Supermart and Marks and Spencer, plus standing discounts. Today, Tue 1 Dec, is Arnold's 15% off day (8am to 10pm, both markets, specials, alcohol and cigarettes excluded). Price Rite's Facebook page has gone unavailable even signed in, so no flash sale or Pink Weekend prices could be read; Supermart has not posted the 2 to 6 Dec flyer; Marks and Spencer is holiday crackers and party fashion, no sale; The English Market has local corn at $11.99 a bag.",
+  "rshops_sub": "Newest post from each shop in the sweep, grouped by category. Each shop's line ends with its tier: weekly (web store or a post in the last 30 days), monthly (checked on the first run of each month, including shops not yet found) or parked (no post in over a year, checked in January, April, July and October). This was the first run of December, so both the weekly and the monthly tiers were due: the laptop collector read 54 of 61 weekly tier pages signed out on Mon 30 Nov (grocery, farms, 33 retail shops and 20 eats pages; 7 not found and 10 with no page address on file) and the collector re-read the Red Laser, Gosling's, Masters, Phoenix, P-Tech, Annex Toys and Gorham's sites on Tuesday morning with no new uploads. Claude then read 38 pages signed in on Tue 1 Dec (Price Rite, Supermart, Marks and Spencer, Misaki, TABS, Makin' Waves and 32 monthly tier shops) and ran 29 Facebook page searches for the shops and eats places never found. Black Friday is over: every sale recorded last week (Sunglass and Watch Shop, Astwood Dickinson, Flatts Menswear, Flying Colours, Waterfront Man's weekend extension, Digicel, Gear and Gadget, Two Rock Wines, Lili Bermuda's free gift) ended by Sun 29 Nov, and the offers above are what is still open: Masters' Christmas draw (first draw Fri 4 Dec), Cassine's TV shopping replay on Thu 3 Dec, Noah's Ark holiday sales, the Butterfield card offer at Waterfront Man, Salt + Cedar's advent bag pick up and the Tuck Shop's gingerbread houses. Monthly tier results: ten shops turned out to be posting again and move to the weekly tier (Laced, Island Trading, One Communications, Digicel, Satronics, Gear and Gadget, Lili Bermuda, Two Rock Wines, Hamma Galleries and the Masterworks museum page); the Harbourmaster has closed after 51 years (January post); and 14 pages had not posted in over a year and are parked (Sidekicks, Big Savings Zone, Argus Optical, Ocean Ave, the Stationery Store, the Smoke Shop, Lifestyle Furniture, Habitat ReStore, Frameworks, Walker Christopher, plus the unofficial Chef Shop and Discovery Wines place pages and the BSR address, which is an Indonesian furniture maker). Page searches found TABS, Makin' Waves, Sound Stage (20 Church Street), CPR Cell Phone Repair Bermuda, an A.S. Cooper & Sons page for January, and possible but unconfirmed pages for Jazzy's Boutique, Revelation Clothing and Kit N Caboodle; 14 shops have now missed three searches and are parked (Boyle, Stash, Pirate's Port, Little Angels, Accessory Box, MyStiques, grow.bm, Logic, Exotica, Front Street Liquors, the Princess Resort Shop, Pink Cabana and Blank Canvas), with Windjammer Gallery getting one more try in January. Nine weekly shops whose page address was never recorded could not be read (Gorham's beyond its flyer page, Baptiste, Rowe Spurling Paint, Sportseller, Bermuda Bookstore, Burrows Lightbourn, Aberfeldy, Makin' Waves and TABS until today) and carry their earlier note. The parked tier is next checked on the first run of January.",
+  "eats_sub": "Quick food across the island: fast food, chicken and jerk, pizza, sushi, Indian, Chinese and local takeout, with hours, phone, delivery and menu links. Deals and notices at the top come from each place's newest public Facebook post, website specials page and Sargasso Sea listing: the collector read 15 of 20 eats pages signed out on Mon 30 Nov (Pizza House, Rustico, Coconut Rock, Henry VIII and the Kebobs address on file are dead), Claude re-read Misaki signed in on Tue 1 Dec and fetched the Speciality Inn and La Trattoria specials pages the same morning, and page searches turned up a live Henry VIII Bermuda page and two possible FryDay's pages. New this week: La Trattoria's panto nights (dinner from 4:30pm, 10% off for ticket holders, 3 to 12 Dec), Island Cuisine's $48 family meals and Misaki's daily specials sheets; Four Star's November pizza and L'Oriental's Japan buffet month are over with December's not yet posted. Hours are from listings and can drift, so a call before a long ride is worth it."
  }
 }

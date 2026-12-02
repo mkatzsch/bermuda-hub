@@ -1,6 +1,6 @@
 {
  "v": 4,
- "read": "2026-12-01T06:19:46",
+ "read": "2026-12-02T06:11:08",
  "roads": [
   {
    "title": "Tourism road map still on course to be unveiled in 2027",
@@ -51,11 +51,11 @@
    "src": "Bernews"
   }
  ],
- "roads_read": "2026-12-01T06:19:46",
+ "roads_read": "2026-12-02T06:11:08",
  "power": {
   "total": 0,
   "parishes": {},
-  "map_updated": "Dec 01, 2026 - 06:15 AM"
+  "map_updated": "Dec 02, 2026 - 06:00 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",
