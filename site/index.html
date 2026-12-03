@@ -589,7 +589,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
 // one note every two minutes, five a day, and three error reports a day.
 (function(){
   let FB={}; try{FB=JSON.parse(document.getElementById('feedback-data').textContent)||{}}catch(e){}
-  const U=FB.url, BUILD='2.18 2026-12-03 06:11', DAY=86400000;
+  const U=FB.url, BUILD='2.18 2026-12-03 07:21', DAY=86400000;
   const get=()=>{try{return JSON.parse(localStorage.getItem('hub-bug')||'{}')||{}}catch(e){return {}}};
   const put=s=>{try{localStorage.setItem('hub-bug',JSON.stringify(s))}catch(e){}};
   let last='';
@@ -624,7 +624,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
   });
 })();
 </script>
-<script type="application/json" id="analytics-data">{}</script>
+<script type="application/json" id="analytics-data">{"goatcounter": "derock"}</script>
 <script>
 // Usage counts for the website, through GoatCounter (no cookies, nothing that names a person). Off unless
 // events/data/analytics.json holds the site code. Depends on: analytics-data above, the tab bar (.tabbar), the
