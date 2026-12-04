@@ -1,33 +1,39 @@
 {
- "search_api_id": "entity:node/7786:en",
- "field_new_date": 1796076000,
- "field_new_date_day": 20261130,
- "field_new_date_range": "Nov 30",
- "url": "/event/intro-to-watercolours/5212",
- "host_category": [
-  "Cultural Attractions",
-  "Arts & Theatre",
-  "Musicians, Entertainters & Artists"
- ],
- "host_title": "Black Pearl Art Academy",
- "body": "<p>Introduction to Watercolours (4 Weeks)</p>\n<p>Explore the spontaneous chaos of watercolours. Learn essential techniques such as washes, wet-on-wet, and colour mixing, all while gaining an understanding of how to control water and pigment on paper. Suitable for those who are new and enjoy watercolour painting, this course encourages creative exploration in a relaxed, fun and supportive small group.  </p>\n<p>When: Monday evenings</p>\n<p>Dates: November 30 &amp; December 7, 14, 21</p>\n<p>Time: 6.00 - 7.30 PM</p>\n<p>Where: Latte's Cafe, Paget</p>\n<p>Price: $390 (all materials provided)</p>\n<p>For more info, please contact: Sarah Pierroz </p>\n<p>blackpearlartacademy@gmail.com</p>",
- "event_category": [
-  "Arts & Exhibitions",
-  "Classes & Workshops"
- ],
- "field_dates": 1796076000,
  "uid": 2,
- "website": "http://www.blackpearlartacademy.com",
- "search_api_language": "en",
- "objectID": "entity:node/7786:en",
- "event_tier": 2,
- "image_url": "/sites/default/files/profiles/images/4d775948a81708b1eb027555452839b7_716922E3-FAC5-4E85-8A2E610E236ED065_65f42bb5-5c50-4398-b56a231683600fc5.jpg",
- "status": true,
- "time_of_year": "November",
- "title": "Intro to Watercolours",
- "venue": "Latte's Cafe",
  "search_api_datasource": "entity:node",
  "node_grants": "node_access_all:0",
- "event_times": "From: 06:00 PM to 07:30 PM",
- "location": "Hamilton & Central Bermuda"
+ "url": "/event/bermuda-national-trust-christmas-walkabout/3102",
+ "body": "<p>The Bermuda National Trust's yearly Christmas Walk-about in the Town of St. George sees one of the oldest established towns in the New World catch the holiday spirit. Lavishly decorated historic homes (some dating back to the 17th century) open their doors to the public. Re-enactors in period garb roam candlelit streets of the UNESCO World Heritage Site town, and classic carols add to the magical atmosphere. </p>",
+ "image_url": [
+  "/sites/default/files/profiles/images/Walk-About_BD43ACFC-BD0B-9900-FC4A9A5A3E347E79_bd5b2bfb-0ac3-30fc-daf41bc475de06a8.png",
+  "/sites/default/files/profiles/images/DSC05599_11zon_BD4CA1AF-A982-CE4D-2A6CCAC43EA938CC_bd5be7bb-bcce-4780-7f398d0da20ff360.jpg",
+  "/sites/default/files/profiles/images/Christmas-Walkabout-Bermuda-December-5-2014-3-1-_11zon_BD5245DC-A751-D89A-FB3D69B4826F5523_bd5c2090-d4ac-aaa4-eb27d5c9401b2bc0.jpg",
+  "/sites/default/files/profiles/images/DSC05903-1-_11zon_BD59CEA6-9FB2-694C-48C6B0ADDFA5760E_bd5caea8-bdd9-0f58-c9e52e1d4bbc28eb.jpg"
+ ],
+ "objectID": "entity:node/3414:en",
+ "field_new_date_range": "Dec 4",
+ "event_category": [
+  "Free Events",
+  "History & Heritage",
+  "Holiday Celebrations",
+  "Kids & Families"
+ ],
+ "event_tier": 1,
+ "event_times": "From: 06:00 PM to 09:00 PM",
+ "field_dates": 1796421600,
+ "title": "Bermuda National Trust Christmas Walkabout",
+ "search_api_language": "en",
+ "field_new_date_day": 20261204,
+ "location": "St. George's & The East End",
+ "status": true,
+ "venue": "Town of St. George",
+ "website": "https://www.bnt.bm/event/christmas-walkabout-2026/",
+ "search_api_id": "entity:node/3414:en",
+ "field_new_date": 1796421600,
+ "host_category": [
+  "Cultural Attractions",
+  "Historic Landmarks & Buildings"
+ ],
+ "host_title": "Town of St. George",
+ "time_of_year": "December"
 }

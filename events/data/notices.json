@@ -1,7 +1,25 @@
 {
  "v": 4,
- "read": "2026-12-03T07:21:24",
+ "read": "2026-12-04T06:14:18",
  "roads": [
+  {
+   "title": "Road Closure In Pembroke On December 5",
+   "date": "2026-12-04",
+   "link": "https://bernews.com/2026/12/road-closure-pembroke-december-5/",
+   "src": "Bernews"
+  },
+  {
+   "title": "Road Closure On Coney Island Road",
+   "date": "2026-12-04",
+   "link": "https://bernews.com/2026/12/road-closure-coney-island-road/",
+   "src": "Bernews"
+  },
+  {
+   "title": "Coney Island bridge to be replaced this month",
+   "date": "2026-12-03",
+   "link": "https://www.royalgazette.com/transport/news/article/20261203/coney-island-bridge-to-be-replaced-this-month/",
+   "src": "The Royal Gazette"
+  },
   {
    "title": "Lane Closure On Middle Road For Repairs",
    "date": "2026-11-27",
@@ -31,19 +49,13 @@
    "date": "2026-11-24",
    "link": "https://bernews.com/2026/11/lane-closure-south-shore-road-repairs/",
    "src": "Bernews"
-  },
-  {
-   "title": "Lane along Harbour Road to close for leak repairs",
-   "date": "2026-11-23",
-   "link": "https://www.royalgazette.com/transport/news/article/20261123/lane-along-harbour-road-to-close-for-leak-repairs/",
-   "src": "The Royal Gazette"
   }
  ],
- "roads_read": "2026-12-03T07:21:24",
+ "roads_read": "2026-12-04T06:14:18",
  "power": {
   "total": 0,
   "parishes": {},
-  "map_updated": "Dec 03, 2026 - 07:15 AM"
+  "map_updated": "Dec 04, 2026 - 06:00 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",
