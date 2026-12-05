@@ -2,9 +2,14 @@
 <!--
   Bermuda Grocery Deals page template (groceries, Hamilton retail and Eats).
   Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
-  Version: 1.3
-  Last Updated: 2026-11-24
+  Version: 1.4
+  Last Updated: 2026-12-04
   Change Log
+    1.4 2026-12-04  A fourth section, Overseas (Matt's ask): a landed cost calculator. Type the price, the weight and
+                    what the thing is, and it shows what the order costs at your door through ZipX, through
+                    Mailboxes, or sent direct by post or courier: shipping, duty, wharfage and fees. An optional
+                    Bermuda shop price gives a plain verdict on which is cheaper. The rates are kept by hand in
+                    landed.json. The top switch scrolls sideways on a narrow phone now that it has four buttons.
     1.3 2026-11-24  A store with no specials this week keeps its button, greyed out and marked "no ad this week",
                     instead of vanishing. MarketPlace disappeared between its two weekly ads and it looked like a fault.
     1.2 2026-11-22  Groceries is now a set of short pages picked from a row of buttons at the top, with All specials
@@ -21,7 +26,8 @@
                     Supermart, Price Rite), and inside it the flyer sections in order. Before, the list ran in
                     section order, which mixed the stores together. Search and the store buttons work as before.
     1.0 2026-11-15  First release (the header was added with 1.1).
-  Depends on: build.py in this folder, which fills the placeholders in double curly brackets and the data block.
+  Depends on: build.py in this folder, which fills the placeholders in double curly brackets and the data block
+  (including landed.json, the rates behind the Overseas calculator).
 -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <style>
@@ -161,6 +167,28 @@ footer a{color:inherit}
 .h2h .both b{color:var(--fg);font-family:var(--display);font-variant-numeric:tabular-nums}
 .h2hmore{font:inherit;font-family:var(--display);font-weight:700;font-size:14px;margin-top:10px;padding:9px 16px;min-height:40px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--fg);cursor:pointer}
 @media (prefers-reduced-motion: no-preference){.filters button{transition:background .15s}}
+.views{overflow-x:auto;scrollbar-width:none}
+.views button{flex:0 0 auto;white-space:nowrap}
+@media (max-width:480px){.views button{padding:8px 11px;font-size:13px}}
+.lc{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin:0 0 6px}
+.lc label{display:flex;flex-direction:column;gap:4px;font-family:var(--display);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.lc label.wide{grid-column:1/-1}
+.lc input[type=number],.lc select{font:inherit;font-family:var(--body);font-size:17px;text-transform:none;letter-spacing:0;font-weight:400;padding:11px 12px;min-height:46px;border:1.5px solid var(--rule);border-radius:0;background:var(--paper);color:var(--fg);width:100%}
+.lc input:focus,.lc select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.lc label.tick{flex-direction:row;align-items:center;gap:9px;text-transform:none;letter-spacing:0;font-size:15px;font-weight:600;color:var(--fg);min-height:44px}
+.lc label.tick input{width:20px;height:20px;accent-color:var(--accent)}
+.lcr{background:var(--paper);border:1px solid var(--rule);border-bottom:0;padding:10px 12px}
+.lcr:last-of-type{border-bottom:1px solid var(--rule)}
+.lcr.top{border-left:4px solid var(--accent)}
+.lcr .hd{display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+.lcr .nm{font-family:var(--display);font-weight:700;font-size:16px}
+.lcr .tot{font-family:var(--display);font-weight:800;font-size:21px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lcr.top .tot{color:var(--accent)}
+.lcr .br{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;margin-top:2px}
+.lcr details{margin-top:4px;font-size:13px;color:var(--muted)}
+.lcr summary{cursor:pointer}
+.lcv{font-family:var(--display);font-weight:700;font-size:17px;margin:14px 0 4px;padding:11px 12px;background:var(--chip);border-left:4px solid var(--accent)}
+.lcv.local{border-left-color:var(--save)}
 </style>
 <div class="wrap">
 
@@ -168,6 +196,7 @@ footer a{color:inherit}
   <button id="v-groc" role="tab" aria-pressed="true" data-view="groc">Groceries</button>
   <button id="v-eats" role="tab" aria-pressed="false" data-view="eats">Eats</button>
   <button id="v-retail" role="tab" aria-pressed="false" data-view="retail">Hamilton retail</button>
+  <button id="v-ship" role="tab" aria-pressed="false" data-view="ship">Overseas</button>
 </div>
 <div class="topsearch">
   <input type="search" id="topq" placeholder="Search groceries, shops, eats or menus, e.g. fish sandwich, Charmin, Paget" aria-label="Search all prices">
@@ -262,6 +291,26 @@ footer a{color:inherit}
 <h2>Shop by shop</h2>
 <p class="sub">{{RSHOPS_SUB}}</p>
 <div id="rshops"></div>
+</div>
+
+<div class="view" id="view-ship" hidden>
+<header>
+  <div class="eyebrow" id="lceye"></div>
+  <h1>What will it really cost?</h1>
+  <p class="sub">Ordering from a US shop: the price at your door after shipping, duty and fees, and whether a Bermuda shop beats it.</p>
+</header>
+<div class="lc" id="lc">
+  <label>Price of the item (US$)<input type="number" id="lcp" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 120"></label>
+  <label>Weight (lb)<input type="number" id="lcw" inputmode="decimal" min="0" step="0.1" placeholder="e.g. 3"></label>
+  <label class="wide">What is it?<select id="lcc"></select></label>
+  <label>Shop's shipping to a US address<input type="number" id="lcs" inputmode="decimal" min="0" step="0.01" placeholder="0 if free"></label>
+  <label>Shop's shipping straight to Bermuda<input type="number" id="lcd" inputmode="decimal" min="0" step="0.01" placeholder="leave blank if none"></label>
+  <label>Price in a Bermuda shop (BD$)<input type="number" id="lcl" inputmode="decimal" min="0" step="0.01" placeholder="optional"></label>
+  <label class="tick"><input type="checkbox" id="lch">Deliver it to my door</label>
+</div>
+<div id="lcverdict"></div>
+<div id="lcout"></div>
+<details class="about" id="lcabout"><summary>How this is worked out</summary><div class="sub" id="lchow"></div></details>
 </div>
 
 <div class="view" id="view-eats" hidden>
@@ -455,9 +504,74 @@ footer a{color:inherit}
     Array.prototype.forEach.call(document.querySelectorAll('.esec'),function(x){x.hidden=x.getAttribute('data-e')!==b.dataset.e});});
   function menuHTML(id){ var mn=D.menus[id]; return mn.cats.map(function(c){return '<div class="mc">'+esc(c[0])+'</div>'+c[1].map(function(it){ var sp=it[2]?'<span class="sp">'+money(it[1])+'</span>'+money(it[2]):money(it[1]); return '<div class="mi"><span>'+esc(it[0])+'</span><span>'+sp+'</span></div>'}).join('')}).join('')+'<div class="unit" style="margin-top:6px">'+(mn.own?'From their own website'+(mn.src?' (<a href="'+esc(mn.src)+'" target="_blank" rel="noopener">source</a>)':'')+', read '+esc(mn.read)+' by a script, so a line can be misread: check before you order.'+(mn.mk?' On '+mn.mk[1]+' matching items the Sargasso app runs about '+Math.round(mn.mk[0])+'% '+(mn.mk[0]<0?'lower':'higher')+'.':''):esc(D.menus_meta.src)+' prices, read '+esc(D.menus_meta.read)+'. In-store prices can differ.')+'</div>'; }
   document.getElementById('eplaces').addEventListener('toggle',function(e){ var d=e.target; if(d.tagName==='DETAILS'&&d.open&&d.dataset.mid){ var box=d.querySelector('.menu'); if(box&&!box.innerHTML) box.innerHTML=menuHTML(d.dataset.mid); } },true);
+  // Overseas: the landed cost calculator. Rates come from landed.json through build.py (D.landed).
+  // lcCalc is plain arithmetic so it can be checked on its own: it returns one row per way of getting the order here.
+  function lcCalc(L,inp){
+    var rate=(L.cats[inp.cat]||L.cats[0])[1]/100, duty=inp.price*rate, rows=[];
+    var lb=Math.max(1,Math.ceil(inp.weight-1e-9));
+    L.routes.forEach(function(r){
+      var ship,fee=[0,0],del=0,shop,light=false;
+      if(r.kind==='forwarder'){
+        if(!(inp.weight>0)) return;
+        light=!!(r.flat&&inp.weight<=r.flat[0]);
+        if(light) ship=r.flat[1];
+        else{ ship=r.first; var prev=1; r.tiers.forEach(function(t){ var n=Math.max(0,Math.min(lb,t[0])-prev); ship+=n*t[1]; prev=Math.max(prev,t[0]); }); }
+        if(inp.deliver&&r.delivery) del=r.delivery.flat!=null?r.delivery.flat:Math.min(r.delivery.cap,lb*r.delivery.per_lb);
+        shop=inp.shipUS||0;
+      }else{
+        if(inp.shipBDA==null) return;
+        ship=0; shop=inp.shipBDA; fee=r.fee||[0,0];
+      }
+      var wh=r.wharfage?inp.price*L.wharfage/100:0, base=inp.price+shop+ship+del+duty+wh;
+      rows.push({id:r.id,name:r.name,kind:r.kind,light:r.kind==='forwarder'&&light,shop:shop,ship:ship,del:del,duty:duty,wh:wh,fee:fee,lo:base+fee[0],hi:base+fee[1],note:r.note,url:r.url});
+    });
+    rows.sort(function(a,b){return a.lo-b.lo});
+    return {rate:rate*100,duty:duty,lb:lb,rows:rows};
+  }
+  (function(){
+    var L=D.landed, tab=document.getElementById('v-ship');
+    if(!L||!L.routes||!L.cats){ if(tab) tab.hidden=true; return; }
+    var $=function(id){return document.getElementById(id)}, ids=['lcp','lcw','lcs','lcd','lcl'];
+    $('lcc').innerHTML=L.cats.map(function(c,i){return '<option value="'+i+'">'+esc(c[0])+' ('+c[1]+'% duty)</option>'}).join('');
+    $('lceye').textContent='Rates read '+L.asof+' · an estimate, not a quote';
+    $('lchow').innerHTML='<p>Duty is the rate for that kind of goods under the simplified tariff for post and courier imports (heading 98.03 of the Bermuda Customs Tariff 2026), worked on the price of the goods. Shipping is not counted in the value. There is no minimum: duty starts at the first dollar. A genuine gift worth up to $30 a package is duty free.</p>'
+      +'<p>Wharfage is '+L.wharfage+'% of the value on anything that comes as air cargo. Post is exempt.</p>'
+      +'<p>ZipX and Mailboxes charge by the pound, rounded up, from their US address to Bermuda. Their rates were read from their own websites on '+esc(L.asof)+' and can change. A courier can sometimes clear an item at a lower rate under its own tariff heading, so treat the duty as the most you should pay.</p>'
+      +'<p>The US dollar and the Bermuda dollar are worth the same.</p>'
+      +'<p>Sources: '+['<a href="https://www.gov.bm/declaring-goods-customs" target="_blank" rel="noopener">Government of Bermuda, declaring goods to Customs</a>','<a href="https://www.gov.bm/files/media-library/20260413/95264818-2026_bermuda_customs_tariff_2026.03.27v1r0.pdf" target="_blank" rel="noopener">Bermuda Customs Tariff 2026</a>'].concat(L.routes.map(function(r){return '<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.name)+'</a>'})).join(', ')+'.</p>';
+    function num(id){ var v=parseFloat($(id).value); return isFinite(v)&&v>=0?v:null; }
+    function paint(){
+      var price=num('lcp'), out=$('lcout'), ver=$('lcverdict'); ver.innerHTML='';
+      try{ var keep={c:$('lcc').value,h:$('lch').checked}; ids.forEach(function(i){keep[i]=$(i).value}); localStorage.setItem('bgd-landed',JSON.stringify(keep)); }catch(e){}
+      if(price==null||price<=0){ out.innerHTML='<p class="sub">Type the price to start. Add the weight to see ZipX and Mailboxes.</p>'; return; }
+      var R=lcCalc(L,{price:price,weight:num('lcw')||0,cat:+$('lcc').value,shipUS:num('lcs'),shipBDA:num('lcd'),deliver:$('lch').checked});
+      if(!R.rows.length){ out.innerHTML='<p class="sub">Duty on this would be '+money(R.duty)+' ('+R.rate+'%). Add the weight to see what ZipX and Mailboxes would charge, or the shop\'s shipping to Bermuda if it sends direct.</p>'; return; }
+      var tot=function(r){return r.fee[0]===r.fee[1]?money(r.lo):money(r.lo)+' to '+money(r.hi)};
+      out.innerHTML=R.rows.map(function(r,i){
+        var parts=['item '+money(price)];
+        if(r.shop) parts.push('shop shipping '+money(r.shop));
+        if(r.kind==='forwarder') parts.push('freight '+money(r.ship)+' ('+(r.light?'light packet rate':R.lb+' lb')+')');
+        if(r.del) parts.push('delivery '+money(r.del));
+        parts.push('duty '+money(r.duty));
+        if(r.wh) parts.push('wharfage '+money(r.wh));
+        if(r.fee[1]) parts.push(r.fee[0]===r.fee[1]?'fee '+money(r.fee[0]):'clearance '+money(r.fee[0])+' to '+money(r.fee[1]));
+        return '<div class="lcr'+(i===0?' top':'')+'"><div class="hd"><span class="nm">'+esc(r.name)+'</span><span class="tot">'+tot(r)+'</span></div><div class="br">'+parts.join(' · ')+'</div><details><summary>About this way</summary>'+esc(r.note)+'</details></div>';
+      }).join('');
+      var local=num('lcl'), best=R.rows[0];
+      if(local!=null&&local>0){
+        var diff=local-best.lo;
+        if(diff>0.005) ver.innerHTML='<div class="lcv">Ordering through '+esc(best.name)+' saves about '+money(diff)+' ('+Math.round(diff/local*100)+'%) against the Bermuda price.</div>';
+        else if(diff<-0.005) ver.innerHTML='<div class="lcv local">Buy it here. The Bermuda price is '+money(-diff)+' less than the cheapest way of ordering it in.</div>';
+        else ver.innerHTML='<div class="lcv">It comes to the same either way.</div>';
+      }
+    }
+    try{ var k=JSON.parse(localStorage.getItem('bgd-landed')||'null'); if(k){ ids.forEach(function(i){ if(k[i]!=null) $(i).value=k[i] }); if(k.c!=null&&L.cats[+k.c]) $('lcc').value=k.c; $('lch').checked=!!k.h; } }catch(e){}
+    $('lc').addEventListener('input',paint); $('lc').addEventListener('change',paint);
+    paint();
+  })();
   var view='groc';
-  try{ if(location.hash==='#retail') view='retail'; else if(location.hash==='#eats') view='eats'; else { var sv=localStorage.getItem('bgd-view'); if(sv==='retail'||sv==='groc'||sv==='eats') view=sv; } }catch(e){}
-  function setView(v){ view=v; document.getElementById('view-groc').hidden=(v!=='groc'); document.getElementById('view-retail').hidden=(v!=='retail'); document.getElementById('view-eats').hidden=(v!=='eats'); Array.prototype.forEach.call(document.querySelectorAll('.views button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.view===v))}); try{localStorage.setItem('bgd-view',v)}catch(e){} topSearch(); }
+  try{ if(location.hash==='#retail') view='retail'; else if(location.hash==='#eats') view='eats'; else if(location.hash==='#overseas') view='ship'; else { var sv=localStorage.getItem('bgd-view'); if(sv==='retail'||sv==='groc'||sv==='eats'||sv==='ship') view=sv; } }catch(e){}
+  function setView(v){ view=v; document.getElementById('view-groc').hidden=(v!=='groc'); document.getElementById('view-retail').hidden=(v!=='retail'); document.getElementById('view-eats').hidden=(v!=='eats'); document.getElementById('view-ship').hidden=(v!=='ship'); document.querySelector('.topsearch').hidden=(v==='ship'); Array.prototype.forEach.call(document.querySelectorAll('.views button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.view===v))}); try{localStorage.setItem('bgd-view',v)}catch(e){} topSearch(); }
   Array.prototype.forEach.call(document.querySelectorAll('.views button'),function(b){b.addEventListener('click',function(){setView(b.dataset.view)})});
   setView(view);
   topq.addEventListener('input',topSearch);

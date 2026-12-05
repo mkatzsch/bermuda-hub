@@ -1,5 +1,5 @@
 {
- "how": "Kept by hand. One question a day on the Today tab, taken in order and starting again after the last. Each has q (the question), a (two to four answers), c (which answer is right, counting from 0), why (one line shown afterwards) and optionally id (an Explore card to open). Every answer must be backed by a card in Explore or an entry in onthisday.json. kids is a second list in the same shape, with easier questions for children: the card has a link to switch.",
+ "how": "Kept by hand. One question a day on the Today tab, taken in order and starting again after the last. Each has q (the question), a (two to four answers), c (which answer is right, counting from 0), why (one line shown afterwards) and optionally id (an Explore card to open). Every answer must be backed by a card in Explore or an entry in onthisday.json. kids is a second list in the same shape, with easier questions for children: the card has a link to switch. Twenty-one questions and six kids questions were added on 4 Dec 2026 from the On this day entries found in the old Royal Gazettes that day.",
  "questions": [
   {
    "q": "In what year did the first Portuguese families arrive in Bermuda aboard the Golden Rule?",
@@ -711,6 +711,241 @@
    "c": 0,
    "why": "His flagship, the Sea Venture, was wrecked on Bermuda's reefs in 1609.",
    "id": "house-historical-society"
+  },
+  {
+   "q": "In 1954 a Royal Navy officer was attacked by a shark off the South Shore. What were his four friends doing?",
+   "a": [
+    "Fishing from the rocks",
+    "Playing cricket",
+    "Sleeping on the beach",
+    "Diving on the reef"
+   ],
+   "c": 2,
+   "why": "They were midshipmen from HMS Sheffield. He made a full recovery."
+  },
+  {
+   "q": "In 1942 St David's fisherman Gilbert Lamb found four U-boat survivors. What was he doing at the time?",
+   "a": [
+    "Hauling his fish pots",
+    "Racing his dinghy",
+    "Piloting a liner in",
+    "Hunting whales"
+   ],
+   "c": 0,
+   "why": "They had been adrift for thirteen days in a 15 foot boat."
+  },
+  {
+   "q": "What lit up the sky over Bermuda on the night of 25 January 1938?",
+   "a": [
+    "The Northern Lights",
+    "A total eclipse",
+    "A burning airship",
+    "A volcano far out at sea"
+   ],
+   "c": 0,
+   "why": "They shone for about three quarters of an hour. Even the weathermen had never seen them."
+  },
+  {
+   "q": "In 1907 crowds hunted a ghost in the graveyard of Paget Church. What did the ghost do?",
+   "a": [
+    "Played the organ",
+    "Rang a bell",
+    "Lit candles",
+    "Knocked on doors"
+   ],
+   "c": 1,
+   "why": "The tinkling moved from the steeple to the trees to the roof. Nobody caught it.",
+   "id": "haunt-paget-ghost"
+  },
+  {
+   "q": "Who sailed into Hamilton on his yacht in October 1911, six months before he went down with the Titanic?",
+   "a": [
+    "John Jacob Astor",
+    "Benjamin Guggenheim",
+    "Isidor Straus",
+    "Thomas Andrews"
+   ],
+   "c": 0,
+   "why": "He arrived with his new wife, three days out from New York."
+  },
+  {
+   "q": "Which general rested in Bermuda in June 1945 on his way home from victory in Europe?",
+   "a": [
+    "George Patton",
+    "Bernard Montgomery",
+    "Dwight Eisenhower",
+    "Douglas MacArthur"
+   ],
+   "c": 2,
+   "why": "He flew on to a hero's welcome in Washington the next morning."
+  },
+  {
+   "q": "In 1920 crowds on Pitts Bay Road watched something stuck on Sugar Loaf rock in Hamilton Harbour. What was it?",
+   "a": [
+    "A ferry",
+    "An American submarine",
+    "A flying boat",
+    "A cruise liner"
+   ],
+   "c": 1,
+   "why": "The O-7 sat there for two hours until a sister submarine dragged her off.",
+   "id": "sight-point-pleasant"
+  },
+  {
+   "q": "The liner Reina del Pacifico ran onto Devil's Flat in 1957. What record did she set?",
+   "a": [
+    "The first ship wrecked by radar error",
+    "The largest ship ever aground in Bermuda waters",
+    "The longest time stuck on a reef",
+    "The oldest liner to visit Bermuda"
+   ],
+   "c": 1,
+   "why": "She was 17,872 tons and sat with her bow in the air."
+  },
+  {
+   "q": "What was the Spanish barque Verdad carrying when she hit the reef in 1899?",
+   "a": [
+    "Cotton",
+    "Marble",
+    "Coal",
+    "Rum, sugar and cigars"
+   ],
+   "c": 3,
+   "why": "She was sailing from Havana to the Canaries."
+  },
+  {
+   "q": "In 1888 a crowd gathered on Front Street one Saturday night. What were they watching?",
+   "a": [
+    "The first fireworks display",
+    "A balloon going up",
+    "The first electric lights",
+    "An old ship burning in the harbour"
+   ],
+   "c": 3,
+   "why": "The old ship Percy was set alight off White's Island to get rid of her."
+  },
+  {
+   "q": "In 1914 something shot across Somerset and fell into the sea near Long Bay. What was it?",
+   "a": [
+    "A meteorite",
+    "A seaplane",
+    "A naval shell",
+    "A waterspout"
+   ],
+   "c": 0,
+   "why": "The shock was felt all over Somerset."
+  },
+  {
+   "q": "In 1923, with Prohibition on in America, what did the Monarch load at St George's?",
+   "a": [
+    "Whisky",
+    "Onions",
+    "Coal",
+    "Lily bulbs"
+   ],
+   "c": 0,
+   "why": "She sailed for a spot just outside America's three mile limit."
+  },
+  {
+   "q": "When Hamilton's electric company first switched on in 1907, about 170 bulbs spelled out what?",
+   "a": [
+    "God Save the King",
+    "The company's own name",
+    "Welcome to Bermuda",
+    "Happy New Year"
+   ],
+   "c": 1,
+   "why": "They lit East Broadway on 22 February 1907."
+  },
+  {
+   "q": "How old was Captain Richard DeShield when he was taken off his sinking ketch in 1921?",
+   "a": [
+    "43",
+    "63",
+    "83",
+    "73"
+   ],
+   "c": 2,
+   "why": "He had gone six days without water and still saved his compass and chronometer."
+  },
+  {
+   "q": "In 1843 a Tucker's Town boat crew were thrown into the sea by the animal they were hunting. What was it?",
+   "a": [
+    "A shark",
+    "A giant turtle",
+    "A whale",
+    "A marlin"
+   ],
+   "c": 2,
+   "why": "A second whale boat saw it happen and saved them.",
+   "id": "sci-whales"
+  },
+  {
+   "q": "The crew of the Ramona fired every flare they had off North Rock in 1967. What happened next?",
+   "a": [
+    "A lifeboat came at once",
+    "A passing liner stopped",
+    "Nobody on shore saw them",
+    "A plane spotted them within minutes"
+   ],
+   "c": 2,
+   "why": "Five of the ten aboard were lost. The wreck was not seen until morning.",
+   "id": "ramona"
+  },
+  {
+   "q": "Which world heavyweight boxing champion was a guest of Bermuda's Rotary Club in 1926?",
+   "a": [
+    "Jack Dempsey",
+    "Joe Louis",
+    "Gene Tunney",
+    "Jack Johnson"
+   ],
+   "c": 2,
+   "why": "He had taken the title from Jack Dempsey six weeks earlier."
+  },
+  {
+   "q": "In 1950 thousands lined Hamilton Harbour to watch something most of them had never seen. What?",
+   "a": [
+    "A jet aircraft",
+    "A helicopter landing",
+    "Men parachuting from a plane",
+    "A submarine diving"
+   ],
+   "c": 2,
+   "why": "Two American airmen dropped 1,200 feet into the harbour."
+  },
+  {
+   "q": "In 1920 a schooner arrived at Five Fathom Hole in a way St David's pilots had never seen. How?",
+   "a": [
+    "Sailing with no crew aboard",
+    "On fire from bow to stern",
+    "Under a sail made of blankets",
+    "Towed in upside down"
+   ],
+   "c": 3,
+   "why": "The tug Powerful brought the capsized Gortynia in with her masts under water."
+  },
+  {
+   "q": "What did divers Teddy Tucker and Bob Canton bring up from a Spanish wreck in 1965?",
+   "a": [
+    "A bronze cannon",
+    "A chest of silver coins",
+    "An emerald cross",
+    "A 39 ounce bar of gold"
+   ],
+   "c": 3,
+   "why": "A Smithsonian curator called it the only complete bar of its kind ever found."
+  },
+  {
+   "q": "In 1955 an American jet bomber blew apart minutes after take off from Kindley. Where did it fall?",
+   "a": [
+    "On the Causeway",
+    "In St George's Harbour",
+    "Into the sea off Ferry Reach",
+    "On Nonsuch Island"
+   ],
+   "c": 2,
+   "why": "The cloud of smoke and water was seen for miles."
   }
  ],
  "kids": [
@@ -988,6 +1223,69 @@
    "c": 0,
    "why": "Wild hogs ran all over the island when the first settlers came.",
    "id": "house-historical-society"
+  },
+  {
+   "q": "In 1907 a ghost at Paget Church made a sound nobody could catch. What was it?",
+   "a": [
+    "A drum beating",
+    "A bell ringing",
+    "A dog barking"
+   ],
+   "c": 1,
+   "why": "People chased it round the churchyard for weeks.",
+   "id": "haunt-paget-ghost"
+  },
+  {
+   "q": "What did a whale do to a whale boat off Tucker's Town in 1843?",
+   "a": [
+    "Swallowed it",
+    "Towed it to shore",
+    "Tipped it over"
+   ],
+   "c": 2,
+   "why": "Another boat came and saved the crew.",
+   "id": "sci-whales"
+  },
+  {
+   "q": "In 1938 the night sky over Bermuda glowed with moving lights. What are they called?",
+   "a": [
+    "Fireworks",
+    "A rainbow",
+    "The Northern Lights"
+   ],
+   "c": 2,
+   "why": "They are very rare this far south."
+  },
+  {
+   "q": "What fell out of the sky into the sea near Long Bay in 1914?",
+   "a": [
+    "A meteorite",
+    "A kite",
+    "A hot air balloon"
+   ],
+   "c": 0,
+   "why": "People felt the bump all over Somerset."
+  },
+  {
+   "q": "In 1895 fishermen caught a giant turtle. How wide was it?",
+   "a": [
+    "One foot",
+    "Nine feet",
+    "Three feet"
+   ],
+   "c": 1,
+   "why": "They put it on show in Hamilton."
+  },
+  {
+   "q": "A submarine once got stuck in Hamilton Harbour. What was it stuck on?",
+   "a": [
+    "A rock",
+    "A fishing net",
+    "A sunken ship"
+   ],
+   "c": 0,
+   "why": "Another submarine pulled it off.",
+   "id": "sight-point-pleasant"
   }
  ]
 }

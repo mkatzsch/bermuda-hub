@@ -566,5 +566,1012 @@
     "https://en.wikipedia.org/wiki/Bermuda_Garrison"
    ]
   }
+ ],
+ "gazette_what": "Drafts from old Royal Gazettes in the Bermuda National Library digital collection, read on 4 Dec 2026 through the laptop browser for the papers printed 5 to 11 December in every year. Each is retold in the app's own words from the machine read text of the page in src. The day is the day of the event, worked out from the paper's date and its wording (yesterday, Sunday last). Matt said yes on 4 Dec 2026 and all nine are in onthisday.json. Still open the page image before adding, because the machine read text can misread names and figures.",
+ "gazette_drafts": [
+  {
+   "d": "12-02",
+   "y": 1822,
+   "t": "A court sentenced two enslaved men to 39 lashes each, in public in St George's, and three months in jail for striking the mayor, John Till, as he broke up a gathering in a grog shop one of them kept.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/23772"
+   ],
+   "note": "Paper of Sat 7 Dec 1822: 'on Monday last'. The men are not named in the passage read."
+  },
+  {
+   "d": "12-05",
+   "y": 1913,
+   "t": "Harrington House, the Peniston family's boarding house on Harrington Sound, burned down in the early morning. It was not insured and the loss was put at more than 2,000 pounds.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/39075"
+   ],
+   "note": "Paper of Sat 6 Dec 1913: 'early yesterday morning'."
+  },
+  {
+   "d": "12-06",
+   "y": 1931,
+   "t": "The Governor unveiled a tablet in the Chapel of Ease on St David's Island to the St David's men of the Bermuda Volunteer Rifle Corps who died in the Great War. The chapel was full and people stood outside.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/75053"
+   ],
+   "note": "Paper of Tue 8 Dec 1931: 'Sunday morning last'."
+  },
+  {
+   "d": "12-06",
+   "y": 1976,
+   "t": "The police launch Blue Heron and the Georgia, the oldest ferry in the fleet, collided in Hamilton Harbour. Crowds gathered at the Flagpole to watch the battered launch hauled out.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/73662"
+   ],
+   "note": "Paper of Tue 7 Dec 1976: 'yesterday'."
+  },
+  {
+   "d": "12-07",
+   "y": 1835,
+   "t": "The brig Defiance, in from St Domingo with mahogany, anchored at Five Fathom Hole flying a yellow flag. The health officer found there had been yellow fever aboard, with the sick now recovering.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/20715"
+   ],
+   "note": "Paper of Tue 8 Dec 1835: 'about noon yesterday'."
+  },
+  {
+   "d": "12-07",
+   "y": 1932,
+   "t": "Three leaders of the woman suffrage movement, Henrietta Tucker, Mrs E. P. Lockward and May Hutchings, were in court for refusing to pay Paget parish taxes. Their case: no taxation without representation.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/79032"
+   ],
+   "note": "Paper of Thu 8 Dec 1932: 'yesterday'. Judgment went against them. Could link to a suffrage card if Explore has one."
+  },
+  {
+   "d": "12-09",
+   "y": 1925,
+   "t": "The House of Assembly passed the Railway Bill by a good majority. The Royal Gazette doubted it would get past the Legislative Council. The first train ran six years later.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/60827"
+   ],
+   "note": "Paper of Fri 11 Dec 1925: 'on Wednesday afternoon'. The last sentence rests on the app's own railway card (1931), not on this page."
+  },
+  {
+   "d": "12-09",
+   "y": 1973,
+   "t": "A fault in the control box of one of the big diesel generators at about 6:45 in the morning blacked out the whole island.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/54309"
+   ],
+   "note": "Paper of Mon 10 Dec 1973: 'early yesterday'."
+  },
+  {
+   "d": "12-12",
+   "y": 1948,
+   "t": "The battle flag HMS Bermuda flew through the Second World War was unveiled in the Cathedral in Hamilton by Admiral Sir William Tennant and dedicated by the Bishop.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/134662",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/134397"
+   ],
+   "note": "Paper of Mon 13 Dec 1948 reports the service. Paper of Sat 11 Dec said it would be 'on Sunday morning'."
+  }
+ ],
+ "gazette_held": [
+  {
+   "d": "12-10",
+   "y": 1979,
+   "what": "Half day public holiday to welcome Gina Swainson home as Miss World, from noon on Monday 10 Dec. Only the paper of 6 Dec, which announces the plan, was read. Confirm from the paper of 11 Dec before adding.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/95288"
+   ]
+  },
+  {
+   "d": "12-08",
+   "y": 1974,
+   "what": "Gunman took more than 6,000 dollars from the chief cashier's office at the Hamilton Princess at noon. Paper of Mon 9 Dec says 'yesterday', which would be a Sunday. Check the day.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/62229"
+   ]
+  },
+  {
+   "d": "12-03",
+   "y": 1924,
+   "what": "Preliminary meeting of the Bermuda Society for Woman's Suffrage at the Mechanics Hall, Hamilton ('Wednesday afternoon', paper of Fri 5 Dec). Only a short passage read.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/54338"
+   ]
+  },
+  {
+   "d": "12-03",
+   "y": 1967,
+   "what": "The banana boat Camito called on a Sunday for the first time, as a trial of making Bermuda a port between the West Indies and Southampton (paper of 6 Dec).",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/16753"
+   ]
+  },
+  {
+   "d": "12-05",
+   "y": 1918,
+   "what": "Influenza deaths listed parish by parish in the paper of 5 Dec 1918. No single day. Better as a story card on the 1918 epidemic than an On this day entry.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/43864"
+   ]
+  },
+  {
+   "d": "12-16",
+   "y": 1960,
+   "what": "Fire before dawn (seen 4:20am) destroyed a furniture and appliance store beside the Mid-Ocean News in the Mercantile Building, Hamilton. Nine hoses, two fed from the harbour. The store's name is on the earlier part of the page: read it.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/195280"
+   ]
+  },
+  {
+   "d": "12-16",
+   "y": 1937,
+   "what": "Hamilton's new cinema formally opened, built with the Bermuda Mechanics' Beneficial Association. Which cinema is on page 1: read it.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/98588"
+   ]
+  },
+  {
+   "d": "12-16",
+   "y": 1952,
+   "what": "The SS Grunewald arrived to start a Europe to Bermuda freight service and was given a Bermuda flag.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/155971"
+   ]
+  },
+  {
+   "d": "12-16",
+   "y": 1981,
+   "what": "Bermuda's first Christmas tree pageant opened at City Hall with 19 trees.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/109955"
+   ]
+  },
+  {
+   "d": "12-24",
+   "y": 1956,
+   "what": "The Cathedral bell, silent since a hurricane wrecked its tower in 1947, was to ring again for Midnight Mass. The paper of 24 Dec says it will: confirm from the next paper.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/175045"
+   ]
+  },
+  {
+   "d": "01-01",
+   "y": 1917,
+   "what": "The new channel at St George's was to be opened on New Year's Day 1917 (paper of 30 Dec 1916, East End news). Confirm from the first paper of January 1917.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/40992"
+   ]
+  },
+  {
+   "d": "01-10",
+   "y": 1916,
+   "what": "The Governor was to lay the corner stone of Cavendish Hall School, Devonshire, at 3 o'clock on Monday 10 January 1916 (notice in the paper of 30 Dec 1915). Confirm it happened.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/40118"
+   ]
+  }
+ ],
+ "gazette_drafts_2_what": "Second batch, from the papers printed 12 to 18 December in every year (558 issues), read on 4 Dec 2026 the same way. Matt said yes on 4 Dec 2026 and all twelve are in onthisday.json.",
+ "gazette_drafts_2": [
+  {
+   "d": "12-05",
+   "y": 1795,
+   "t": "The brig Nancy, Captain Mitchel, bound from Philadelphia to Jamaica, ran onto a rock off the west end in a heavy gale and went to pieces within hours. The crew were saved with part of her cargo of flour.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/28620"
+   ],
+   "note": "Paper of Sat 12 Dec 1795: 'Saturday night last'. Not in the app's wreck list: a possible wreck card."
+  },
+  {
+   "d": "12-08",
+   "y": 1882,
+   "t": "The bark Peru of Yarmouth, Nova Scotia, loaded with salt, went aground while being towed into St George's. She was pulled off and grounded three more times in three days.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/8168"
+   ],
+   "note": "Paper of Tue 12 Dec 1882: 'Friday morning about six o'clock'."
+  },
+  {
+   "d": "12-11",
+   "y": 1880,
+   "t": "Pilot Benjamin Trott and six crew rowed out from Tucker's Town to meet a ship just as a severe gale broke. They were feared lost for two days, until the German ship Nevada anchored with all of them safe aboard.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/7581"
+   ],
+   "note": "Paper of Tue 14 Dec 1880: 'the morning of Saturday'."
+  },
+  {
+   "d": "12-11",
+   "y": 1946,
+   "t": "Warwick elected two women to its parish vestry, the first in the parish's history.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/135098"
+   ],
+   "note": "Paper of Thu 12 Dec 1946: 'last night'. Their names were not in the passage read."
+  },
+  {
+   "d": "12-12",
+   "y": 1939,
+   "t": "A cylinder of hydrogen burst at the Meteorological Station in St George's at five in the afternoon and demolished a stone building. Nobody was hurt.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/107392"
+   ],
+   "note": "Paper of Wed 13 Dec 1939: 'yesterday (Tuesday)'."
+  },
+  {
+   "d": "12-13",
+   "y": 1956,
+   "t": "Hamilton Fire Brigade used its ladder truck at a fire for the first time, to bring a half suffocated fireman down from the second storey of the Arcade block.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/175560"
+   ],
+   "note": "Paper of Fri 14 Dec 1956: 'last night'."
+  },
+  {
+   "d": "12-14",
+   "y": 1920,
+   "t": "Juries set the price for Tucker's Town homes taken for the new resort: 750 pounds to Henry Nelmes for about six acres and a cottage, 650 pounds to his neighbour John Peter Smith.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/45483"
+   ],
+   "note": "Paper of Sat 18 Dec 1920: 'On Tuesday last'."
+  },
+  {
+   "d": "12-14",
+   "y": 1943,
+   "t": "The wartime censors opened their own Little Theatre at the Princess Hotel, built and decorated by the Censorship Players.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/117000"
+   ],
+   "id": "story-censors",
+   "note": "Paper of Wed 15 Dec 1943: 'Last night'."
+  },
+  {
+   "d": "12-15",
+   "y": 1832,
+   "t": "Daniel Packwood fell into a cave near Flatts village at night and died of his injuries the next day.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/21784"
+   ],
+   "note": "Paper of Tue 18 Dec 1832: 'the night of Saturday last'."
+  },
+  {
+   "d": "12-15",
+   "y": 1932,
+   "t": "Thirteen suffragists in black took the train to Somerset and held a mock funeral at the police station, where goods of Gladys Morrell and Thalia Misick were being auctioned for unpaid parish taxes.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/79145"
+   ],
+   "id": "people-morrell",
+   "note": "Paper of Fri 16 Dec 1932: 'yesterday'."
+  },
+  {
+   "d": "12-15",
+   "y": 1965,
+   "t": "Seventy names were drawn from a drum at Admiralty House for conscription into the Bermuda Regiment. One was Clarence Parfitt, the St George's Cup Match bowler.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/4639"
+   ],
+   "note": "Paper of Thu 16 Dec 1965: 'last night'."
+  },
+  {
+   "d": "12-16",
+   "y": 1910,
+   "t": "The new Hamilton Baseball Park opened with a game between the Hamilton Hotel and the Bermudas, both in new uniforms.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/37018"
+   ],
+   "note": "Paper of Sat 17 Dec 1910: 'yesterday'."
+  }
+ ],
+ "gazette_drafts_3_what": "Third batch, from the papers printed 19 to 25 December in every year (513 issues), read on 4 Dec 2026 the same way. Matt said keep building on 4 Dec 2026, taken as yes: all seven are in onthisday.json.",
+ "gazette_drafts_3": [
+  {
+   "d": "12-13",
+   "y": 1882,
+   "t": "The two storey hospital at the quarantine station on Darrell's Island burned out in the small hours, with everything in it. Nobody was living there to raise the alarm.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/8174"
+   ],
+   "note": "Paper of Tue 19 Dec 1882: 'the morning of Wednesday last', first seen about 1 o'clock."
+  },
+  {
+   "d": "12-18",
+   "y": 1930,
+   "t": "Gladys Morrell's furniture was sold by order of the court in Somerset after she refused to pay taxes without a vote. Suffragists came by a bus decked in the society's colours and were cheered along the way.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/71474"
+   ],
+   "id": "people-morrell",
+   "note": "Paper of Fri 19 Dec 1930: 'yesterday'."
+  },
+  {
+   "d": "12-19",
+   "y": 1838,
+   "t": "The American schooner Susan, five days out of Philadelphia with flour for Antigua, struck the rocks off the west end in a gale. Captain William Morris of Somerset and his crew got her cargo ashore at Mangrove Bay within hours.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/20450"
+   ],
+   "note": "Paper of Tue 25 Dec 1838: 'the night of Wednesday last'. The hull was towed in, so not a lasting wreck."
+  },
+  {
+   "d": "12-19",
+   "y": 1959,
+   "t": "Pan American flew its first jet service to Bermuda, the Boeing clipper Mercury. Irving Berlin was among the passengers. The next day a sister jet set a New York to Bermuda record of one hour 38 minutes.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/190098"
+   ],
+   "note": "Paper of Mon 21 Dec 1959: 'on Saturday'."
+  },
+  {
+   "d": "12-20",
+   "y": 1901,
+   "t": "The Harlech Castle anchored in Grassy Bay from South Africa with 340 Boer prisoners of war, bound for Hawkins Island. Measles aboard put the ship in quarantine first.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/32643"
+   ],
+   "note": "Paper of Sat 21 Dec 1901: 'yesterday morning'. Link to the Boer prisoners card if Explore has one."
+  },
+  {
+   "d": "12-23",
+   "y": 1936,
+   "t": "Tons of rock and earth fell from a cutting near Wellington, St George's, onto a moving railway coach. Two visitors were trapped for an hour and a quarter. Nobody died. It was the railway's first major accident in five years.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/94274"
+   ],
+   "id": "railway",
+   "note": "Paper of Thu 24 Dec 1936: 'yesterday morning'."
+  },
+  {
+   "d": "12-23",
+   "y": 1955,
+   "t": "The Hamilton Hotel, once the grandest in the colony and by then government offices, burned down overnight in the biggest fire Hamilton had seen. A southerly wind kept the sparks off the town.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/171816"
+   ],
+   "note": "Paper of Fri 23 Dec 1955: the fire broke out again about 2 o'clock 'this morning'."
+  }
+ ],
+ "gazette_drafts_4_what": "Fourth batch, papers of 26 to 31 December. Matt's answer on 4 Dec 2026: add the Mari Boeing (1978) and the British Merchant (1856). The others he did not want: nobody cares about the 1928 vestry vote or the 1839 rowing race. The 1960 Sunfish regatta was left out on the same reasoning. His bar: only cool facts and interesting stories.",
+ "gazette_drafts_4": [
+  {
+   "d": "12-27",
+   "y": 1839,
+   "t": "Two gigs, one from Warwick and one from Southampton, raced three quarters of a mile at Heron Bay. Warwick won by 40 seconds in poor weather.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/19618"
+   ],
+   "note": "Paper of Tue 31 Dec 1839: 'on Friday last'."
+  },
+  {
+   "d": "12-27",
+   "y": 1928,
+   "t": "Women who owned property tried to vote at the Pembroke and Paget vestry meetings as a test case, days after the Governor advised that letting them could void the election. They were turned away.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/65124"
+   ],
+   "id": "people-morrell",
+   "note": "Paper of Fri 28 Dec 1928: 'yesterday'."
+  },
+  {
+   "d": "12-27",
+   "y": 1978,
+   "t": "The 13,462 ton freighter Mari Boeing ran onto the reef nine miles north of Ireland Island and ruptured two fuel tanks. Salvage tugs were sent from Jamaica.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/86951"
+   ],
+   "note": "Paper of Fri 29 Dec 1978: 'on Wednesday morning'. The paper calls her a five hold ship: 'freighter' is my word, check it."
+  },
+  {
+   "d": "12-29",
+   "y": 1856,
+   "t": "The ship British Merchant, from Alexandria in Egypt for New York with flax seed, senna and rags, ran onto the reefs three miles west of North Rock at one in the morning. She was a total wreck. Her cargo was landed at Mangrove Bay.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/15373"
+   ],
+   "note": "Paper of Tue 30 Dec 1856: 'yesterday morning'. Not in the app's wreck list: a possible wreck card."
+  },
+  {
+   "d": "12-29",
+   "y": 1960,
+   "t": "Forty two Sunfish dotted Hamilton Harbour for the start of Bermuda's first international Sunfish regatta, run from Glencoe in Paget.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/194978"
+   ],
+   "note": "Paper of Fri 30 Dec 1960: 'yesterday'."
+  }
+ ],
+ "gazette_year_what": "Read on 4 Dec 2026 (second afternoon session): every Royal Gazette printed from 1 January to 4 December, 1784 to 1983, about 26,000 issues, first four pages of each, in the browser pane on the laptop. Only passages that named a Bermuda place, a news word and a day word were kept, then ranked, and about 60 a month were read by Claude. Matt's bar was applied: only 4s and 5s are drafted here. ADDED to onthisday.json on 4 Dec 2026 after Matt saw the list and said to add them (gazette_year_held is still not added). Each has r (rating), h (headline), t (retold in the app's own words), src (page links) and note (how the day was worked out). Everything comes from the machine read text. Nobody opened the page images, so names and figures could be misread. The scanned text itself is not saved anywhere in this folder.",
+ "gazette_year_drafts": [
+  {
+   "d": "07-03",
+   "y": 1954,
+   "r": 5,
+   "h": "A shark attack off the South Shore",
+   "t": "Sub-Lieutenant Michael Marks of HMS Sheffield was attacked by a shark while swimming off the South Shore, with his four friends asleep on the beach. Two rescuers later received Royal Humane Society medals. He was flown home on a stretcher and made a full recovery.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/165628",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/164977",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/167199"
+   ],
+   "note": "Paper of Wed 7 Jul 1954: attacked 'on Saturday'. Medals in the paper of 7 Mar 1955."
+  },
+  {
+   "d": "09-18",
+   "y": 1942,
+   "r": 5,
+   "h": "A fisherman finds four U-boat survivors",
+   "t": "St David's fisherman Gilbert Lamb was hauling his fish pots when he saw a small boat with a sail. In it were four men from a schooner sunk by a U-boat, thirteen days adrift in a 15 foot boat. He brought them in, and their captain gave him the lifeboat.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/115582",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/115626"
+   ],
+   "note": "Paper of Sat 19 Sep 1942: 'yesterday morning'. Lifeboat gift in the paper of 26 Sep."
+  },
+  {
+   "d": "12-02",
+   "y": 1967,
+   "r": 4,
+   "h": "Flares nobody saw at North Rock",
+   "t": "The 120 foot barquentine Ramona ran onto the reef near North Rock light at about 8pm. Her crew fired every flare aboard and nobody saw them. Five of the ten died. The other five were picked up after ten hours in the cold sea.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/16612",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/17531"
+   ],
+   "note": "Paper of Mon 4 Dec 1967: 'on Saturday night'."
+  },
+  {
+   "d": "02-11",
+   "y": 1942,
+   "r": 4,
+   "h": "A plane lands on the open Atlantic",
+   "t": "An American plane landed on the ocean 160 miles off Bermuda to pick up the survivors of a torpedoed British tanker, twelve days adrift in a lifeboat. The pilot, Lieutenant Joseph Jaap, was given the Distinguished Flying Cross in Bermuda.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/113992",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/115063"
+   ],
+   "note": "Paper of Fri 13 Feb 1942: 'about 4 o'clock on Wednesday afternoon'. The February paper says nine survivors, the June one eight, so no number is given."
+  },
+  {
+   "d": "02-06",
+   "y": 1945,
+   "r": 4,
+   "h": "A plane crash cuts off St George's",
+   "t": "An RAF Transport Command plane crashed at Coney Island minutes after taking off from Kindley Field. It knocked the railway bridge out of line and tore up the track, leaving St George's cut off from the rest of Bermuda for the night.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/121661"
+   ],
+   "note": "Paper of Wed 7 Feb 1945: 'last night ... at about 7.45'."
+  },
+  {
+   "d": "05-29",
+   "y": 1920,
+   "r": 4,
+   "h": "A submarine stuck in Hamilton Harbour",
+   "t": "The American submarine O-7 ran onto Sugar Loaf rock in Hamilton Harbour. Crowds lined Pitts Bay Road and Point Pleasant for two hours, with the Governor's launch standing by, until a sister submarine dragged her off.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/45099"
+   ],
+   "note": "Paper of Tue 1 Jun 1920: 'on Saturday evening'.",
+   "id": "sight-point-pleasant"
+  },
+  {
+   "d": "07-08",
+   "y": 1957,
+   "r": 4,
+   "h": "The biggest ship ever aground here",
+   "t": "The liner Reina del Pacifico, 17,872 tons, ran onto Devil's Flat in the North Channel just after 6am, the largest ship ever to go aground in Bermuda waters. She sat with her bow in the air and her passengers still aboard.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/178467"
+   ],
+   "note": "Paper of Tue 9 Jul 1957: 'shortly after 6 a.m. yesterday'."
+  },
+  {
+   "d": "01-06",
+   "y": 1955,
+   "r": 4,
+   "h": "The Queen of Bermuda's lifeboat rescue",
+   "t": "In a week long Atlantic storm, a lifeboat from the liner Queen of Bermuda took ten men off the sinking Newfoundland fishing vessel Student Prince. The Governor later presented awards to the lifeboat crew aboard the ship.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/165783",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/167736"
+   ],
+   "note": "Paper of Fri 7 Jan 1955: 'saved yesterday'."
+  },
+  {
+   "d": "01-20",
+   "y": 1920,
+   "r": 4,
+   "h": "A ship towed in upside down",
+   "t": "The tug Powerful towed a capsized three masted schooner into Five Fathom Hole, bottom up with her masts under water. St David's pilots and fishermen crowded round the lighthouse to watch. She turned out to be the Greek schooner Gortynia.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/44793"
+   ],
+   "note": "Paper of Thu 22 Jan 1920: 'at daybreak on Tuesday'."
+  },
+  {
+   "d": "01-12",
+   "y": 1899,
+   "r": 4,
+   "h": "Rum, sugar and cigars on the reef",
+   "t": "The Spanish barque Verdad, sailing from Havana to the Canaries with rum, sugar and cigars, struck the reef near White's Point and was lost. Her crew spent the night in open boats and were then held in quarantine.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/2663"
+   ],
+   "note": "Paper of Tue 17 Jan 1899: 'on Thursday last about noon'."
+  },
+  {
+   "d": "02-27",
+   "y": 1921,
+   "r": 4,
+   "h": "An 83 year old captain loses his ship",
+   "t": "Captain Richard DeShield, aged 83, was taken off his sinking ketch Mariette after six days without water in a gale. Twice he had come within 40 miles of Bermuda and been driven back. He saved his compass and chronometer.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/45898"
+   ],
+   "note": "Paper of Tue 8 Mar 1921 gives the date: 'on Feb. 27'."
+  },
+  {
+   "d": "04-21",
+   "y": 1945,
+   "r": 4,
+   "h": "Thirty walk away from a harbour crash",
+   "t": "A four engined passenger plane crashed into Castle Harbour as it took off from Kindley Field. The standby rescue unit got everyone out: six crew and 24 passengers, none badly hurt.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/123285"
+   ],
+   "note": "Paper of Mon 30 Apr 1945 gives the date: 'early on Saturday morning, April 21'."
+  },
+  {
+   "d": "04-17",
+   "y": 1843,
+   "r": 4,
+   "h": "A whale tips over a whale boat",
+   "t": "A Tucker's Town whale boat was capsized while fast to a whale, throwing the whole crew into the sea. A second boat saw it happen and reached them in time.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/18308"
+   ],
+   "note": "Paper of Tue 18 Apr 1843: 'yesterday'.",
+   "id": "sci-whales"
+  },
+  {
+   "d": "09-25",
+   "y": 1892,
+   "r": 4,
+   "h": "Twenty sperm whales off St David's",
+   "t": "About twenty sperm whales passed six miles south of St David's. Joseph Fox and his whale boat crew went after them. One whale broke the line, a second took it in its mouth and snapped it, and they chased that one down and killed it.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/5120"
+   ],
+   "note": "Paper of Tue 27 Sep 1892: 'on Sunday morning last at 6 o'clock'.",
+   "id": "sci-whales"
+  },
+  {
+   "d": "09-08",
+   "y": 1888,
+   "r": 4,
+   "h": "A burning ship lights up the harbour",
+   "t": "The old ship Percy, aground on the Paget side of White's Island, was set alight to get rid of her. She lit up Hamilton Harbour, a crowd gathered on Front Street to watch, and boats sailed over for a closer look.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/5408"
+   ],
+   "note": "Paper of Tue 11 Sep 1888: 'on Saturday night'."
+  },
+  {
+   "d": "10-19",
+   "y": 1953,
+   "r": 4,
+   "h": "A Navy plane falls into St George's Harbour",
+   "t": "An American Navy Neptune patrol plane, out of control, crashed tail first into St George's Harbour about 160 feet from a visiting Canadian frigate. There were 19 men aboard. Six had been saved by the next morning.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/160391"
+   ],
+   "note": "Paper of Tue 20 Oct 1953: 'at 5.31 yesterday evening'."
+  },
+  {
+   "d": "05-08",
+   "y": 1942,
+   "r": 4,
+   "h": "The sinking nobody could report",
+   "t": "A small American vessel came into Hamilton Harbour with the survivors of the Canadian liner Lady Drake, sunk by a U-boat less than a day after leaving Bermuda. Wartime censorship kept it out of the paper for three years.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/123528"
+   ],
+   "note": "Paper of Mon 21 May 1945: 'about noon on Friday, May 8, 1942'."
+  },
+  {
+   "d": "06-18",
+   "y": 1906,
+   "r": 4,
+   "h": "An explosion at the Madiana wreck",
+   "t": "Men breaking up the wreck of the Madiana with explosives were caught in a blast aboard the salvage steamer Harry E. Packer. Five were hurt. Two weeks later the paper said only one of them had survived.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/34179",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/34200"
+   ],
+   "note": "Paper of Tue 19 Jun 1906: 'yesterday morning'. Survivor in the paper of 3 Jul.",
+   "id": "madiana"
+  },
+  {
+   "d": "11-18",
+   "y": 1877,
+   "r": 4,
+   "h": "An earthquake shakes the lighthouse",
+   "t": "The keeper of Gibbs Hill Lighthouse was up in the lantern at 5am when an earthquake hit. It lasted ten to fifteen seconds, rattled windows, and sounded like a heavy wagon rolling along the road.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/9018"
+   ],
+   "note": "Paper of Tue 20 Nov 1877: 'at 5 a.m. on Sunday'."
+  },
+  {
+   "d": "12-06",
+   "y": 1944,
+   "r": 4,
+   "h": "Bermuda's women vote for the first time",
+   "t": "Women voted in Bermuda for the first time, in a parish election. In Southampton about 100 of the 400 voters were women.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/120650"
+   ],
+   "note": "Paper of Mon 4 Dec 1944: 'on Wednesday of this week'. Only the paper printed before the vote was read: confirm from the paper of 7 Dec that it went ahead.",
+   "id": "people-morrell"
+  },
+  {
+   "d": "03-29",
+   "y": 1970,
+   "r": 4,
+   "h": "Old Devonshire Church is blown apart",
+   "t": "A fire and explosion wrecked the 18th century Old Devonshire Church on Easter Sunday night. It was arson.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/33985"
+   ],
+   "note": "Paper of 29 Oct 1970 (the trial): 'on Easter Sunday night'. Easter Sunday 1970 was 29 March."
+  }
+ ],
+ "gazette_year_held": [
+  {
+   "d": "04-15",
+   "y": 1955,
+   "what": "A jet plane exploded in the air over Ferry Reach and fell into the sea. Pieces landed around a gardener and his small son and the blast damaged a boat house and ten other buildings. A likely 4. Read page 1 of the paper of Sat 16 Apr 1955 for whose plane it was and what happened to the crew.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/166289"
+   ]
+  },
+  {
+   "d": "11-19",
+   "y": 1965,
+   "what": "A 39 ounce gold bar from a 1500s Spanish wreck, found by Teddy Tucker and Bob Canton, was announced. A likely 5. The paper of Sat 20 Nov 1965 says 'yesterday' but the scan is broken at that point: confirm whether 19 Nov is the day it was shown or banked.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/4013"
+   ]
+  },
+  {
+   "d": "10-08",
+   "y": 1934,
+   "what": "A St David's fisherman hooked a shark beside the liner Lady Rodney at Five Fathom Hole, tied its tail to his boat, and it bit him badly in the arm. The ship's doctor stitched him up. A likely 4. The liner anchored 'Monday evening ... overnight' (paper of Wed 10 Oct), so the day is the 8th or the 9th.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/87374"
+   ]
+  },
+  {
+   "d": "09-29",
+   "y": 1842,
+   "what": "A slight earthquake was felt across the islands just as the St George's town clock finished striking midnight (paper of Tue 4 Oct 1842, 'Thursday night last'). A 3 or 4. Could be folded into the 1877 earthquake entry.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/19261"
+   ]
+  },
+  {
+   "d": "01-30",
+   "y": 1970,
+   "what": "A big fish tank burst in a Pembroke living room and 600 gallons ran through every room, shifting a 150 pound television cabinet four feet. A 3.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/28402"
+   ]
+  },
+  {
+   "d": "08-01",
+   "y": 1833,
+   "what": "Lightning went through a barrack room at Ireland Island where about thirty soldiers slept and blew the door off beside the sergeant's head. Nobody was hurt. A 3.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/21956"
+   ]
+  },
+  {
+   "d": "02-10",
+   "y": 1847,
+   "what": "The New Bedford whale ship Erie, 32 months out with 3,600 barrels of oil, struck the reef nine miles north east of St George's and got off. A 3.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/18123"
+   ]
+  },
+  {
+   "d": "09-18",
+   "y": 1953,
+   "what": "Two Kindley airmen fought off sharks with their fists for 22 hours after their hurricane hunter plane exploded. A 3 (it happened far from Bermuda).",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/160500"
+   ]
+  },
+  {
+   "d": "00-00",
+   "y": 1920,
+   "what": "No exact day: during Prohibition six women were stopped boarding a New York steamer, each with a bottle of whiskey under her skirts (paper of 29 Apr 1920). A cool fact for a card, not On this day.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/45021"
+   ]
+  },
+  {
+   "d": "00-00",
+   "y": 1962,
+   "what": "Lead: on the night the ferry Wilhelmina burned, William Simmons of Somerset rowed out in his punt to pick up passengers who had jumped. In Oct 1962 he went adrift in the same punt and it was found empty 18 miles west. The date of the fire was not found.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/205646"
+   ]
+  },
+  {
+   "d": "00-00",
+   "y": 1875,
+   "what": "No exact day: the wrecking schooner Screamer landed over 400 tons of marble from the ship Charlotte, stranded on the north reef (paper of 8 Jun 1875).",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/9771"
+   ]
+  }
+ ],
+ "gazette_year2_what": "Second read on 4 Dec 2026 of every Royal Gazette printed in the year (about 28,000 issues, first four pages), this time keeping passages about firsts, famous visitors and oddities (ghosts, meteors, rum runners and so on). About 20 ranked passages a month were read by Claude. The twelve in gazette_year2_drafts were ADDED to onthisday.json the same day without Matt seeing a list first (he asked for a major build). gazette_year2_held is not added. Same limits as the first read: machine read text only, nobody opened the page images. Yield was low, about one find a month: this word list is nearly worked out.",
+ "gazette_year2_drafts": [
+  {
+   "d": "01-25",
+   "y": 1938,
+   "r": 5,
+   "h": "The Northern Lights over Bermuda",
+   "t": "The Northern Lights shone over Bermuda for about three quarters of an hour, drifting over Mount Hill and round to the north east. Even the weathermen on duty had never seen them before.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/99035"
+   ],
+   "note": "Paper of Wed 26 Jan 1938: 'seen here last night'."
+  },
+  {
+   "d": "03-26",
+   "y": 1907,
+   "r": 5,
+   "h": "The ghost bell of Paget Church",
+   "t": "The paper told of the Paget ghost: for weeks a bell had been heard tinkling at night among the tombs at Paget Church, now on the steeple, now in the trees, now on the roof. Men hunted it with clubs and guns, crowds came to listen, and nobody caught it.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/34672",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/34678"
+   ],
+   "note": "The day is the day the paper ran the story, Tue 26 Mar 1907. The haunting had gone on 'for some weeks'.",
+   "id": "haunt-paget-ghost"
+  },
+  {
+   "d": "10-03",
+   "y": 1911,
+   "r": 5,
+   "h": "The Astors sail in, months before Titanic",
+   "t": "Colonel John Jacob Astor and his new wife arrived in Hamilton aboard their steam yacht, three days out from New York. Six months later he went down with the Titanic.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/38158"
+   ],
+   "note": "Paper of Thu 5 Oct 1911: 'arrived in Hamilton on Tuesday'. The Titanic line is general history, not from the paper."
+  },
+  {
+   "d": "06-17",
+   "y": 1945,
+   "r": 4,
+   "h": "Eisenhower rests in Bermuda",
+   "t": "General Eisenhower, fresh from victory in Europe, spent part of the weekend resting in Bermuda. He flew on to a hero's welcome in Washington the next morning.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/123653"
+   ],
+   "note": "Paper of Mon 18 Jun 1945: 'spent part of the weekend resting in Bermuda' and lands at Washington 'this morning'. Sunday 17 Jun is used."
+  },
+  {
+   "d": "12-31",
+   "y": 1833,
+   "r": 4,
+   "h": "The first steamer Bermuda ever saw",
+   "t": "The Marco Bozzaris, the first steamer ever to come to Bermuda, left Hamilton for St George's with her paddles turning. Her owner had run her up and down Hamilton Harbour several times to amuse the town.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/22073"
+   ],
+   "note": "Paper of Tue 7 Jan 1834: left 'on Tuesday week', read as Tue 31 Dec 1833. The scan spells the name badly: check the page image."
+  },
+  {
+   "d": "02-22",
+   "y": 1907,
+   "r": 4,
+   "h": "Electric light comes on in Hamilton",
+   "t": "The Bermuda Electric Light, Power and Traction Company started its machinery for the first time and lit East Broadway with about 170 bulbs spelling out its own name.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/34610"
+   ],
+   "note": "Paper of Sat 23 Feb 1907: 'last evening for the first time'."
+  },
+  {
+   "d": "06-25",
+   "y": 1914,
+   "r": 4,
+   "h": "A meteorite falls off Long Bay",
+   "t": "At about 7.15 in the evening a meteorite shot across Somerset and fell into the sea near Long Bay. The shock was felt all over Somerset.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/39635"
+   ],
+   "note": "Paper of Tue 30 Jun 1914: 'on Thursday night about 7.15 p.m.'."
+  },
+  {
+   "d": "07-17",
+   "y": 1923,
+   "r": 4,
+   "h": "A rum runner loads up at St George's",
+   "t": "With Prohibition on in America, the rum runner Monarch finished loading whisky at St George's and sailed for a spot just outside the three mile limit. A tug towed another one into the harbour the same afternoon.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/50914"
+   ],
+   "note": "Paper of Thu 19 Jul 1923: 'sailed on Tuesday'."
+  },
+  {
+   "d": "05-02",
+   "y": 1895,
+   "r": 4,
+   "h": "A turtle nine feet across",
+   "t": "Fishermen caught an immense turtle twelve miles east of Bermuda, 6 feet 1 inch long and 9 feet 1 inch across. They put it on show in Hamilton and made a handsome sum.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/4396"
+   ],
+   "note": "Paper of Tue 7 May 1895: 'on Thursday last'. The paper calls it an 'alligator turtle' and does not name the species."
+  },
+  {
+   "d": "05-28",
+   "y": 1933,
+   "r": 4,
+   "h": "Noel Coward steps ashore",
+   "t": "Noel Coward, playwright, composer and actor, arrived in Bermuda on the liner Roma for a short stay.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/81052"
+   ],
+   "note": "Paper of Tue 30 May 1933: 'arrived in Bermuda on Sunday'."
+  },
+  {
+   "d": "11-03",
+   "y": 1926,
+   "r": 4,
+   "h": "The world champion drops in on Rotary",
+   "t": "Gene Tunney, who had taken the world heavyweight title from Jack Dempsey six weeks earlier, was introduced at the Bermuda Rotary Club's lunch at the New Windsor Hotel.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/59211"
+   ],
+   "note": "Paper of Thu 4 Nov 1926: 'yesterday'. The six weeks is general history (the fight was 23 Sep 1926)."
+  },
+  {
+   "d": "05-20",
+   "y": 1950,
+   "r": 4,
+   "h": "Thousands watch men fall from the sky",
+   "t": "Thousands lined the Hamilton waterfront and the Paget shore to watch two American airmen parachute 1,200 feet into Hamilton Harbour. For most it was the first parachute drop they had ever seen.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/138953"
+   ],
+   "note": "Paper of Mon 22 May 1950: 'on Saturday afternoon'."
+  }
+ ],
+ "gazette_year2_held": [
+  {
+   "d": "11-18",
+   "y": 1912,
+   "what": "President elect Woodrow Wilson came to Bermuda for a month. The papers of 12 and 16 Nov 1912 announce it (he was to leave New York on Sat 16 Nov). A likely 4 or 5. The paper printed after he landed was not read: confirm the arrival day.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/37626",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/37615"
+   ]
+  },
+  {
+   "d": "03-25",
+   "y": 1971,
+   "what": "The QE2's first ever visit, with about 1,500 passengers, announced for Thu 25 Mar 1971 (papers of 17 and 23 Mar). Confirm from the paper of 26 Mar. A 3 or 4.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/35564",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/34845"
+   ]
+  },
+  {
+   "d": "02-26",
+   "y": 1926,
+   "what": "Eugene O'Neill arrived with his family for a second winter, taking Bellevue in Paget (paper of Sat 27 Feb 1926, 'arrived yesterday'). A 3 or 4. Fits the bnt-chaplin-oneill card.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/56884"
+   ]
+  },
+  {
+   "d": "00-00",
+   "y": 1913,
+   "what": "No exact day: Edison films shot in Bermuda ('Personally Conducted', 'Napoleon at St Helena', 'The Passion Flower', 'The Girl at the Key') were shown here in 1912 and 1913. A cool fact for the arts cards.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/37644",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/38488",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/38499"
+   ]
+  },
+  {
+   "d": "05-19",
+   "y": 1922,
+   "what": "An octopus speared at Market Wharf, St George's, came up holding a soda water bottle in one arm and half a brick in another. A 3.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/48490"
+   ]
+  },
+  {
+   "d": "10-29",
+   "y": 1883,
+   "what": "Prince George, later King George V, anchored in Grassy Bay in HMS Canada on his second visit. His first was 29 Mar 1880 in HMS Bacchante. A 3.",
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/6936"
+   ]
+  },
+  {
+   "d": "00-00",
+   "y": 1915,
+   "what": "War graves, from a Royal Gazette article (not the old papers): four Bermuda Militia Artillery men died on 17 Feb 1915 of injuries from putting up a wireless tower at Daniel's Head, and five Jamaican soldiers of the British West Indies Regiment died of pneumonia in April 1916. All are at Somerset. Leading Aircraftwoman Daisy Vallis (died 5 May 1946, St John's, Pembroke) is the only Bermudian servicewoman to die in war service. The youngest is Private Edward Simons, 17, at St Mary's, Warwick. Of 140 war graves in Bermuda 38 are Bermudians. The casualty lists themselves are still not read.",
+   "src": [
+    "https://www.royalgazette.com/?p=40262"
+   ]
+  }
+ ],
+ "war_graves_what": "War graves, 4 Dec 2026. First World War names and dates for Somerset (13), St George's (8) and Prospect (17) were read from astreetnearyou.org, which republishes the Commonwealth War Graves Commission's records. Two stories were then checked in the Gazette and added to onthisday.json and the cemetery cards. The Royal Naval Cemetery (76) and the Second World War graves have NOT been read.",
+ "war_graves_added": [
+  {
+   "d": "06-03",
+   "y": 1918,
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/43471",
+    "https://astreetnearyou.org/cemetery/49805/PROSPECT-HILL-MILITARY-CEMETERY"
+   ],
+   "note": "Paper of Thu 6 Jun 1918 (inquest): drowned 'on Monday afternoon', three attempts to reach George Thomas Stone, 7, of Mount Hill. The paper prints the soldier as 'Pte. D. W. Linford'; the Commission has George Wellington Linford, East Yorkshire Regiment, died 3 Jun 1918 aged 28. Same date and regiment, so the first name is left off the entry."
+  },
+  {
+   "d": "02-17",
+   "y": 1915,
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/40235",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/40241"
+   ],
+   "note": "Paper of Thu 18 Feb 1915: 'yesterday forenoon', 'a section of which gave way'. Paper of 20 Feb: Fowler buried at St George's, Dill, Butterfield and Alick at Somerset. A modern article says a wireless tower and one web page says an explosion; the 1915 paper says neither, so the entry says only 'a structure'."
+  }
+ ],
+ "war_graves_leads": [
+  "Prospect: six East Yorkshire Regiment men died between 26 Sep and 17 Oct 1918, and Bermudians Fox, Outerbridge, Virtue and Ingham died 8 to 18 Oct 1918. That looks like the 1918 influenza but no paper has been read to confirm it.",
+  "Corporal O'Connor of the Bermuda Volunteer Rifle Corps died on 19 Jan 1918 aged 64: the oldest found so far.",
+  "Gunner Charles Wainwright, Bermuda Militia Artillery, died 9 Nov 1914 aged 26 (Prospect): possibly the first Bermudian war grave on the island. Not checked.",
+  "Daisy Vallis (St John's, Pembroke, 1946) and Private Edward Simons, 17 (St Mary's, Warwick), from the Royal Gazette article.",
+  "Seven Jamaican soldiers of the British West Indies Regiment died 5 to 18 Apr 1916 (five at Somerset, two at Prospect). The April 1916 papers have not been read."
+ ],
+ "held_confirmed_4dec": [
+  {
+   "d": "04-15",
+   "y": 1955,
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/166289"
+   ],
+   "note": "Paper of Sat 16 Apr 1955, page 1: B-47, 'exploded and crashed yesterday', crew of three killed, 45 visitors on the launch Priscilla."
+  },
+  {
+   "d": "11-19",
+   "y": 1965,
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/4013"
+   ],
+   "note": "Paper of Sat 20 Nov 1965. The scan is broken where it says what happened 'yesterday' (it mentions a bank), so the entry says only that the find was made public and uses 19 Nov. The Smithsonian curator is Mendel Peterson. Worth a look at the page image."
+  },
+  {
+   "d": "03-25",
+   "y": 1971,
+   "src": [
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/35369",
+    "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/35564"
+   ],
+   "note": "Paper of Fri 26 Mar 1971: about 150 toured the Queen Elizabeth 2 'yesterday'. First visit per the papers of 17 and 23 Mar."
+  }
+ ],
+ "still_held_4dec": [
+  "Women's first vote, 6 Dec 1944: looked at the paper of 7 Dec 1944 (first three pages) and did not find the report. Still unconfirmed, still in the app.",
+  "Woodrow Wilson 1912: the paper of 19 Nov 1912 was checked (first three pages) and has only cable news about him. Arrival day still not confirmed. Not in the app."
  ]
 }

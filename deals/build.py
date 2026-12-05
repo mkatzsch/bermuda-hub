@@ -1,10 +1,12 @@
 """Build report.html from the latest collected data, the flyer transcriptions and editorial.json. Works offline.
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
-Version: 1.3
-Last Updated: 2026-11-22
+Version: 1.4
+Last Updated: 2026-12-04
 
 Change Log
+  1.4  2026-12-04  Overseas calculator: landed.json (duty rates, wharfage and the forwarders' rates, kept by hand)
+                   is passed to the page as D.landed. With the file missing the page hides the Overseas button.
   1.3  2026-11-22  A restaurant whose own menu reads well but is missing from the Eats directory now gets a
                    simple card of its own, in a group at the end called "Also read from their own websites".
   1.2  2026-11-22  One own website menu per directory entry: a restaurant listed under two names (Wong's) no
@@ -24,6 +26,7 @@ Inputs (all inside this folder):
   data/menus_own.json, markup.json  each restaurant's own website prices and how the app compares (optional)
   data/flyers/lindos.json         Lindo's flyer transcription (weekly Claude step): {source, valid, note, items:[{section,item,unit,price,regular}]}
   data/flyers/supermart.json      same for Supermart
+  landed.json                     rates behind the Overseas landed cost calculator, kept by hand (optional)
   editorial.json                  Claude-written cards and prose: best, vs, farms, others, rdeals, rstanding, rshops,
                                   edeals, estanding, eplaces, all_extra, prose{...}, asof (ISO date)
 Output: report.html
@@ -230,6 +233,7 @@ def main():
         "rdeals": rdeals, "rstanding": ed.get("rstanding") or [], "rshops": ed.get("rshops") or [],
         "eplaces": ed.get("eplaces") or [], "edeals": (ed.get("edeals") or []) if edfresh else [], "estanding": ed.get("estanding") or [],
         "menus": menus, "menus_meta": mmeta, "changes": changes,
+        "landed": load_json(os.path.join(ROOT, "landed.json"), None),
     }
     asof = pdate(ed.get("asof"))
     asof_s = dshort(asof) if asof else "not yet"

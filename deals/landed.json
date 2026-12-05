@@ -1,0 +1,38 @@
+{
+ "asof": "2026-12-04",
+ "how": "Kept by hand. Feeds the Overseas calculator on the Deals page (template.html 1.4, loaded by build.py 1.4). Check the rates every few months and change asof when you do. Duty rates are the simplified tariff for goods imported by post or courier, heading 98.03 of the Bermuda Customs Tariff 2026 (version of 27 March 2026). Under section 2A of the Customs Tariff Act an importer may use 98.03 or the goods' own heading, so a courier may sometimes clear an item at a lower rate than shown. Duty is worked on the price of the goods: Customs lists freight and insurance as deductions from value. Wharfage is 1.25 percent of the value on air and sea cargo, and post is exempt (gov.bm, Declaring goods to Customs). A bona fide gift worth up to 30 dollars a package is duty free. Forwarder rates were read from zipx.bm and mailboxes.bm on 4 December 2026. The courier clearance fee range is the one reported by The Royal Gazette.",
+ "wharfage": 1.25,
+ "cats": [
+  ["Most things: electronics, toys, furniture, sports gear, beauty, car parts", 25],
+  ["Clothing", 6.5],
+  ["Shoes", 6.5],
+  ["Jewellery", 6.5],
+  ["Bags and luggage", 6.5],
+  ["Glassware", 6.5],
+  ["Books, printed matter and software", 0],
+  ["Medicines and medical appliances (the zero rated ones)", 0],
+  ["China tableware and kitchenware", 0],
+  ["Solar and wind power equipment", 0],
+  ["LED bulbs", 5],
+  ["Cameras and lenses", 10],
+  ["Watches", 12.5],
+  ["Food and dietary supplements", 15],
+  ["Batteries and generators", 35]
+ ],
+ "routes": [
+  {"id": "zipx", "name": "ZipX", "kind": "forwarder", "first": 18.95, "tiers": [[29, 4.95], [150, 2.5]], "flat": [0.5, 12.95],
+   "delivery": {"flat": 9.95}, "wharfage": true,
+   "note": "US address in Delaware, so no US sales tax. No membership, insurance or dimensional weight charges by its own account. A fuel surcharge may be added. Collect free at Canal Road, Pembroke.",
+   "url": "https://www.zipx.bm/our-rates/"},
+  {"id": "mailboxes", "name": "Mailboxes", "kind": "forwarder", "first": 19.95, "tiers": [[30, 5.95], [9999, 3.95]],
+   "delivery": {"per_lb": 0.99, "cap": 25}, "wharfage": true,
+   "note": "US address in Delaware, so no US sales tax. Membership is 1 dollar for the first year, then 20 dollars a year (not counted here). The Weekly service ships a week of orders together, so the first pound is charged once.",
+   "url": "https://www.mailboxes.bm/new-joiner-faqs"},
+  {"id": "post", "name": "Posted direct", "kind": "direct", "fee": [5, 5], "wharfage": false,
+   "note": "The shop posts it to your Bermuda address and you collect from the Post Office. A 5 dollar processing fee on dutiable packets, and no wharfage.",
+   "url": "https://www.gov.bm/declaring-goods-customs"},
+  {"id": "courier", "name": "Courier direct", "kind": "direct", "fee": [15, 34], "wharfage": true,
+   "note": "The shop sends it by DHL, FedEx or UPS to your door and the courier clears Customs for you. Their clearance fees have been reported at 15 to 34 dollars a parcel.",
+   "url": "https://www.royalgazette.com/?p=504677"}
+ ]
+}

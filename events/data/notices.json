@@ -1,6 +1,6 @@
 {
  "v": 4,
- "read": "2026-12-04T06:14:18",
+ "read": "2026-12-05T06:12:15",
  "roads": [
   {
    "title": "Road Closure In Pembroke On December 5",
@@ -9,10 +9,28 @@
    "src": "Bernews"
   },
   {
+   "title": "Route 9 Service Adjusted For Road Closure",
+   "date": "2026-12-04",
+   "link": "https://bernews.com/2026/12/route-9-service-adjusted-road-closure/",
+   "src": "Bernews"
+  },
+  {
    "title": "Road Closure On Coney Island Road",
    "date": "2026-12-04",
    "link": "https://bernews.com/2026/12/road-closure-coney-island-road/",
    "src": "Bernews"
+  },
+  {
+   "title": "Buses to detour on Saturday at Parsons Road",
+   "date": "2026-12-04",
+   "link": "https://www.royalgazette.com/transport/news/article/20261204/buses-to-detour-on-saturday-at-parsons-road/",
+   "src": "The Royal Gazette"
+  },
+  {
+   "title": "Deck repairs force lane closure for Somerset Bridge",
+   "date": "2026-12-04",
+   "link": "https://www.royalgazette.com/transport/news/article/20261204/deck-repairs-force-lane-closure-for-somerset-bridge/",
+   "src": "The Royal Gazette"
   },
   {
    "title": "Coney Island bridge to be replaced this month",
@@ -31,31 +49,13 @@
    "date": "2026-11-27",
    "link": "https://www.royalgazette.com/transport/news/article/20261127/somerset-bridge-set-for-weekend-lane-closure/",
    "src": "The Royal Gazette"
-  },
-  {
-   "title": "Road Closed Following Collision In Smith’s",
-   "date": "2026-11-26",
-   "link": "https://bernews.com/2026/11/road-closed-following-collision-smiths/",
-   "src": "Bernews"
-  },
-  {
-   "title": "Lane Closure On Harbour Road For Repairs",
-   "date": "2026-11-24",
-   "link": "https://bernews.com/2026/11/lane-closure-harbour-road-repairs/",
-   "src": "Bernews"
-  },
-  {
-   "title": "Lane Closure On South Shore Road For Repairs",
-   "date": "2026-11-24",
-   "link": "https://bernews.com/2026/11/lane-closure-south-shore-road-repairs/",
-   "src": "Bernews"
   }
  ],
- "roads_read": "2026-12-04T06:14:18",
+ "roads_read": "2026-12-05T06:12:15",
  "power": {
   "total": 0,
   "parishes": {},
-  "map_updated": "Dec 04, 2026 - 06:00 AM"
+  "map_updated": "Dec 05, 2026 - 06:00 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",

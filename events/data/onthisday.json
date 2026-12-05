@@ -1,6 +1,6 @@
 {
- "asof": "2026-11-24",
- "how": "Kept by hand. Only events with an exact day in the source are listed. Read on 24 Nov 2026 from Wikipedia (list of Bermuda hurricanes, History of Bermuda, Bermuda, Bermuda Railway, Royal Naval Dockyard, L.F. Wade International Airport, Flora Duffy, Bermuda petrel, Bathysphere), The Royal Gazette and bermuda.com on Cup Match, Bernews on the bathysphere broadcast, and the US State Department record of the 1953 meeting. The card shows an event that falls today, or the nearest one within a week. Keep adding dated events. From 24 Nov 2026 otd_mine.py lists dated sentences from about 90 Wikipedia articles in onthisday_candidates.json. Each one is checked and rewritten by hand before it is added here. An entry may carry an id: the Explore card that tells the story, which the Today card then offers to open. The wreck and place dates added on 24 Nov 2026 come from the Hub's own Explore cards. Seven entries added on 24 Nov 2026 (Princess Hotel, Progressive Group, Enterprise, Theatre Boycott, George Duckett) and the 2 Dec 1977 entry corrected, from the sources listed in onthisday_drafts.json. Thirteen more added the same day from the mined candidates and from the Bermuda Conference sources (Wikipedia, Yad Vashem). 24 entries added on 24 Nov 2026 from Hansard, the record of the UK Parliament (api.parliament.uk/historic-hansard): each says what was said or done in Parliament that day. Their links are in onthisday_drafts.json. 17 more added on 24 Nov 2026 from the second run of otd_mine.py, each checked against the Wikipedia sentence it came from. Their links are in onthisday_drafts.json under mined_drafts. Five entries on the 1649 to 1652 standoff with Parliament added on 24 Nov 2026 from the Wikipedia article Governor of Bermuda, and the Act banning trade moved from 30 October to 3 October 1650, the date on the Act itself (British History Online).",
+ "asof": "2026-12-04",
+ "how": "Kept by hand. Only events with an exact day in the source are listed. Read on 24 Nov 2026 from Wikipedia (list of Bermuda hurricanes, History of Bermuda, Bermuda, Bermuda Railway, Royal Naval Dockyard, L.F. Wade International Airport, Flora Duffy, Bermuda petrel, Bathysphere), The Royal Gazette and bermuda.com on Cup Match, Bernews on the bathysphere broadcast, and the US State Department record of the 1953 meeting. The card shows an event that falls today, or the nearest one within a week. Keep adding dated events. From 24 Nov 2026 otd_mine.py lists dated sentences from about 90 Wikipedia articles in onthisday_candidates.json. Each one is checked and rewritten by hand before it is added here. An entry may carry an id: the Explore card that tells the story, which the Today card then offers to open. The wreck and place dates added on 24 Nov 2026 come from the Hub's own Explore cards. Seven entries added on 24 Nov 2026 (Princess Hotel, Progressive Group, Enterprise, Theatre Boycott, George Duckett) and the 2 Dec 1977 entry corrected, from the sources listed in onthisday_drafts.json. Thirteen more added the same day from the mined candidates and from the Bermuda Conference sources (Wikipedia, Yad Vashem). 24 entries added on 24 Nov 2026 from Hansard, the record of the UK Parliament (api.parliament.uk/historic-hansard): each says what was said or done in Parliament that day. Their links are in onthisday_drafts.json. 17 more added on 24 Nov 2026 from the second run of otd_mine.py, each checked against the Wikipedia sentence it came from. Their links are in onthisday_drafts.json under mined_drafts. Five entries on the 1649 to 1652 standoff with Parliament added on 24 Nov 2026 from the Wikipedia article Governor of Bermuda, and the Act banning trade moved from 30 October to 3 October 1650, the date on the Act itself (British History Online). Two entries on Johnny Barnes added on 4 Dec 2026 from Wikipedia and The Royal Gazette. Nine entries added on 4 Dec 2026 from old Royal Gazettes in the Bermuda National Library digital collection (papers printed 5 to 11 December), each retold in the app's own words. Their page links and how each day was worked out are in onthisday_drafts.json under gazette_drafts. Twelve more added on 4 Dec 2026 from the papers printed 12 to 18 December, links under gazette_drafts_2. Four entries added on 4 Dec 2026 from Bermuda Biographies (Edna Watson, Earl Cameron, L. Frederick Wade), with the Cameron date also in The Scotsman's obituary. Seven more added on 4 Dec 2026 from the papers printed 19 to 25 December, links under gazette_drafts_3. Two more added on 4 Dec 2026 from the papers printed 26 to 31 December (Mari Boeing 1978, British Merchant 1856). Matt's bar from that day: only cool facts and interesting stories go in. Routine meetings, minor fires and procedural news stay out. From 4 Dec 2026 every entry carries \"r\", a rating from 1 to 5 (Matt's scale: 5 is the best and ticks every box). The boxes: you would tell a friend, you can picture it, it could only be Bermuda, it opens a card (id), and it has a headline (\"h\"). The Today card leads with the best rated event of the day and folds the rest away, so rate honestly and never delete: a dull entry is a 1. Give every 4 and 5 a headline of eight words or fewer. On 4 Dec 2026 (afternoon, second session) the 36 fours that had no headline were given one, so every 4 and 5 now has a headline. Twenty-one more added on 4 Dec 2026 from a read of every Gazette printed 1 January to 4 December (links and how each day was worked out are in onthisday_drafts.json under gazette_year_drafts). Matt saw the list and said to add them. They come from the machine read text only, and the women's vote of 6 Dec 1944 still wants confirming from the paper printed after it. Twelve more added on 4 Dec 2026 from a second read of the same year of Gazettes, this time looking for firsts, famous visitors and oddities (gazette_year2_drafts in onthisday_drafts.json). Matt had asked for a major build, so these went in without a list first: he has not seen them. Two more added on 4 Dec 2026 from the war graves work (Private Linford 1918, the Daniel's Head accident 1915), each checked against the Gazette of the week. Three held finds were confirmed by single lookups and added late on 4 Dec 2026 (the B-47 over Ferry Reach 1955, Teddy Tucker's gold bar 1965, the QE2's first call 1971).",
  "sources": [
   [
    "List of Bermuda hurricanes",
@@ -33,1299 +33,2136 @@
   [
    "Act prohibiting trade, 3 October 1650 (British History Online)",
    "https://archive.british-history.ac.uk/node/48080"
+  ],
+  [
+   "Royal Gazette 1784 to 1983, Bermuda National Library digital collection",
+   "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02"
   ]
  ],
  "events": [
   {
    "d": "01-01",
    "y": 1842,
-   "t": "Sterling became the official currency of the colony."
+   "t": "Sterling became the official currency of the colony.",
+   "r": 2
   },
   {
    "d": "01-01",
    "y": 1880,
    "t": "The Liverpool barque North Carolina grounded on the reefs on New Year's Day.",
-   "id": "north-carolina"
+   "id": "north-carolina",
+   "r": 4,
+   "h": "Aground on New Year's Day"
   },
   {
    "d": "01-01",
    "y": 1885,
    "t": "The Princess Hotel opened in Hamilton, named for Princess Louise, who had visited two years before.",
-   "id": "story-censors"
+   "id": "story-censors",
+   "r": 4,
+   "h": "The Princess opens"
   },
   {
    "d": "01-01",
    "y": 1946,
-   "t": "United States Army Air Transport Command took control of the whole of Kindley Field as the wartime ground forces left."
+   "t": "United States Army Air Transport Command took control of the whole of Kindley Field as the wartime ground forces left.",
+   "r": 1
   },
   {
    "d": "01-01",
    "y": 2014,
-   "t": "Bermuda's older \"legacy\" banknotes were withdrawn from circulation. They could still be exchanged for ten years."
+   "t": "Bermuda's older \"legacy\" banknotes were withdrawn from circulation. They could still be exchanged for ten years.",
+   "r": 1
   },
   {
    "d": "01-05",
    "y": 1824,
    "t": "HMS Antelope left Portsmouth with 300 convicts, the first of about 9,000 sent to build the Dockyard.",
-   "id": "story-convicts"
+   "id": "story-convicts",
+   "r": 4,
+   "h": "The first convict ship sails"
+  },
+  {
+   "d": "01-06",
+   "y": 1955,
+   "t": "In a week long Atlantic storm, a lifeboat from the liner Queen of Bermuda took ten men off the sinking Newfoundland fishing vessel Student Prince. The Governor later presented awards to the lifeboat crew aboard the ship.",
+   "r": 4,
+   "h": "The Queen of Bermuda's lifeboat rescue"
   },
   {
    "d": "01-10",
    "y": 1831,
-   "t": "A notice in The Royal Gazette offered a reward for Ajax and Mentor, two enslaved men who left at Christmas after following the Gombey procession, which it called \"the Gumba\"."
+   "t": "A notice in The Royal Gazette offered a reward for Ajax and Mentor, two enslaved men who left at Christmas after following the Gombey procession, which it called \"the Gumba\".",
+   "r": 4,
+   "h": "Two men slip away behind the Gombeys"
+  },
+  {
+   "d": "01-12",
+   "y": 1899,
+   "t": "The Spanish barque Verdad, sailing from Havana to the Canaries with rum, sugar and cigars, struck the reef near White's Point and was lost. Her crew spent the night in open boats and were then held in quarantine.",
+   "r": 4,
+   "h": "Rum, sugar and cigars on the reef"
   },
   {
    "d": "01-15",
    "y": 1982,
-   "t": "John Swan became leader of the United Bermuda Party and Premier."
+   "t": "John Swan became leader of the United Bermuda Party and Premier.",
+   "r": 2
   },
   {
    "d": "01-16",
    "y": 1940,
    "t": "The Greek steamer Pelinaion, carrying ore from West Africa to Baltimore, was wrecked and split in two.",
-   "id": "pelinaion"
+   "id": "pelinaion",
+   "r": 4,
+   "h": "Split in two on the reef"
   },
   {
    "d": "01-17",
    "y": 1949,
-   "t": "The airliner Star Ariel was at Kindley Field, Bermuda, ready to leave on the flight from which it never returned."
+   "t": "The airliner Star Ariel was at Kindley Field, Bermuda, ready to leave on the flight from which it never returned.",
+   "r": 4,
+   "h": "Star Ariel's last stop"
+  },
+  {
+   "d": "01-20",
+   "y": 1920,
+   "t": "The tug Powerful towed a capsized three masted schooner into Five Fathom Hole, bottom up with her masts under water. St David's pilots and fishermen crowded round the lighthouse to watch. She turned out to be the Greek schooner Gortynia.",
+   "r": 4,
+   "h": "A ship towed in upside down"
+  },
+  {
+   "d": "01-21",
+   "y": 1939,
+   "t": "The flying boat Cavalier came down in the sea on her way from New York to Bermuda. Edna Watson was among the survivors, rescued after about 11 hours in the water.",
+   "id": "people-watson",
+   "r": 5,
+   "h": "Eleven hours in the sea"
+  },
+  {
+   "d": "01-25",
+   "y": 1938,
+   "t": "The Northern Lights shone over Bermuda for about three quarters of an hour, drifting over Mount Hill and round to the north east. Even the weathermen on duty had never seen them before.",
+   "r": 5,
+   "h": "The Northern Lights over Bermuda"
   },
   {
    "d": "01-28",
    "y": 1951,
    "t": "The cahow was rediscovered: 18 nesting pairs on the Castle Harbour islets.",
-   "id": "sci-cahow"
+   "id": "sci-cahow",
+   "r": 5,
+   "h": "The bird that came back from the dead"
   },
   {
    "d": "01-30",
    "y": 1948,
-   "t": "The airliner Star Tiger was reported lost, about 440 miles north east of Bermuda."
+   "t": "The airliner Star Tiger was reported lost, about 440 miles north east of Bermuda.",
+   "r": 4,
+   "h": "Star Tiger is lost"
   },
   {
    "d": "01-31",
    "y": 1880,
-   "t": "The training ship HMS Atalanta sailed from the Dockyard for Falmouth and vanished with her whole crew."
+   "t": "The training ship HMS Atalanta sailed from the Dockyard for Falmouth and vanished with her whole crew.",
+   "r": 4,
+   "h": "A training ship vanishes"
   },
   {
    "d": "02-01",
    "y": 1928,
    "t": "The Bermuda Aquarium opened in Flatts.",
-   "id": "park-bamz"
+   "id": "park-bamz",
+   "r": 4,
+   "h": "The Aquarium opens in Flatts"
+  },
+  {
+   "d": "02-06",
+   "y": 1945,
+   "t": "An RAF Transport Command plane crashed at Coney Island minutes after taking off from Kindley Field. It knocked the railway bridge out of line and tore up the track, leaving St George's cut off from the rest of Bermuda for the night.",
+   "r": 4,
+   "h": "A plane crash cuts off St George's"
   },
   {
    "d": "02-06",
    "y": 1970,
-   "t": "Bermuda switched to decimal money and the Bermuda dollar was born."
+   "t": "Bermuda switched to decimal money and the Bermuda dollar was born.",
+   "r": 3
   },
   {
    "d": "02-08",
    "y": 1959,
    "t": "The Progressive Group met at Town Hill in Flatts. Their secret planning led to the Theatre Boycott that June.",
-   "id": "story-boycott"
+   "id": "story-boycott",
+   "r": 5,
+   "h": "The secret meeting that ended segregation"
   },
   {
    "d": "02-09",
    "y": 2009,
    "t": "The statue of Sally Bassett in the Cabinet Office grounds was officially commemorated, the first memorial in Bermuda to an enslaved person.",
-   "id": "story-slavery"
+   "id": "story-slavery",
+   "r": 4,
+   "h": "Sally Bassett gets her statue"
   },
   {
    "d": "02-10",
    "y": 1903,
    "t": "The passenger steamer Madiana, bound from New York for the West Indies, was wrecked on the reefs.",
-   "id": "madiana"
+   "id": "madiana",
+   "r": 4,
+   "h": "The Madiana strikes the reef"
   },
   {
    "d": "02-10",
    "y": 1963,
-   "t": "The Progressive Labour Party held its first formal meeting, in an office in Hamilton."
+   "t": "The Progressive Labour Party held its first formal meeting, in an office in Hamilton.",
+   "r": 2
   },
   {
    "d": "02-11",
    "y": 1835,
    "t": "The American brig Enterprise, blown off course by a storm, put in at Hamilton with 78 enslaved people aboard.",
-   "id": "story-slavery"
+   "id": "story-slavery",
+   "r": 5,
+   "h": "A storm blows a slave ship into Hamilton"
+  },
+  {
+   "d": "02-11",
+   "y": 1942,
+   "t": "An American plane landed on the ocean 160 miles off Bermuda to pick up the survivors of a torpedoed British tanker, twelve days adrift in a lifeboat. The pilot, Lieutenant Joseph Jaap, was given the Distinguished Flying Cross in Bermuda.",
+   "r": 4,
+   "h": "A plane lands on the open Atlantic"
   },
   {
    "d": "02-11",
    "y": 1957,
    "t": "Harold Macmillan told the House of Commons that he and President Eisenhower would meet in Bermuda from 21 to 24 March, at the President's suggestion.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 1
   },
   {
    "d": "02-13",
    "y": 1924,
    "t": "The cargo ship Rita Zovetta, carrying manganese ore, sank off Bermuda.",
-   "id": "rita-zovetta"
+   "id": "rita-zovetta",
+   "r": 3
+  },
+  {
+   "d": "02-17",
+   "y": 1915,
+   "t": "A sergeant and three gunners of the Bermuda Militia Artillery were killed at Daniel's Head when part of a structure they were putting up gave way. Hundreds watched the military funeral.",
+   "id": "bnt-somerset-military",
+   "r": 3
   },
   {
    "d": "02-17",
    "y": 1975,
-   "t": "Queen Elizabeth II and Prince Philip visited City Hall in Hamilton."
+   "t": "Queen Elizabeth II and Prince Philip visited City Hall in Hamilton.",
+   "r": 2
   },
   {
    "d": "02-18",
    "y": 1835,
    "t": "At a night sitting, the Supreme Court freed the people held on the Enterprise. 72 chose freedom and stayed in Bermuda.",
-   "id": "story-slavery"
+   "id": "story-slavery",
+   "r": 5,
+   "h": "Freed at a midnight court"
   },
   {
    "d": "02-18",
    "y": 2025,
-   "t": "Bermuda went to the polls in a general election. The Progressive Labour Party stayed in power."
+   "t": "Bermuda went to the polls in a general election. The Progressive Labour Party stayed in power.",
+   "r": 1
   },
   {
    "d": "02-21",
    "y": 1916,
-   "t": "HMS Valerian, the ship later lost in the 1926 hurricane, was launched in England."
+   "t": "HMS Valerian, the ship later lost in the 1926 hurricane, was launched in England.",
+   "r": 1
   },
   {
    "d": "02-22",
    "y": 1886,
    "t": "The steamer Darlington was wrecked with more than 5,000 bales of cotton aboard.",
-   "id": "darlington"
+   "id": "darlington",
+   "r": 4,
+   "h": "5,000 bales of cotton on the reef"
+  },
+  {
+   "d": "02-22",
+   "y": 1907,
+   "t": "The Bermuda Electric Light, Power and Traction Company started its machinery for the first time and lit East Broadway with about 170 bulbs spelling out its own name.",
+   "r": 4,
+   "h": "Electric light comes on in Hamilton"
   },
   {
    "d": "02-22",
    "y": 1957,
-   "t": "An MP told the Commons that only British cars were seen in Bermuda, because no American car was small enough to pass the island's law."
+   "t": "An MP told the Commons that only British cars were seen in Bermuda, because no American car was small enough to pass the island's law.",
+   "r": 4,
+   "h": "No American car small enough for Bermuda"
   },
   {
    "d": "02-25",
    "y": 1652,
-   "t": "The Governor and Council agreed to take the engagement to the Commonwealth of England, ending Bermuda's stand for the Crown."
+   "t": "The Governor and Council agreed to take the engagement to the Commonwealth of England, ending Bermuda's stand for the Crown.",
+   "r": 1
   },
   {
    "d": "02-26",
    "y": 1880,
-   "t": "The Royal Engineers recorded 34 degrees Fahrenheit in Hamilton, just above freezing."
+   "t": "The Royal Engineers recorded 34 degrees Fahrenheit in Hamilton, just above freezing.",
+   "r": 3
   },
   {
    "d": "02-26",
    "y": 1986,
-   "t": "Hail fell thickly enough in parts of Bermuda to lie in blankets."
+   "t": "Hail fell thickly enough in parts of Bermuda to lie in blankets.",
+   "r": 3
   },
   {
    "d": "02-26",
    "y": 1993,
-   "t": "Bermuda's coldest temperature since records began: 43.3 degrees Fahrenheit."
+   "t": "Bermuda's coldest temperature since records began: 43.3 degrees Fahrenheit.",
+   "r": 3
+  },
+  {
+   "d": "02-27",
+   "y": 1921,
+   "t": "Captain Richard DeShield, aged 83, was taken off his sinking ketch Mariette after six days without water in a gale. Twice he had come within 40 miles of Bermuda and been driven back. He saved his compass and chronometer.",
+   "r": 4,
+   "h": "An 83 year old captain loses his ship"
   },
   {
    "d": "02-28",
    "y": 1870,
    "t": "The Commons heard that the great floating dock for Bermuda, standing eighty feet out of the water, had been towed across the Atlantic by two ironclads with perfect success.",
-   "id": "spanish-point"
+   "id": "spanish-point",
+   "r": 4,
+   "h": "Two ironclads tow a dock across the Atlantic"
   },
   {
    "d": "03-01",
    "y": 1796,
    "t": "James Darrell, the pilot, became a free man. He had brought an admiral's flagship safely through the reefs the year before.",
-   "id": "people-darrell"
+   "id": "people-darrell",
+   "r": 5,
+   "h": "The pilot who steered his way to freedom"
   },
   {
    "d": "03-01",
    "y": 1962,
    "t": "The 40 Thieves Club opened on Front Street, with Mel Torme on the first night.",
-   "id": "arts-music"
+   "id": "arts-music",
+   "r": 5,
+   "h": "Mel Torme opens the 40 Thieves"
   },
   {
    "d": "03-04",
    "y": 1918,
-   "t": "USS Cyclops was last heard from. The ship and the 306 people aboard were never found."
+   "t": "USS Cyclops was last heard from. The ship and the 306 people aboard were never found.",
+   "r": 4,
+   "h": "USS Cyclops vanishes with 306 aboard"
   },
   {
    "d": "03-07",
    "y": 1940,
    "t": "An MP told the Commons it was a sad story that the flying boat Cavalier, lost in 1938, had still not been replaced on the Bermuda to United States service.",
-   "id": "darrells-island"
+   "id": "darrells-island",
+   "r": 1
   },
   {
    "d": "03-10",
    "y": 1973,
-   "t": "The Governor, Sir Richard Sharples, and his aide de camp were assassinated."
+   "t": "The Governor, Sir Richard Sharples, and his aide de camp were assassinated.",
+   "r": 4,
+   "h": "The Governor is assassinated"
   },
   {
    "d": "03-12",
    "y": 1973,
-   "t": "Both Houses of Parliament heard statements on the murder of the Governor, Sir Richard Sharples, and his aide de camp two days earlier."
+   "t": "Both Houses of Parliament heard statements on the murder of the Governor, Sir Richard Sharples, and his aide de camp two days earlier.",
+   "r": 1
   },
   {
    "d": "03-16",
    "y": 1937,
    "t": "The Norwegian steamer Iristo hit the reef while steering round the wreck of the Cristobal Colon.",
-   "id": "iristo"
+   "id": "iristo",
+   "r": 5,
+   "h": "Wrecked while dodging another wreck"
   },
   {
    "d": "03-16",
    "y": 1964,
    "t": "Keep Bermuda Beautiful held its first island wide meeting, at City Hall.",
-   "id": "story-kbb"
+   "id": "story-kbb",
+   "r": 1
   },
   {
    "d": "03-16",
    "y": 1973,
-   "t": "Governor Sir Richard Sharples was buried in the graveyard of St Peter's Church in St George's."
+   "t": "Governor Sir Richard Sharples was buried in the graveyard of St Peter's Church in St George's.",
+   "r": 2
   },
   {
    "d": "03-16",
    "y": 2017,
-   "t": "The Government signed the agreement that handed the running of the airport to Skyport for 30 years."
+   "t": "The Government signed the agreement that handed the running of the airport to Skyport for 30 years.",
+   "r": 1
   },
   {
    "d": "03-17",
    "y": 1856,
    "t": "The mail steamer Curlew, on the Halifax to Bermuda run, was wrecked on the reefs.",
-   "id": "curlew"
+   "id": "curlew",
+   "r": 4,
+   "h": "The mail steamer Curlew hits the reef"
   },
   {
    "d": "03-20",
    "y": 2015,
    "t": "The 120th anniversary of Dr E.F. Gordon's birth was marked with a celebration in front of City Hall.",
-   "id": "people-gordon"
+   "id": "people-gordon",
+   "r": 1
   },
   {
    "d": "03-21",
    "y": 1957,
    "t": "Harold Macmillan and President Eisenhower began four days of talks in Bermuda, after a winter in which relations between their countries had soured.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 3
   },
   {
    "d": "03-22",
    "y": 2024,
-   "t": "Bermuda's footballers beat Brunei 2 to 0."
+   "t": "Bermuda's footballers beat Brunei 2 to 0.",
+   "r": 1
   },
   {
    "d": "03-23",
    "y": 1841,
    "t": "The Commons debated a resolution that convicts sentenced to seven years should be put to work in the hulks and dockyards at home and at Bermuda.",
-   "id": "story-convicts"
+   "id": "story-convicts",
+   "r": 1
+  },
+  {
+   "d": "03-25",
+   "y": 1971,
+   "t": "The liner Queen Elizabeth 2 called at Bermuda for the first time. About 150 guests toured her at a Cunard reception.",
+   "r": 4,
+   "h": "The QE2 comes to Bermuda"
   },
   {
    "d": "03-25",
    "y": 1995,
-   "t": "The House of Assembly passed the Independence Referendum Bill by 20 votes to 18."
+   "t": "The House of Assembly passed the Independence Referendum Bill by 20 votes to 18.",
+   "r": 1
   },
   {
    "d": "03-26",
    "y": 1661,
    "t": "The Virginia Merchant, bound for Jamestown with 179 people aboard, was wrecked off Bermuda.",
-   "id": "virginia-merchant"
+   "id": "virginia-merchant",
+   "r": 4,
+   "h": "179 aboard as the Virginia Merchant wrecks"
+  },
+  {
+   "d": "03-26",
+   "y": 1907,
+   "t": "The paper told of the Paget ghost: for weeks a bell had been heard tinkling at night among the tombs at Paget Church, now on the steeple, now in the trees, now on the roof. Men hunted it with clubs and guns, crowds came to listen, and nobody caught it.",
+   "id": "haunt-paget-ghost",
+   "r": 5,
+   "h": "The ghost bell of Paget Church"
   },
   {
    "d": "03-26",
    "y": 1998,
-   "t": "Shaun Goater signed for Manchester City, for a fee of 400,000 pounds."
+   "t": "Shaun Goater signed for Manchester City, for a fee of 400,000 pounds.",
+   "r": 3
   },
   {
    "d": "03-27",
    "y": 1849,
    "t": "The Commons heard that boys too young for hard labour, many of them Irish, had been sent to Bermuda as convicts.",
-   "id": "story-convicts"
+   "id": "story-convicts",
+   "r": 3
+  },
+  {
+   "d": "03-29",
+   "y": 1970,
+   "t": "A fire and explosion wrecked the 18th century Old Devonshire Church on Easter Sunday night. It was arson.",
+   "r": 4,
+   "h": "Old Devonshire Church is blown apart"
   },
   {
    "d": "03-30",
    "y": 2008,
-   "t": "The Open Skies agreement between the European Union and the United States came into effect and replaced Bermuda II."
+   "t": "The Open Skies agreement between the European Union and the United States came into effect and replaced Bermuda II.",
+   "r": 1
   },
   {
    "d": "03-31",
    "y": 1999,
    "t": "NASA finished leaving its tracking station on Cooper's Island.",
-   "id": "coopers-island-nasa"
+   "id": "coopers-island-nasa",
+   "r": 3
   },
   {
    "d": "04-01",
    "y": 1918,
    "t": "White's Island became United States Navy Base Number 24, a staging point for small ships hunting submarines.",
-   "id": "island-whites"
+   "id": "island-whites",
+   "r": 3
   },
   {
    "d": "04-01",
    "y": 1919,
    "t": "The United States Navy base on White's Island closed, a year to the day after it opened.",
-   "id": "island-whites"
+   "id": "island-whites",
+   "r": 2
   },
   {
    "d": "04-01",
    "y": 1957,
    "t": "Harold Macmillan reported to the Commons on his Bermuda talks with President Eisenhower, who had proposed that they meet on British soil.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 1
   },
   {
    "d": "04-01",
    "y": 1976,
-   "t": "The Royal Navy abolished the post of Senior Naval Officer West Indies, which had been based in Bermuda."
+   "t": "The Royal Navy abolished the post of Senior Naval Officer West Indies, which had been based in Bermuda.",
+   "r": 1
   },
   {
    "d": "04-01",
    "y": 2026,
    "t": "Four astronauts lifted off for a trip round the Moon, and the launch was tracked from Cooper's Island.",
-   "id": "sci-nasa-today"
+   "id": "sci-nasa-today",
+   "r": 5,
+   "h": "Bermuda tracks a trip round the Moon"
   },
   {
    "d": "04-02",
    "y": 1921,
-   "t": "The sloop HMS Valerian arrived at the Dockyard to join the America and West Indies Station. She was lost in the hurricane of 1926."
+   "t": "The sloop HMS Valerian arrived at the Dockyard to join the America and West Indies Station. She was lost in the hurricane of 1926.",
+   "r": 1
   },
   {
    "d": "04-04",
    "y": 1957,
    "t": "Back from the Bermuda talks, the Prime Minister was questioned in the Commons about racial discrimination there. An MP told him the island's hotels normally turned away Black guests.",
-   "id": "story-boycott"
+   "id": "story-boycott",
+   "r": 2
   },
   {
    "d": "04-10",
    "y": 1606,
-   "t": "King James I signed the charter that gave settlers in the colonies the rights of citizens. It was later applied to Bermudians."
+   "t": "King James I signed the charter that gave settlers in the colonies the rights of citizens. It was later applied to Bermudians.",
+   "r": 1
   },
   {
    "d": "04-12",
    "y": 1948,
-   "t": "The public inquiry into the loss of the airliner Star Tiger near Bermuda opened in London. It lasted 11 days."
+   "t": "The public inquiry into the loss of the airliner Star Tiger near Bermuda opened in London. It lasted 11 days.",
+   "r": 1
   },
   {
    "d": "04-13",
    "y": 1990,
    "t": "On Good Friday, President George Bush and Margaret Thatcher met at Government House.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 3
+  },
+  {
+   "d": "04-15",
+   "y": 1955,
+   "t": "An American B-47 jet bomber blew apart in the air minutes after taking off from Kindley and fell into the sea off Ferry Reach, killing its crew of three. The mushroom of smoke and water was seen for miles, and 45 visitors on a sightseeing launch watched it happen.",
+   "r": 4,
+   "h": "A jet bomber explodes over Ferry Reach"
   },
   {
    "d": "04-16",
    "y": 2007,
-   "t": "The airport was renamed L.F. Wade International Airport."
+   "t": "The airport was renamed L.F. Wade International Airport.",
+   "id": "people-wade",
+   "r": 2
+  },
+  {
+   "d": "04-17",
+   "y": 1843,
+   "t": "A Tucker's Town whale boat was capsized while fast to a whale, throwing the whole crew into the sea. A second boat saw it happen and reached them in time.",
+   "id": "sci-whales",
+   "r": 4,
+   "h": "A whale tips over a whale boat"
   },
   {
    "d": "04-19",
    "y": 1800,
    "t": "Pilot James Darrell bought a house in St George's for 50 pounds, the first Black Bermudian known to own one.",
-   "id": "sight-pilot-darrell"
+   "id": "sight-pilot-darrell",
+   "r": 4,
+   "h": "Pilot Darrell buys a house for 50 pounds"
   },
   {
    "d": "04-19",
    "y": 1943,
    "t": "British and American delegates opened the Bermuda Conference on wartime refugees in Hamilton. It ended before the month was out with little achieved.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 3
   },
   {
    "d": "04-20",
    "y": 1955,
    "t": "Dr E.F. Gordon, the labour leader, died at King Edward VII Memorial Hospital aged 60.",
-   "id": "people-gordon"
+   "id": "people-gordon",
+   "r": 2
+  },
+  {
+   "d": "04-21",
+   "y": 1945,
+   "t": "A four engined passenger plane crashed into Castle Harbour as it took off from Kindley Field. The standby rescue unit got everyone out: six crew and 24 passengers, none badly hurt.",
+   "r": 4,
+   "h": "Thirty walk away from a harbour crash"
   },
   {
    "d": "04-21",
    "y": 2012,
    "t": "Par-la-Ville Park in Hamilton was renamed Queen Elizabeth Park for the Diamond Jubilee.",
-   "id": "sight-qe-sculpture"
+   "id": "sight-qe-sculpture",
+   "r": 2
   },
   {
    "d": "04-22",
    "y": 2022,
    "t": "Eve's Pond Nature Reserve in Hamilton Parish opened to the public, the third reserve saved by Buy Back Bermuda.",
-   "id": "story-reserves"
+   "id": "story-reserves",
+   "r": 2
   },
   {
    "d": "04-25",
    "y": 1907,
-   "t": "An MP complained that the Bermuda dock, after 600,000 pounds spent on extending the yard, could not take the new battle cruiser Invincible."
+   "t": "An MP complained that the Bermuda dock, after 600,000 pounds spent on extending the yard, could not take the new battle cruiser Invincible.",
+   "r": 2
   },
   {
    "d": "04-27",
    "y": 1968,
-   "t": "A state of emergency was declared after three nights of disturbances. Parliament was later told it was the first ever proclaimed in Bermuda."
+   "t": "A state of emergency was declared after three nights of disturbances. Parliament was later told it was the first ever proclaimed in Bermuda.",
+   "r": 3
   },
   {
    "d": "04-29",
    "y": 1968,
-   "t": "The Commonwealth Secretary answered questions in the Commons about the disturbances in Bermuda of 25 to 27 April."
+   "t": "The Commonwealth Secretary answered questions in the Commons about the disturbances in Bermuda of 25 to 27 April.",
+   "r": 1
   },
   {
    "d": "05-01",
    "y": 1948,
-   "t": "The last train ran on the Bermuda Railway. Buses took over."
+   "t": "The last train ran on the Bermuda Railway. Buses took over.",
+   "r": 4,
+   "h": "The last train runs"
   },
   {
    "d": "05-01",
    "y": 1990,
-   "t": "The 50 cent coin was called in and dropped from Bermuda's money."
+   "t": "The 50 cent coin was called in and dropped from Bermuda's money.",
+   "r": 1
   },
   {
    "d": "05-01",
    "y": 2000,
    "t": "Stamps were issued honouring Dr E.F. Gordon and two other Pioneers of Progress.",
-   "id": "people-gordon"
+   "id": "people-gordon",
+   "r": 1
+  },
+  {
+   "d": "05-02",
+   "y": 1895,
+   "t": "Fishermen caught an immense turtle twelve miles east of Bermuda, 6 feet 1 inch long and 9 feet 1 inch across. They put it on show in Hamilton and made a handsome sum.",
+   "r": 4,
+   "h": "A turtle nine feet across"
   },
   {
    "d": "05-03",
    "y": 1950,
-   "t": "The Commons was told that the Dockyard would close. A delegation from the Bermuda Government had gone to London to argue against it."
+   "t": "The Commons was told that the Dockyard would close. A delegation from the Bermuda Government had gone to London to argue against it.",
+   "r": 3
   },
   {
    "d": "05-03",
    "y": 2011,
-   "t": "The United Bermuda Party's executive voted to merge with the Bermuda Democratic Alliance and form the One Bermuda Alliance."
+   "t": "The United Bermuda Party's executive voted to merge with the Bermuda Democratic Alliance and form the One Bermuda Alliance.",
+   "r": 1
   },
   {
    "d": "05-05",
    "y": 1840,
    "t": "The Commons was told that Bermuda held about 900 convicts, living in much the same conditions as those in the hulks at home.",
-   "id": "story-convicts"
+   "id": "story-convicts",
+   "r": 2
   },
   {
    "d": "05-06",
    "y": 1917,
-   "t": "A second contingent of Bermudian soldiers, two officers and sixty men, left for the war in France."
+   "t": "A second contingent of Bermudian soldiers, two officers and sixty men, left for the war in France.",
+   "r": 2
   },
   {
    "d": "05-06",
    "y": 2006,
-   "t": "Shaun Goater played his last match before retiring, for Southend against Bristol City, one of his old clubs."
+   "t": "Shaun Goater played his last match before retiring, for Southend against Bristol City, one of his old clubs.",
+   "r": 1
+  },
+  {
+   "d": "05-08",
+   "y": 1942,
+   "t": "A small American vessel came into Hamilton Harbour with the survivors of the Canadian liner Lady Drake, sunk by a U-boat less than a day after leaving Bermuda. Wartime censorship kept it out of the paper for three years.",
+   "r": 4,
+   "h": "The sinking nobody could report"
   },
   {
    "d": "05-09",
    "y": 1889,
-   "t": "The Commons was asked to approve a subsidy for a telegraph cable from Halifax to Bermuda, wanted for military, naval and colonial reasons."
+   "t": "The Commons was asked to approve a subsidy for a telegraph cable from Halifax to Bermuda, wanted for military, naval and colonial reasons.",
+   "r": 1
   },
   {
    "d": "05-09",
    "y": 1968,
    "t": "The House of Lords debated a petition from Bermuda and heard that the general election of 22 May would be the first with a vote for every adult.",
-   "id": "story-boycott"
+   "id": "story-boycott",
+   "r": 1
   },
   {
    "d": "05-10",
    "y": 1610,
    "t": "The Sea Venture survivors set sail for Virginia in the two ships they had built in Bermuda.",
-   "id": "sea-venture"
+   "id": "sea-venture",
+   "r": 4,
+   "h": "The castaways sail in ships they built"
   },
   {
    "d": "05-11",
    "y": 1999,
    "t": "Spittal Pond was listed as a wetland of international importance under the Ramsar Convention.",
-   "id": "story-spittal-pond"
+   "id": "story-spittal-pond",
+   "r": 2
   },
   {
    "d": "05-17",
    "y": 1795,
    "t": "James Darrell, an enslaved pilot, brought the 74 gun HMS Resolution through the Narrows to Murray's Anchorage. The admiral asked that he be freed.",
-   "id": "people-darrell"
+   "id": "people-darrell",
+   "r": 5,
+   "h": "An enslaved pilot and a 74 gun flagship"
   },
   {
    "d": "05-19",
    "y": 2014,
-   "t": "Craig Cannonier resigned as Premier and Michael Dunkley took over."
+   "t": "Craig Cannonier resigned as Premier and Michael Dunkley took over.",
+   "r": 1
+  },
+  {
+   "d": "05-20",
+   "y": 1950,
+   "t": "Thousands lined the Hamilton waterfront and the Paget shore to watch two American airmen parachute 1,200 feet into Hamilton Harbour. For most it was the first parachute drop they had ever seen.",
+   "r": 4,
+   "h": "Thousands watch men fall from the sky"
   },
   {
    "d": "05-22",
    "y": 1860,
    "t": "The Commons heard that 1,200 convicts were at work on the naval and engineering works in Bermuda, at a cost of 58,000 pounds a year.",
-   "id": "story-convicts"
+   "id": "story-convicts",
+   "r": 2
   },
   {
    "d": "05-22",
    "y": 1957,
    "t": "The Commons debated the Army's decision, announced days before, to withdraw its garrison from Bermuda.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 1
   },
   {
    "d": "05-22",
    "y": 1968,
-   "t": "Bermuda went to the polls for the first general election under its new constitution."
+   "t": "Bermuda went to the polls for the first general election under its new constitution.",
+   "r": 2
   },
   {
    "d": "05-22",
    "y": 1981,
-   "t": "The Bermuda dollar was formally fixed as equal to one United States dollar."
+   "t": "The Bermuda dollar was formally fixed as equal to one United States dollar.",
+   "r": 2
   },
   {
    "d": "05-26",
    "y": 1865,
    "t": "The Commons learned of a plan to build a floating dock for Bermuda and spend 250,000 pounds there in two years.",
-   "id": "spanish-point"
+   "id": "spanish-point",
+   "r": 1
   },
   {
    "d": "05-27",
    "y": 1930,
-   "t": "William Beebe and Otis Barton made their first test dive in the bathysphere, to just 45 feet."
+   "t": "William Beebe and Otis Barton made their first test dive in the bathysphere, to just 45 feet.",
+   "r": 3
+  },
+  {
+   "d": "05-28",
+   "y": 1933,
+   "t": "Noel Coward, playwright, composer and actor, arrived in Bermuda on the liner Roma for a short stay.",
+   "r": 4,
+   "h": "Noel Coward steps ashore"
   },
   {
    "d": "05-29",
    "y": 1650,
-   "t": "The commission making Josias Forster Governor, sent by the Council of State in London, reached Bermuda."
+   "t": "The commission making Josias Forster Governor, sent by the Council of State in London, reached Bermuda.",
+   "r": 1
   },
   {
    "d": "05-29",
    "y": 1916,
-   "t": "A French Canadian battalion arrived to take over the garrison of Bermuda."
+   "t": "A French Canadian battalion arrived to take over the garrison of Bermuda.",
+   "r": 1
+  },
+  {
+   "d": "05-29",
+   "y": 1920,
+   "t": "The American submarine O-7 ran onto Sugar Loaf rock in Hamilton Harbour. Crowds lined Pitts Bay Road and Point Pleasant for two hours, with the Governor's launch standing by, until a sister submarine dragged her off.",
+   "id": "sight-point-pleasant",
+   "r": 4,
+   "h": "A submarine stuck in Hamilton Harbour"
   },
   {
    "d": "05-29",
    "y": 2007,
    "t": "Dame Lois Browne-Evans died, aged 79.",
-   "id": "people-browne-evans"
+   "id": "people-browne-evans",
+   "r": 2
   },
   {
    "d": "05-31",
    "y": 1916,
    "t": "The first contingent of the Bermuda Militia Artillery, 201 officers and men, left Bermuda for the war.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 3
   },
   {
    "d": "06-01",
    "y": 1927,
    "t": "Lois Browne-Evans, lawyer and political leader, was born.",
-   "id": "people-browne-evans"
+   "id": "people-browne-evans",
+   "r": 2
   },
   {
    "d": "06-01",
    "y": 1965,
-   "t": "The navy's remaining berths at the Dockyard were commissioned as HMS Malabar."
+   "t": "The navy's remaining berths at the Dockyard were commissioned as HMS Malabar.",
+   "r": 1
   },
   {
    "d": "06-02",
    "y": 1609,
    "t": "Sir George Somers sailed from England in the Sea Venture, flagship of nine ships bound for Jamestown.",
-   "id": "people-somers"
+   "id": "people-somers",
+   "r": 3
+  },
+  {
+   "d": "06-03",
+   "y": 1918,
+   "t": "Private Linford of the East Yorkshire Regiment went into the sea off the North Shore three times to reach a seven year old boy from Mount Hill. He tired, and both were drowned. He is buried at Prospect.",
+   "id": "bnt-prospect-cemetery",
+   "r": 4,
+   "h": "A soldier drowns trying to save a boy"
+  },
+  {
+   "d": "06-03",
+   "y": 1948,
+   "t": "Edna Watson was elected to the House of Assembly, one of the first two women to win a seat.",
+   "id": "people-watson",
+   "r": 3
   },
   {
    "d": "06-04",
    "y": 1944,
    "t": "The United States Navy captured the German submarine U-505 off West Africa. It was towed to Bermuda in secret.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 5,
+   "h": "A captured U-boat, bound for Bermuda"
   },
   {
    "d": "06-04",
    "y": 1962,
    "t": "William Beebe, who made the bathysphere dives off Nonsuch Island, died aged 84.",
-   "id": "sci-bathysphere"
+   "id": "sci-bathysphere",
+   "r": 2
   },
   {
    "d": "06-05",
    "y": 1952,
    "t": "Louis Mowbray, who founded the Aquarium and helped find the cahow, died.",
-   "id": "sci-mowbray"
+   "id": "sci-mowbray",
+   "r": 2
   },
   {
    "d": "06-08",
    "y": 1610,
    "t": "The Sea Venture castaways, in two ships they built in Bermuda, reached Jamestown.",
-   "id": "sea-venture"
+   "id": "sea-venture",
+   "r": 4,
+   "h": "The Sea Venture castaways reach Jamestown"
   },
   {
    "d": "06-11",
    "y": 2009,
-   "t": "Four Uyghur men held at Guantanamo Bay were moved to Bermuda."
+   "t": "Four Uyghur men held at Guantanamo Bay were moved to Bermuda.",
+   "r": 4,
+   "h": "Four men from Guantanamo arrive in Bermuda"
   },
   {
    "d": "06-12",
    "y": 1902,
    "t": "The first Cup Match was played, at the Royal Naval Field in Somerset. St George's won by seven wickets.",
-   "id": "story-slavery"
+   "id": "story-slavery",
+   "r": 5,
+   "h": "The first Cup Match"
   },
   {
    "d": "06-14",
    "y": 1967,
    "t": "The Bermuda Constitution Bill had its second reading in the Commons. The minister called the old constitution archaic, much like those of the American colonies before their revolution.",
-   "id": "story-boycott"
+   "id": "story-boycott",
+   "r": 1
   },
   {
    "d": "06-15",
    "y": 1959,
    "t": "Bermuda woke to posters calling for a boycott of the segregated cinemas. The Theatre Boycott had begun.",
-   "id": "story-boycott"
+   "id": "story-boycott",
+   "r": 5,
+   "h": "Posters at dawn: the Theatre Boycott"
+  },
+  {
+   "d": "06-17",
+   "y": 1945,
+   "t": "General Eisenhower, fresh from victory in Europe, spent part of the weekend resting in Bermuda. He flew on to a hero's welcome in Washington the next morning.",
+   "r": 4,
+   "h": "Eisenhower rests in Bermuda"
+  },
+  {
+   "d": "06-18",
+   "y": 1906,
+   "t": "Men breaking up the wreck of the Madiana with explosives were caught in a blast aboard the salvage steamer Harry E. Packer. Five were hurt. Two weeks later the paper said only one of them had survived.",
+   "id": "madiana",
+   "r": 4,
+   "h": "An explosion at the Madiana wreck"
   },
   {
    "d": "06-19",
    "y": 1944,
    "t": "The captured German submarine U-505 was towed into Port Royal Bay, where it was hidden for the rest of the war in Europe.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 5,
+   "h": "The U-boat hidden in Port Royal Bay"
   },
   {
    "d": "06-19",
    "y": 2011,
    "t": "Dr E.F. Gordon, Dr Pauulu Kamarakafego and Sir Henry Tucker were named National Heroes at a ceremony in the Botanical Gardens.",
-   "id": "people-gordon"
+   "id": "people-gordon",
+   "r": 2
   },
   {
    "d": "06-19",
    "y": 2016,
    "t": "Sir John Swan was proclaimed a National Hero at Camden, the first to be honoured in his lifetime.",
-   "id": "people-swan"
+   "id": "people-swan",
+   "r": 2
   },
   {
    "d": "06-21",
    "y": 1832,
    "t": "Joseph Rainey was born. He later worked as a barber in St George's and became the first Black member of the United States House of Representatives.",
-   "id": "people-rainey"
+   "id": "people-rainey",
+   "r": 4,
+   "h": "Born today: the barber who reached Congress"
   },
   {
    "d": "06-22",
    "y": 1947,
    "t": "Dr E.F. Gordon, tired of being denied his title in Parliament and the press, announced he would be known by the African name Mazumbo.",
-   "id": "people-gordon"
+   "id": "people-gordon",
+   "r": 4,
+   "h": "Dr Gordon becomes Mazumbo"
+  },
+  {
+   "d": "06-23",
+   "y": 1923,
+   "t": "Johnny Barnes, who became Bermuda's Mr Happy, was born.",
+   "id": "people-barnes",
+   "r": 3
   },
   {
    "d": "06-25",
    "y": 1902,
    "t": "Fritz Duquesne, a Boer prisoner of war, escaped his camp and swam to the main island.",
-   "id": "story-boers"
+   "id": "story-boers",
+   "r": 5,
+   "h": "The prisoner who swam for it"
+  },
+  {
+   "d": "06-25",
+   "y": 1914,
+   "t": "At about 7.15 in the evening a meteorite shot across Somerset and fell into the sea near Long Bay. The shock was felt all over Somerset.",
+   "r": 4,
+   "h": "A meteorite falls off Long Bay"
   },
   {
    "d": "06-25",
    "y": 1923,
    "t": "The mail steamer Caraquet, on her way to Halifax, was wrecked on the reefs.",
-   "id": "caraquet"
+   "id": "caraquet",
+   "r": 4,
+   "h": "The mail steamer Caraquet is wrecked"
   },
   {
    "d": "06-26",
    "y": 1951,
-   "t": "Clarence Hill was born. His boxing bronze in 1976 was Bermuda's first Olympic medal."
+   "t": "Clarence Hill was born. His boxing bronze in 1976 was Bermuda's first Olympic medal.",
+   "r": 3
   },
   {
    "d": "06-29",
    "y": 1964,
-   "t": "Two United States Air Force aircraft collided off Bermuda during a NASA Gemini photography mission. All 17 aboard died."
+   "t": "Two United States Air Force aircraft collided off Bermuda during a NASA Gemini photography mission. All 17 aboard died.",
+   "r": 4,
+   "h": "Two Air Force planes collide off Bermuda"
   },
   {
    "d": "06-30",
    "y": 2011,
-   "t": "The United Bermuda Party, in power from 1968 to 1998, was dissolved after 47 years."
+   "t": "The United Bermuda Party, in power from 1968 to 1998, was dissolved after 47 years.",
+   "r": 1
   },
   {
    "d": "07-01",
    "y": 2018,
-   "t": "Conscription into the Royal Bermuda Regiment ended."
+   "t": "Conscription into the Royal Bermuda Regiment ended.",
+   "r": 2
   },
   {
    "d": "07-02",
    "y": 1959,
    "t": "The cinemas reopened with segregated seating gone, two weeks after the Theatre Boycott began. Hotels and restaurants soon followed.",
-   "id": "story-boycott"
+   "id": "story-boycott",
+   "r": 4,
+   "h": "Segregated cinema seating ends"
   },
   {
    "d": "07-02",
    "y": 2021,
-   "t": "Nahki Wells scored after 17 seconds against Barbados, the fastest goal in Gold Cup history. Bermuda won 8 to 1."
+   "t": "Nahki Wells scored after 17 seconds against Barbados, the fastest goal in Gold Cup history. Bermuda won 8 to 1.",
+   "r": 4,
+   "h": "Nahki Wells scores in 17 seconds"
   },
   {
    "d": "07-03",
    "y": 1849,
-   "t": "A flogging at the convict station on Ireland Island set off a riot. Two convicts were killed and twelve wounded."
+   "t": "A flogging at the convict station on Ireland Island set off a riot. Two convicts were killed and twelve wounded.",
+   "r": 4,
+   "h": "A flogging sparks a convict riot"
+  },
+  {
+   "d": "07-03",
+   "y": 1954,
+   "t": "Sub-Lieutenant Michael Marks of HMS Sheffield was attacked by a shark while swimming off the South Shore, with his four friends asleep on the beach. Two rescuers later received Royal Humane Society medals. He was flown home on a stretcher and made a full recovery.",
+   "r": 5,
+   "h": "A shark attack off the South Shore"
   },
   {
    "d": "07-05",
    "y": 1649,
-   "t": "With news of the execution of Charles I, the Royalist party known as the Country put its demands to the Governor and Council. Bermuda became the first colony to recognise Charles II."
+   "t": "With news of the execution of Charles I, the Royalist party known as the Country put its demands to the Governor and Council. Bermuda became the first colony to recognise Charles II.",
+   "r": 1
   },
   {
    "d": "07-07",
    "y": 2005,
-   "t": "Bermuda's cricketers reached the semi finals of the ICC Trophy, which put them in the 2007 World Cup."
+   "t": "Bermuda's cricketers reached the semi finals of the ICC Trophy, which put them in the 2007 World Cup.",
+   "r": 3
+  },
+  {
+   "d": "07-08",
+   "y": 1957,
+   "t": "The liner Reina del Pacifico, 17,872 tons, ran onto Devil's Flat in the North Channel just after 6am, the largest ship ever to go aground in Bermuda waters. She sat with her bow in the air and her passengers still aboard.",
+   "r": 4,
+   "h": "The biggest ship ever aground here"
+  },
+  {
+   "d": "07-09",
+   "y": 2016,
+   "t": "Johnny Barnes, who waved to Hamilton's commuters from the Crow Lane roundabout for about 30 years, died aged 93.",
+   "id": "people-barnes",
+   "r": 3
   },
   {
    "d": "07-10",
    "y": 1902,
-   "t": "The second game of the first Cup Match series was played at the Garrison Field in St George's."
+   "t": "The second game of the first Cup Match series was played at the Garrison Field in St George's.",
+   "r": 1
   },
   {
    "d": "07-15",
    "y": 1816,
-   "t": "The Colonial Marines drew their last pay in Bermuda before leaving for Trinidad."
+   "t": "The Colonial Marines drew their last pay in Bermuda before leaving for Trinidad.",
+   "r": 2
+  },
+  {
+   "d": "07-17",
+   "y": 1923,
+   "t": "With Prohibition on in America, the rum runner Monarch finished loading whisky at St George's and sailed for a spot just outside the three mile limit. A tug towed another one into the harbour the same afternoon.",
+   "r": 4,
+   "h": "A rum runner loads up at St George's"
   },
   {
    "d": "07-18",
    "y": 2017,
-   "t": "The Progressive Labour Party won 24 of the 36 seats in a general election and returned to government."
+   "t": "The Progressive Labour Party won 24 of the 36 seats in a general election and returned to government.",
+   "r": 1
   },
   {
    "d": "07-21",
    "y": 1967,
    "t": "The House of Lords passed the Bermuda Constitution Bill, clearing the way for the constitution of 1968.",
-   "id": "story-boycott"
+   "id": "story-boycott",
+   "r": 1
   },
   {
    "d": "07-23",
    "y": 1977,
-   "t": "Britain and the United States signed Bermuda II, the air services agreement that replaced the 1946 original."
+   "t": "Britain and the United States signed Bermuda II, the air services agreement that replaced the 1946 original.",
+   "r": 1
   },
   {
    "d": "07-24",
    "y": 1609,
    "t": "A hurricane caught the Sea Venture fleet. Days later the ship was driven onto Bermuda's reefs and everyone got ashore.",
-   "id": "sea-venture"
+   "id": "sea-venture",
+   "r": 5,
+   "h": "The hurricane that started Bermuda"
   },
   {
    "d": "07-25",
    "y": 1848,
    "t": "An MP attacked the cost of fortifying Bermuda: a garrison of 1,200 men at about 90,000 pounds a year, on what he called worthless rocks.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 1
   },
   {
    "d": "07-26",
    "y": 1860,
    "t": "The Lords were told that two thirds of the 1,500 convicts in Bermuda were kept in hulks, a system by then given up everywhere else in the Empire.",
-   "id": "story-convicts"
+   "id": "story-convicts",
+   "r": 2
   },
   {
    "d": "07-26",
    "y": 1869,
-   "t": "The huge floating dock named Bermuda was photographed under tow on its way to Bermuda."
+   "t": "The huge floating dock named Bermuda was photographed under tow on its way to Bermuda.",
+   "r": 3
   },
   {
    "d": "07-26",
    "y": 2021,
-   "t": "Flora Duffy won the Olympic triathlon in Tokyo, Bermuda's first Olympic gold medal."
+   "t": "Flora Duffy won the Olympic triathlon in Tokyo, Bermuda's first Olympic gold medal.",
+   "r": 4,
+   "h": "Flora Duffy wins Bermuda's first Olympic gold"
   },
   {
    "d": "07-28",
    "y": 1609,
    "t": "The date long kept as Somers Day: the wreck of the Sea Venture on Bermuda's reefs.",
-   "id": "sea-venture"
+   "id": "sea-venture",
+   "r": 5,
+   "h": "Somers Day"
   },
   {
    "d": "07-28",
    "y": 1977,
-   "t": "The Commons debated the new Bermuda air services agreement with the United States, signed five days before."
+   "t": "The Commons debated the new Bermuda air services agreement with the United States, signed five days before.",
+   "r": 1
   },
   {
    "d": "07-31",
    "y": 1943,
    "t": "The schooner Constellation sank on the reef with all hands saved. She later inspired the novel The Deep.",
-   "id": "constellation"
+   "id": "constellation",
+   "r": 5,
+   "h": "The wreck that became The Deep"
   },
   {
    "d": "07-31",
    "y": 1972,
-   "t": "The Bermuda dollar's link to the pound sterling was broken."
+   "t": "The Bermuda dollar's link to the pound sterling was broken.",
+   "r": 1
   },
   {
    "d": "08-01",
    "y": 1834,
    "t": "Emancipation Day. Slavery ended in Bermuda and across the British Empire.",
-   "id": "story-slavery"
+   "id": "story-slavery",
+   "r": 5,
+   "h": "Emancipation Day"
+  },
+  {
+   "d": "08-08",
+   "y": 1917,
+   "t": "Earl Cameron was born in Pembroke. He became one of the first Black stars of British film and lived to 102.",
+   "id": "people-cameron",
+   "r": 4,
+   "h": "Earl Cameron, future film star, is born"
   },
   {
    "d": "08-09",
    "y": 1963,
-   "t": "Hurricane Arlene made landfall with 98 mile an hour gusts."
+   "t": "Hurricane Arlene made landfall with 98 mile an hour gusts.",
+   "r": 2
   },
   {
    "d": "08-10",
    "y": 1964,
-   "t": "Bermuda played its first football international, losing 4 to 3 to Iceland in Reykjavik."
+   "t": "Bermuda played its first football international, losing 4 to 3 to Iceland in Reykjavik.",
+   "r": 3
   },
   {
    "d": "08-11",
    "y": 1934,
-   "t": "William Beebe and Otis Barton reached 2,510 feet in the bathysphere, a world record they beat four days later."
+   "t": "William Beebe and Otis Barton reached 2,510 feet in the bathysphere, a world record they beat four days later.",
+   "r": 4,
+   "h": "Beebe and Barton dive 2,510 feet"
+  },
+  {
+   "d": "08-13",
+   "y": 1996,
+   "t": "L. Frederick Wade, Leader of the Opposition, died after collapsing at his door as he left for the airport that now carries his name.",
+   "id": "people-wade",
+   "r": 3
   },
   {
    "d": "08-14",
    "y": 1775,
    "t": "A hundred barrels of gunpowder were taken from the island's magazine while the Governor slept.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 5,
+   "h": "The gunpowder heist"
   },
   {
    "d": "08-15",
    "y": 1934,
    "t": "William Beebe and Otis Barton went 3,028 feet down in the bathysphere off Bermuda, a record that stood for 15 years.",
-   "id": "park-nonsuch"
+   "id": "park-nonsuch",
+   "r": 5,
+   "h": "Half a mile down in a steel ball"
   },
   {
    "d": "08-15",
    "y": 1995,
-   "t": "Hurricane Felix cut power to about 18,000 customers and broke the Causeway's walls."
+   "t": "Hurricane Felix cut power to about 18,000 customers and broke the Causeway's walls.",
+   "r": 2
   },
   {
    "d": "08-16",
    "y": 1995,
-   "t": "Bermuda voted in a referendum on independence."
+   "t": "Bermuda voted in a referendum on independence.",
+   "r": 2
   },
   {
    "d": "08-17",
    "y": 2024,
-   "t": "Hurricane Ernesto made landfall on the western side of the island."
+   "t": "Hurricane Ernesto made landfall on the western side of the island.",
+   "r": 2
   },
   {
    "d": "08-19",
    "y": 1877,
    "t": "Louis Mowbray, founder of the Aquarium, was born in St George's.",
-   "id": "sci-mowbray"
+   "id": "sci-mowbray",
+   "r": 2
   },
   {
    "d": "08-20",
    "y": 1940,
    "t": "Winston Churchill told the Commons that Britain would lease sites in its Atlantic territories to the United States for bases. Bermuda was to be one of them.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 3
   },
   {
    "d": "08-21",
    "y": 1902,
-   "t": "The third and last game of the first Cup Match series was played in Somerset."
+   "t": "The third and last game of the first Cup Match series was played in Somerset.",
+   "r": 1
   },
   {
    "d": "08-21",
    "y": 1964,
-   "t": "The United Bermuda Party was founded by 24 Members of Parliament."
+   "t": "The United Bermuda Party was founded by 24 Members of Parliament.",
+   "r": 1
   },
   {
    "d": "08-24",
    "y": 1669,
-   "t": "A hurricane wrecked a ship off Castle Island. Five men were lost."
+   "t": "A hurricane wrecked a ship off Castle Island. Five men were lost.",
+   "r": 3
   },
   {
    "d": "08-28",
    "y": 1963,
-   "t": "Two United States Air Force tanker aircraft collided and crashed into the sea about 300 miles west of Bermuda."
+   "t": "Two United States Air Force tanker aircraft collided and crashed into the sea about 300 miles west of Bermuda.",
+   "r": 3
   },
   {
    "d": "08-30",
    "y": 1844,
-   "t": "The first recorded cricket match in Bermuda was played."
+   "t": "The first recorded cricket match in Bermuda was played.",
+   "r": 3
   },
   {
    "d": "09-01",
    "y": 1965,
-   "t": "The Bermuda Militia Artillery and the Bermuda Rifles merged to form the Bermuda Regiment."
+   "t": "The Bermuda Militia Artillery and the Bermuda Rifles merged to form the Bermuda Regiment.",
+   "r": 1
   },
   {
    "d": "09-01",
    "y": 1995,
    "t": "The United States closed both of its military bases in Bermuda.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 3
   },
   {
    "d": "09-01",
    "y": 2015,
-   "t": "Queen Elizabeth II gave the Bermuda Regiment the title Royal for its 50th anniversary."
+   "t": "Queen Elizabeth II gave the Bermuda Regiment the title Royal for its 50th anniversary.",
+   "r": 1
   },
   {
    "d": "09-03",
    "y": 1939,
-   "t": "Bermuda's local forces were mobilised as Britain's ultimatum to Germany ran out."
+   "t": "Bermuda's local forces were mobilised as Britain's ultimatum to Germany ran out.",
+   "r": 2
   },
   {
    "d": "09-05",
    "y": 1940,
    "t": "Parliament was told of the bargain made two days before: fifty American destroyers for Britain, and 99 year leases on bases in Bermuda and elsewhere for the United States.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 3
   },
   {
    "d": "09-05",
    "y": 2003,
-   "t": "Hurricane Fabian struck with gusts over 150 miles an hour. Four people were lost at the Causeway."
+   "t": "Hurricane Fabian struck with gusts over 150 miles an hour. Four people were lost at the Causeway.",
+   "r": 4,
+   "h": "Fabian hits with 150 mile an hour gusts"
   },
   {
    "d": "09-05",
    "y": 2006,
    "t": "The Bermuda Biological Station for Research was renamed the Bermuda Institute of Ocean Sciences.",
-   "id": "sci-bios"
+   "id": "sci-bios",
+   "r": 1
   },
   {
    "d": "09-07",
    "y": 1915,
    "t": "The steamer Pollockshields, loaded with wartime shells, was driven onto the reef in fog and a hurricane.",
-   "id": "pollockshields"
+   "id": "pollockshields",
+   "r": 5,
+   "h": "Wartime shells on the reef"
   },
   {
    "d": "09-08",
    "y": 1712,
-   "t": "An eight hour hurricane destroyed most of the island's churches. Bermudians began building in stone."
+   "t": "An eight hour hurricane destroyed most of the island's churches. Bermudians began building in stone.",
+   "r": 4,
+   "h": "The hurricane that made Bermuda build in stone"
+  },
+  {
+   "d": "09-08",
+   "y": 1888,
+   "t": "The old ship Percy, aground on the Paget side of White's Island, was set alight to get rid of her. She lit up Hamilton Harbour, a crowd gathered on Front Street to watch, and boats sailed over for a closer look.",
+   "r": 4,
+   "h": "A burning ship lights up the harbour"
   },
   {
    "d": "09-09",
    "y": 1972,
-   "t": "The Police Commissioner, George Duckett, was murdered."
+   "t": "The Police Commissioner, George Duckett, was murdered.",
+   "r": 3
   },
   {
    "d": "09-10",
    "y": 1775,
    "t": "A Continental Congress ban on trade with Britain, Ireland and the West Indies came into force. The resolution had ended Bermuda's ambivalence about the American rebellion.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 2
   },
   {
    "d": "09-11",
    "y": 1839,
-   "t": "Reid's Hurricane arrived with an 11 foot storm surge. No lives were reported lost."
+   "t": "Reid's Hurricane arrived with an 11 foot storm surge. No lives were reported lost.",
+   "r": 3
   },
   {
    "d": "09-12",
    "y": 1899,
-   "t": "The eye of a hurricane passed over Bermuda and the storm demolished the Causeway."
+   "t": "The eye of a hurricane passed over Bermuda and the storm demolished the Causeway.",
+   "r": 3
   },
   {
    "d": "09-13",
    "y": 1914,
-   "t": "The Royal Canadian Regiment relieved the 2nd Lincolns at Prospect Camp, freeing the British battalion for the war in Europe."
+   "t": "The Royal Canadian Regiment relieved the 2nd Lincolns at Prospect Camp, freeing the British battalion for the war in Europe.",
+   "r": 1
   },
   {
    "d": "09-14",
    "y": 2020,
-   "t": "Hurricane Paulette made landfall near Tucker's Town."
+   "t": "Hurricane Paulette made landfall near Tucker's Town.",
+   "r": 2
   },
   {
    "d": "09-17",
    "y": 1950,
-   "t": "American newspapers ran an Associated Press article by Edward Van Winkle Jones of the Miami Herald, the earliest to suggest unusual disappearances around Bermuda."
+   "t": "American newspapers ran an Associated Press article by Edward Van Winkle Jones of the Miami Herald, the earliest to suggest unusual disappearances around Bermuda.",
+   "r": 4,
+   "h": "The first hint of the Bermuda Triangle"
+  },
+  {
+   "d": "09-18",
+   "y": 1942,
+   "t": "St David's fisherman Gilbert Lamb was hauling his fish pots when he saw a small boat with a sail. In it were four men from a schooner sunk by a U-boat, thirteen days adrift in a 15 foot boat. He brought them in, and their captain gave him the lifeboat.",
+   "r": 5,
+   "h": "A fisherman finds four U-boat survivors"
   },
   {
    "d": "09-18",
    "y": 2019,
-   "t": "Hurricane Humberto damaged the roofs of up to 600 buildings."
+   "t": "Hurricane Humberto damaged the roofs of up to 600 buildings.",
+   "r": 2
   },
   {
    "d": "09-21",
    "y": 1922,
-   "t": "A hurricane's 8 foot storm surge flooded homes and wharves."
+   "t": "A hurricane's 8 foot storm surge flooded homes and wharves.",
+   "r": 2
   },
   {
    "d": "09-21",
    "y": 1999,
-   "t": "Hurricane Gert left about 10,000 homes without power."
+   "t": "Hurricane Gert left about 10,000 homes without power.",
+   "r": 1
   },
   {
    "d": "09-22",
    "y": 1932,
-   "t": "A bathysphere dive off Nonsuch Island was broadcast live on radio by NBC."
+   "t": "A bathysphere dive off Nonsuch Island was broadcast live on radio by NBC.",
+   "r": 4,
+   "h": "A deep sea dive goes live on radio"
   },
   {
    "d": "09-23",
    "y": 2022,
-   "t": "Hurricane Fiona passed by, leaving about 29,000 homes without power."
+   "t": "Hurricane Fiona passed by, leaving about 29,000 homes without power.",
+   "r": 1
   },
   {
    "d": "09-25",
    "y": 1649,
-   "t": "The Country, in arms, forced Governor Thomas Turner from office. Meeting at the house of John Trimingham, the Council chose Trimingham as Governor in his place."
+   "t": "The Country, in arms, forced Governor Thomas Turner from office. Meeting at the house of John Trimingham, the Council chose Trimingham as Governor in his place.",
+   "r": 2
+  },
+  {
+   "d": "09-25",
+   "y": 1892,
+   "t": "About twenty sperm whales passed six miles south of St David's. Joseph Fox and his whale boat crew went after them. One whale broke the line, a second took it in its mouth and snapped it, and they chased that one down and killed it.",
+   "id": "sci-whales",
+   "r": 4,
+   "h": "Twenty sperm whales off St David's"
   },
   {
    "d": "09-25",
    "y": 1916,
    "t": "The Bermuda Volunteer Rifle Corps contingent lost half its remaining strength at Gueudecourt on the Somme.",
-   "id": "story-wars"
+   "id": "story-wars",
+   "r": 3
   },
   {
    "d": "09-25",
    "y": 1987,
-   "t": "Hurricane Emily, forecast to fade, regained strength overnight and crossed the island at dawn. Hundreds of trees came down and more than 200 houses lost their roofs."
+   "t": "Hurricane Emily, forecast to fade, regained strength overnight and crossed the island at dawn. Hundreds of trees came down and more than 200 houses lost their roofs.",
+   "r": 3
   },
   {
    "d": "09-27",
    "y": 1649,
-   "t": "John Trimingham took the oath as Governor in the church at St George's, brought to town by the island's militia."
+   "t": "John Trimingham took the oath as Governor in the church at St George's, brought to town by the island's militia.",
+   "r": 1
   },
   {
    "d": "09-28",
    "y": 1903,
-   "t": "A hurricane destroyed docks, seawalls and boats. Two people died."
+   "t": "A hurricane destroyed docks, seawalls and boats. Two people died.",
+   "r": 2
   },
   {
    "d": "09-30",
    "y": 1987,
-   "t": "Flora Duffy, Bermuda's Olympic champion, was born."
+   "t": "Flora Duffy, Bermuda's Olympic champion, was born.",
+   "r": 2
   },
   {
    "d": "10-01",
    "y": 2018,
    "t": "A Google Doodle marked the 230th birthday of Mary Prince, born enslaved in Bermuda.",
-   "id": "story-slavery"
+   "id": "story-slavery",
+   "r": 3
   },
   {
    "d": "10-03",
    "y": 1650,
-   "t": "England's Parliament banned trade with Bermuda, Barbados, Virginia and Antigua."
+   "t": "England's Parliament banned trade with Bermuda, Barbados, Virginia and Antigua.",
+   "r": 2
+  },
+  {
+   "d": "10-03",
+   "y": 1911,
+   "t": "Colonel John Jacob Astor and his new wife arrived in Hamilton aboard their steam yacht, three days out from New York. Six months later he went down with the Titanic.",
+   "r": 5,
+   "h": "The Astors sail in, months before Titanic"
   },
   {
    "d": "10-07",
    "y": 1948,
-   "t": "A hurricane with gusts of 110 miles an hour uprooted thousands of trees and cut the island's power."
+   "t": "A hurricane with gusts of 110 miles an hour uprooted thousands of trees and cut the island's power.",
+   "r": 2
   },
   {
    "d": "10-11",
    "y": 1935,
    "t": "David Wingate, the conservationist, was born in Bermuda.",
-   "id": "sci-wingate"
+   "id": "sci-wingate",
+   "r": 2
   },
   {
    "d": "10-11",
    "y": 2001,
-   "t": "Subtropical Storm Karen surprised the island with gusts of 100 miles an hour."
+   "t": "Subtropical Storm Karen surprised the island with gusts of 100 miles an hour.",
+   "r": 2
   },
   {
    "d": "10-12",
    "y": 2014,
-   "t": "Hurricane Fay made landfall. Gonzalo followed six days later."
+   "t": "Hurricane Fay made landfall. Gonzalo followed six days later.",
+   "r": 2
   },
   {
    "d": "10-13",
    "y": 2016,
-   "t": "The eye of Hurricane Nicole crossed Bermuda with gusts of 128 miles an hour."
+   "t": "The eye of Hurricane Nicole crossed Bermuda with gusts of 128 miles an hour.",
+   "r": 2
   },
   {
    "d": "10-17",
    "y": 2014,
-   "t": "Hurricane Gonzalo made landfall, with winds peaking at 144 miles an hour at St David's."
+   "t": "Hurricane Gonzalo made landfall, with winds peaking at 144 miles an hour at St David's.",
+   "r": 3
   },
   {
    "d": "10-18",
    "y": 1780,
-   "t": "The Great Hurricane drove about fifty ships ashore in Bermuda."
+   "t": "The Great Hurricane drove about fifty ships ashore in Bermuda.",
+   "r": 4,
+   "h": "The Great Hurricane drives fifty ships ashore"
+  },
+  {
+   "d": "10-19",
+   "y": 1953,
+   "t": "An American Navy Neptune patrol plane, out of control, crashed tail first into St George's Harbour about 160 feet from a visiting Canadian frigate. There were 19 men aboard. Six had been saved by the next morning.",
+   "r": 4,
+   "h": "A Navy plane falls into St George's Harbour"
   },
   {
    "d": "10-20",
    "y": 1963,
    "t": "A United States Air Force tanker lost power after leaving Kindley Field and ditched on the north reef. The crew got out.",
-   "id": "b50"
+   "id": "b50",
+   "r": 5,
+   "h": "The tanker that ditched on the north reef"
   },
   {
    "d": "10-21",
    "y": 1922,
-   "t": "HMS Valerian was damaged in a hurricane at Bermuda. Four years later another hurricane sank her."
+   "t": "HMS Valerian was damaged in a hurricane at Bermuda. Four years later another hurricane sank her.",
+   "r": 2
   },
   {
    "d": "10-22",
    "y": 1926,
-   "t": "The Havana to Bermuda hurricane struck. 110 people died, most in shipwrecks, HMS Valerian among them."
+   "t": "The Havana to Bermuda hurricane struck. 110 people died, most in shipwrecks, HMS Valerian among them.",
+   "r": 4,
+   "h": "A hurricane sinks HMS Valerian"
   },
   {
    "d": "10-23",
    "y": 1793,
-   "t": "A hurricane blew every vessel in St George's Harbour ashore."
+   "t": "A hurricane blew every vessel in St George's Harbour ashore.",
+   "r": 3
   },
   {
    "d": "10-25",
    "y": 1936,
    "t": "The Spanish liner Cristobal Colon ran onto the reef after her captain mistook a radio tower for a lighthouse.",
-   "id": "cristobal-colon"
+   "id": "cristobal-colon",
+   "r": 5,
+   "h": "He mistook a radio tower for a lighthouse"
   },
   {
    "d": "10-26",
    "y": 1968,
-   "t": "Twenty eight soldiers of the Bermuda Regiment left for Jamaica, its first exercise overseas."
+   "t": "Twenty eight soldiers of the Bermuda Regiment left for Jamaica, its first exercise overseas.",
+   "r": 1
   },
   {
    "d": "10-26",
    "y": 2007,
    "t": "A plaque to Mary Prince, born enslaved in Bermuda, was unveiled in Bloomsbury, London, where she once lived.",
-   "id": "story-slavery"
+   "id": "story-slavery",
+   "r": 2
   },
   {
    "d": "10-27",
    "y": 1962,
-   "t": "A United States Air Force RB-47 crashed on take off from Bermuda, killing its four crew."
+   "t": "A United States Air Force RB-47 crashed on take off from Bermuda, killing its four crew.",
+   "r": 3
   },
   {
    "d": "10-27",
    "y": 2006,
-   "t": "Ewart Brown became leader of the Progressive Labour Party and Premier."
+   "t": "Ewart Brown became leader of the Progressive Labour Party and Premier.",
+   "r": 1
   },
   {
    "d": "10-29",
    "y": 1956,
-   "t": "The Royal Navy abolished the post of Commander in Chief, America and West Indies, based in Bermuda."
+   "t": "The Royal Navy abolished the post of Commander in Chief, America and West Indies, based in Bermuda.",
+   "r": 1
   },
   {
    "d": "10-31",
    "y": 1931,
-   "t": "The Bermuda Railway opened, with trains between Hamilton and Somerset."
+   "t": "The Bermuda Railway opened, with trains between Hamilton and Somerset.",
+   "r": 4,
+   "h": "The Bermuda Railway opens"
   },
   {
    "d": "10-31",
    "y": 2025,
-   "t": "Hurricane Melissa passed near Bermuda with gusts up to 98 miles an hour."
+   "t": "Hurricane Melissa passed near Bermuda with gusts up to 98 miles an hour.",
+   "r": 1
   },
   {
    "d": "11-02",
    "y": 1969,
-   "t": "Bermuda beat Mexico 2 to 1 in Hamilton, with goals from Albert Dowling and Bernard Brangman."
+   "t": "Bermuda beat Mexico 2 to 1 in Hamilton, with goals from Albert Dowling and Bernard Brangman.",
+   "r": 3
+  },
+  {
+   "d": "11-03",
+   "y": 1926,
+   "t": "Gene Tunney, who had taken the world heavyweight title from Jack Dempsey six weeks earlier, was introduced at the Bermuda Rotary Club's lunch at the New Windsor Hotel.",
+   "r": 4,
+   "h": "The world champion drops in on Rotary"
   },
   {
    "d": "11-04",
    "y": 1849,
    "t": "The first Portuguese immigrants arrived from Madeira aboard the Golden Rule.",
-   "id": "story-portuguese"
+   "id": "story-portuguese",
+   "r": 4,
+   "h": "The first Portuguese arrive from Madeira"
   },
   {
    "d": "11-04",
    "y": 2019,
    "t": "A public holiday marked 170 years since the first Portuguese immigrants arrived.",
-   "id": "story-portuguese"
+   "id": "story-portuguese",
+   "r": 2
   },
   {
    "d": "11-05",
    "y": 1940,
    "t": "HMS Jervis Bay was sunk in the North Atlantic defending her convoy. A memorial to her crew stands at Albuoy's Point.",
-   "id": "sight-point-pleasant"
+   "id": "sight-point-pleasant",
+   "r": 4,
+   "h": "HMS Jervis Bay goes down defending her convoy"
   },
   {
    "d": "11-05",
    "y": 1947,
-   "t": "The Commons was told a hurricane had done comparatively light damage in Bermuda: crops worth 20,000 pounds, and one death, a linesman who fell while mending wires."
+   "t": "The Commons was told a hurricane had done comparatively light damage in Bermuda: crops worth 20,000 pounds, and one death, a linesman who fell while mending wires.",
+   "r": 1
   },
   {
    "d": "11-05",
    "y": 2005,
    "t": "The Duke of York unveiled the Memorial for Those Lost at Sea at Great Head, by the Bermudian artist Bill Ming.",
-   "id": "sight-figurehead"
+   "id": "sight-figurehead",
+   "r": 2
   },
   {
    "d": "11-05",
    "y": 2018,
    "t": "NASA dedicated its rebuilt tracking station on Cooper's Island.",
-   "id": "sci-nasa-today"
+   "id": "sci-nasa-today",
+   "r": 2
   },
   {
    "d": "11-09",
    "y": 1610,
    "t": "Sir George Somers died in Bermuda, aged 56.",
-   "id": "people-somers"
+   "id": "people-somers",
+   "r": 3
   },
   {
    "d": "11-09",
    "y": 1998,
-   "t": "Bermuda voted in the general election that brought the Progressive Labour Party to power for the first time."
+   "t": "Bermuda voted in the general election that brought the Progressive Labour Party to power for the first time.",
+   "r": 3
   },
   {
    "d": "11-10",
    "y": 1953,
    "t": "Winston Churchill announced that the Three Power Conference, put off from July, would be held in Bermuda.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 1
   },
   {
    "d": "11-10",
    "y": 2026,
    "t": "David Wingate died, aged 91. He was the schoolboy on the 1951 expedition that found the cahow alive, and he gave his working life to bringing it back.",
-   "id": "sci-wingate"
+   "id": "sci-wingate",
+   "r": 4,
+   "h": "David Wingate, who saved the cahow, dies"
   },
   {
    "d": "11-12",
    "y": 1942,
-   "t": "A company of Canada's Pictou Highlanders began its wartime service in Bermuda."
+   "t": "A company of Canada's Pictou Highlanders began its wartime service in Bermuda.",
+   "r": 1
   },
   {
    "d": "11-13",
    "y": 2010,
-   "t": "The Duchess of Gloucester presented new Colours to the Bermuda Regiment at the National Sports Centre."
+   "t": "The Duchess of Gloucester presented new Colours to the Bermuda Regiment at the National Sports Centre.",
+   "r": 1
   },
   {
    "d": "11-17",
    "y": 1980,
    "t": "John Lennon's album Double Fantasy was released, with songs he wrote in Bermuda that summer.",
-   "id": "arts-lennon"
+   "id": "arts-lennon",
+   "r": 5,
+   "h": "Lennon's Bermuda songs come out"
+  },
+  {
+   "d": "11-18",
+   "y": 1877,
+   "t": "The keeper of Gibbs Hill Lighthouse was up in the lantern at 5am when an earthquake hit. It lasted ten to fifteen seconds, rattled windows, and sounded like a heavy wagon rolling along the road.",
+   "r": 4,
+   "h": "An earthquake shakes the lighthouse"
+  },
+  {
+   "d": "11-19",
+   "y": 1965,
+   "t": "A 39 ounce gold bar from a Spanish wreck of the 1500s, found off Bermuda by divers Teddy Tucker and Bob Canton, was made public. A Smithsonian curator called it the only complete bar of its kind ever found.",
+   "r": 5,
+   "h": "Teddy Tucker's bar of Spanish gold"
   },
   {
    "d": "11-24",
    "y": 1920,
    "t": "The steamer Taunton, bringing coal from Virginia to St George's, was wrecked on the reefs.",
-   "id": "taunton"
+   "id": "taunton",
+   "r": 3
   },
   {
    "d": "11-25",
    "y": 2009,
    "t": "The Queen opened Graham Foster's Hall of History mural at the National Museum in Dockyard.",
-   "id": "arts-bermudian-artists"
+   "id": "arts-bermudian-artists",
+   "r": 2
   },
   {
    "d": "11-25",
    "y": 2022,
-   "t": "Flora Duffy was crowned triathlon world champion in Abu Dhabi."
+   "t": "Flora Duffy was crowned triathlon world champion in Abu Dhabi.",
+   "r": 3
   },
   {
    "d": "11-30",
    "y": 1878,
    "t": "The freighter Kate, carrying more than 3,600 bales of cotton to France, was wrecked off Bermuda.",
-   "id": "kate"
+   "id": "kate",
+   "r": 3
   },
   {
    "d": "12-01",
    "y": 1977,
-   "t": "On the eve of the hangings, an MP asked the Commons for an emergency debate, citing a petition for clemency signed by 6,000 Bermudians."
+   "t": "On the eve of the hangings, an MP asked the Commons for an emergency debate, citing a petition for clemency signed by 6,000 Bermudians.",
+   "r": 2
+  },
+  {
+   "d": "12-02",
+   "y": 1822,
+   "t": "A court sentenced two enslaved men to 39 lashes each, in public in St George's, and three months in jail for striking the mayor, John Till, as he broke up a gathering in a grog shop one of them kept.",
+   "id": "story-slavery",
+   "r": 4,
+   "h": "A public flogging in St George's"
+  },
+  {
+   "d": "12-02",
+   "y": 1967,
+   "t": "The 120 foot barquentine Ramona ran onto the reef near North Rock light at about 8pm. Her crew fired every flare aboard and nobody saw them. Five of the ten died. The other five were picked up after ten hours in the cold sea.",
+   "id": "ramona",
+   "r": 4,
+   "h": "Flares nobody saw at North Rock"
   },
   {
    "d": "12-02",
    "y": 1977,
-   "t": "Erskine Burrows and Larry Tacklyn were hanged at Casemates, the last executions under British rule. Riots ran from 1 to 3 December."
+   "t": "Erskine Burrows and Larry Tacklyn were hanged at Casemates, the last executions under British rule. Riots ran from 1 to 3 December.",
+   "r": 4,
+   "h": "The last hangings"
   },
   {
    "d": "12-02",
    "y": 2014,
-   "t": "Bermuda was announced as host of the 2017 America's Cup."
+   "t": "Bermuda was announced as host of the 2017 America's Cup.",
+   "r": 3
   },
   {
    "d": "12-04",
    "y": 1953,
    "t": "President Eisenhower and Winston Churchill met at the Mid Ocean Club in Tucker's Town.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 4,
+   "h": "Churchill and Eisenhower at Mid Ocean"
+  },
+  {
+   "d": "12-05",
+   "y": 1795,
+   "t": "The brig Nancy, Captain Mitchel, bound from Philadelphia to Jamaica, ran onto a rock off the west end in a heavy gale and went to pieces within hours. The crew were saved with part of her cargo of flour.",
+   "id": "nancy-1795",
+   "r": 4,
+   "h": "Gone to pieces in a few hours"
+  },
+  {
+   "d": "12-05",
+   "y": 1913,
+   "t": "Harrington House, the Peniston family's boarding house on Harrington Sound, burned down in the early morning. It was not insured and the loss was put at more than 2,000 pounds.",
+   "r": 1
   },
   {
    "d": "12-05",
    "y": 1945,
-   "t": "Flight 19, five United States Navy bombers on a training flight, disappeared over the Atlantic and fed the legend of the Bermuda Triangle."
+   "t": "Flight 19, five United States Navy bombers on a training flight, disappeared over the Atlantic and fed the legend of the Bermuda Triangle.",
+   "r": 4,
+   "h": "Flight 19 vanishes"
   },
   {
    "d": "12-05",
    "y": 1977,
-   "t": "The Commons was told that troops had been sent from Belize after the riots, and that three people had died when a hotel was burned."
+   "t": "The Commons was told that troops had been sent from Belize after the riots, and that three people had died when a hotel was burned.",
+   "r": 2
+  },
+  {
+   "d": "12-06",
+   "y": 1931,
+   "t": "The Governor unveiled a tablet in the Chapel of Ease on St David's Island to the St David's men of the Bermuda Volunteer Rifle Corps who died in the Great War. The chapel was full and people stood outside.",
+   "r": 1
+  },
+  {
+   "d": "12-06",
+   "y": 1944,
+   "t": "Women voted in Bermuda for the first time, in a parish election. In Southampton about 100 of the 400 voters were women.",
+   "id": "people-morrell",
+   "r": 4,
+   "h": "Bermuda's women vote for the first time"
   },
   {
    "d": "12-06",
    "y": 1952,
-   "t": "A Cubana airliner crashed after taking off from Bermuda. 37 of the 41 people aboard died."
+   "t": "A Cubana airliner crashed after taking off from Bermuda. 37 of the 41 people aboard died.",
+   "r": 4,
+   "h": "The Cubana crash"
+  },
+  {
+   "d": "12-06",
+   "y": 1976,
+   "t": "The police launch Blue Heron and the Georgia, the oldest ferry in the fleet, collided in Hamilton Harbour. Crowds gathered at the Flagpole to watch the battered launch hauled out.",
+   "r": 3
+  },
+  {
+   "d": "12-07",
+   "y": 1835,
+   "t": "The brig Defiance, in from St Domingo with mahogany, anchored at Five Fathom Hole flying a yellow flag. The health officer found there had been yellow fever aboard, with the sick now recovering.",
+   "r": 1
+  },
+  {
+   "d": "12-07",
+   "y": 1932,
+   "t": "Three leaders of the woman suffrage movement, Henrietta Tucker, Mrs E. P. Lockward and May Hutchings, were in court for refusing to pay Paget parish taxes. Their case: no taxation without representation.",
+   "id": "people-morrell",
+   "r": 1
+  },
+  {
+   "d": "12-08",
+   "y": 1882,
+   "t": "The bark Peru of Yarmouth, Nova Scotia, loaded with salt, went aground while being towed into St George's. She was pulled off and grounded three more times in three days.",
+   "r": 3
+  },
+  {
+   "d": "12-09",
+   "y": 1925,
+   "t": "The House of Assembly passed the Railway Bill by a good majority. The Royal Gazette doubted it would get past the Legislative Council. The first train ran six years later.",
+   "id": "railway",
+   "r": 1
+  },
+  {
+   "d": "12-09",
+   "y": 1973,
+   "t": "A fault in the control box of one of the big diesel generators at about 6:45 in the morning blacked out the whole island.",
+   "r": 3
+  },
+  {
+   "d": "12-11",
+   "y": 1880,
+   "t": "Pilot Benjamin Trott and six crew rowed out from Tucker's Town to meet a ship just as a severe gale broke. They were feared lost for two days, until the German ship Nevada anchored with all of them safe aboard.",
+   "r": 4,
+   "h": "Feared lost in the gale"
+  },
+  {
+   "d": "12-11",
+   "y": 1946,
+   "t": "Warwick elected two women to its parish vestry, the first in the parish's history.",
+   "r": 1
   },
   {
    "d": "12-12",
    "y": 1870,
    "t": "Joseph Rainey, a barber in St George's during the American Civil War, took his seat as the first Black member of the United States House of Representatives.",
-   "id": "people-rainey"
+   "id": "people-rainey",
+   "r": 4,
+   "h": "From St George's barber to Congress"
+  },
+  {
+   "d": "12-12",
+   "y": 1939,
+   "t": "A cylinder of hydrogen burst at the Meteorological Station in St George's at five in the afternoon and demolished a stone building. Nobody was hurt.",
+   "r": 4,
+   "h": "The weather station blows up"
+  },
+  {
+   "d": "12-12",
+   "y": 1948,
+   "t": "The battle flag HMS Bermuda flew through the Second World War was unveiled in the Cathedral in Hamilton by Admiral Sir William Tennant and dedicated by the Bishop.",
+   "r": 1
+  },
+  {
+   "d": "12-13",
+   "y": 1882,
+   "t": "The two storey hospital at the quarantine station on Darrell's Island burned out in the small hours, with everything in it. Nobody was living there to raise the alarm.",
+   "id": "island-darrells",
+   "r": 1
+  },
+  {
+   "d": "12-13",
+   "y": 1956,
+   "t": "Hamilton Fire Brigade used its ladder truck at a fire for the first time, to bring a half suffocated fireman down from the second storey of the Arcade block.",
+   "r": 1
+  },
+  {
+   "d": "12-14",
+   "y": 1920,
+   "t": "Juries set the price for Tucker's Town homes taken for the new resort: 750 pounds to Henry Nelmes for about six acres and a cottage, 650 pounds to his neighbour John Peter Smith.",
+   "r": 3
+  },
+  {
+   "d": "12-14",
+   "y": 1943,
+   "t": "The wartime censors opened their own Little Theatre at the Princess Hotel, built and decorated by the Censorship Players.",
+   "id": "story-censors",
+   "r": 4,
+   "h": "The censors open a theatre"
+  },
+  {
+   "d": "12-15",
+   "y": 1832,
+   "t": "Daniel Packwood fell into a cave near Flatts village at night and died of his injuries the next day.",
+   "r": 1
+  },
+  {
+   "d": "12-15",
+   "y": 1932,
+   "t": "Thirteen suffragists in black took the train to Somerset and held a mock funeral at the police station, where goods of Gladys Morrell and Thalia Misick were being auctioned for unpaid parish taxes.",
+   "id": "people-morrell",
+   "r": 5,
+   "h": "A mock funeral at the police station"
+  },
+  {
+   "d": "12-15",
+   "y": 1965,
+   "t": "Seventy names were drawn from a drum at Admiralty House for conscription into the Bermuda Regiment. One was Clarence Parfitt, the St George's Cup Match bowler.",
+   "r": 4,
+   "h": "A Cup Match bowler gets drafted"
   },
   {
    "d": "12-15",
    "y": 2020,
-   "t": "The airport's new passenger terminal opened."
+   "t": "The airport's new passenger terminal opened.",
+   "r": 1
+  },
+  {
+   "d": "12-16",
+   "y": 1910,
+   "t": "The new Hamilton Baseball Park opened with a game between the Hamilton Hotel and the Bermudas, both in new uniforms.",
+   "r": 1
   },
   {
    "d": "12-16",
    "y": 1953,
    "t": "The Colonial Secretary was challenged in the Commons over a dinner for the Queen in Bermuda to which no Black Bermudians were invited. He refused to review the order of precedence.",
-   "id": "story-boycott"
+   "id": "story-boycott",
+   "r": 3
+  },
+  {
+   "d": "12-18",
+   "y": 1930,
+   "t": "Gladys Morrell's furniture was sold by order of the court in Somerset after she refused to pay taxes without a vote. Suffragists came by a bus decked in the society's colours and were cheered along the way.",
+   "id": "people-morrell",
+   "r": 1
   },
   {
    "d": "12-18",
    "y": 2007,
-   "t": "The Progressive Labour Party won a third term, taking 22 seats."
+   "t": "The Progressive Labour Party won a third term, taking 22 seats.",
+   "r": 1
+  },
+  {
+   "d": "12-19",
+   "y": 1838,
+   "t": "The American schooner Susan, five days out of Philadelphia with flour for Antigua, struck the rocks off the west end in a gale. Captain William Morris of Somerset and his crew got her cargo ashore at Mangrove Bay within hours.",
+   "r": 1
   },
   {
    "d": "12-19",
    "y": 1931,
-   "t": "The Bermuda Railway began running between Hamilton and St George's."
+   "t": "The Bermuda Railway began running between Hamilton and St George's.",
+   "r": 2
+  },
+  {
+   "d": "12-19",
+   "y": 1959,
+   "t": "Pan American flew its first jet service to Bermuda, the Boeing clipper Mercury. Irving Berlin was among the passengers. The next day a sister jet set a New York to Bermuda record of one hour 38 minutes.",
+   "r": 4,
+   "h": "Irving Berlin lands by jet"
   },
   {
    "d": "12-19",
    "y": 1969,
-   "t": "The first nineteen boys of the Bermuda Regiment's Junior Leaders passed out at Warwick Camp."
+   "t": "The first nineteen boys of the Bermuda Regiment's Junior Leaders passed out at Warwick Camp.",
+   "r": 1
+  },
+  {
+   "d": "12-20",
+   "y": 1901,
+   "t": "The Harlech Castle anchored in Grassy Bay from South Africa with 340 Boer prisoners of war, bound for Hawkins Island. Measles aboard put the ship in quarantine first.",
+   "id": "story-boers",
+   "r": 5,
+   "h": "340 Boer prisoners arrive"
   },
   {
    "d": "12-20",
    "y": 1971,
    "t": "President Nixon and Edward Heath began two days of talks in Bermuda.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 3
   },
   {
    "d": "12-21",
    "y": 1961,
    "t": "President Kennedy landed at Kindley and began two days of talks with Harold Macmillan at Government House.",
-   "id": "story-summits"
+   "id": "story-summits",
+   "r": 4,
+   "h": "Kennedy lands at Kindley"
+  },
+  {
+   "d": "12-23",
+   "y": 1936,
+   "t": "Tons of rock and earth fell from a cutting near Wellington, St George's, onto a moving railway coach. Two visitors were trapped for an hour and a quarter. Nobody died. It was the railway's first major accident in five years.",
+   "id": "railway",
+   "r": 5,
+   "h": "A cutting falls on the train"
+  },
+  {
+   "d": "12-23",
+   "y": 1955,
+   "t": "The Hamilton Hotel, once the grandest in the colony and by then government offices, burned down overnight in the biggest fire Hamilton had seen. A southerly wind kept the sparks off the town.",
+   "r": 4,
+   "h": "The Hamilton Hotel burns"
+  },
+  {
+   "d": "12-27",
+   "y": 1978,
+   "t": "The 13,462 ton ship Mari Boeing ran onto the reef nine miles north of Ireland Island and ruptured two fuel tanks. Salvage tugs were sent from Jamaica.",
+   "r": 4,
+   "h": "Aground nine miles north of Dockyard"
+  },
+  {
+   "d": "12-29",
+   "y": 1856,
+   "t": "The ship British Merchant, from Alexandria in Egypt for New York with flax seed, senna and rags, ran onto the reefs three miles west of North Rock at one in the morning. She was a total wreck.",
+   "id": "british-merchant",
+   "r": 5,
+   "h": "Rags from Egypt on the reef"
   },
   {
    "d": "12-30",
    "y": 1863,
    "t": "The Confederate blockade runner Montana grounded on the reef while looking for shelter from a storm.",
-   "id": "montana"
+   "id": "montana",
+   "r": 4,
+   "h": "A blockade runner hits the reef"
+  },
+  {
+   "d": "12-31",
+   "y": 1833,
+   "t": "The Marco Bozzaris, the first steamer ever to come to Bermuda, left Hamilton for St George's with her paddles turning. Her owner had run her up and down Hamilton Harbour several times to amuse the town.",
+   "r": 4,
+   "h": "The first steamer Bermuda ever saw"
   },
   {
    "d": "12-31",
    "y": 1918,
-   "t": "The Bermuda Militia Artillery was demobilised at the end of the First World War."
+   "t": "The Bermuda Militia Artillery was demobilised at the end of the First World War.",
+   "r": 1
   }
  ]
 }

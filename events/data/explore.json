@@ -1,6 +1,6 @@
 {
- "asof": "2026-11-22",
- "note": "First edition, written from the National Museum of Bermuda, Bermuda National Trust, bermuda-online.org, The Bermudian and dive operator sources. Coordinates are approximate until checked on the ground (approx: true). Access notes change: closed forts reopen, reserves close for nesting. Correct anything you find different. Beaches: lifeguards are seasonal (roughly May to September) at Horseshoe Bay, John Smith's Bay and Clearwater; the south shore has rip currents and, in winter and spring, Portuguese man o' war, so check the beach flags. Tides are on the Weather tab. Street art: the Invader mosaics were added on 22 November 2026 from Royal Gazette and Bernews reports; only ten of the 47 have been named publicly, and their coordinates are approximate. Parks, reserves and sights were added on 22 November 2026 and their coordinates are approximate. National Trust places were added on 22 November 2026 from the Trust's own property pages; their pins are placed by address and are approximate, and several are private houses or closed reserves to be seen from the road. Trail lengths and times are estimates, to be checked on the ground. Pins checked 22 Nov 2026: places with \"pin\" set were placed from Google (\"google\") or OpenStreetMap (\"osm\"); the rest are still approximate.",
+ "asof": "2026-12-04",
+ "note": "First edition, written from the National Museum of Bermuda, Bermuda National Trust, bermuda-online.org, The Bermudian and dive operator sources. Coordinates are approximate until checked on the ground (approx: true). Access notes change: closed forts reopen, reserves close for nesting. Correct anything you find different. Beaches: lifeguards are seasonal (roughly May to September) at Horseshoe Bay, John Smith's Bay and Clearwater; the south shore has rip currents and, in winter and spring, Portuguese man o' war, so check the beach flags. Tides are on the Weather tab. Street art: the Invader mosaics were added on 22 November 2026 from Royal Gazette and Bernews reports; only ten of the 47 have been named publicly, and their coordinates are approximate. Parks, reserves and sights were added on 22 November 2026 and their coordinates are approximate. National Trust places were added on 22 November 2026 from the Trust's own property pages; their pins are placed by address and are approximate, and several are private houses or closed reserves to be seen from the road. Trail lengths and times are estimates, to be checked on the ground. Pins checked 22 Nov 2026: places with \"pin\" set were placed from Google (\"google\") or OpenStreetMap (\"osm\"); the rest are still approximate. Johnny Barnes was added to People on 4 December 2026 from Wikipedia, The Royal Gazette, Bernews and Guelph Today; his pin is the roundabout position from Wikipedia and is approximate. Seven kinds were added on 4 December 2026 after a comparison with the travel guides (Wikivoyage, Frommer's, Fodor's and Moon): Taste of de rock, How things work here, Landmarks and churches, Pubs and nightlife, On the water, Made in Bermuda and Best for. The cards are in De Rock's own words from the sources linked on each. Their pins are approximate (approx: true) and repin.py will check them. Prices, fares, opening times and which businesses are trading were read in December 2026 and should be checked again each spring. The Best for cards are picked from De Rock's own beach, family and museum cards. Added on 4 December 2026 from sources outside the usual ones: Mark Twain's 1877 account (Project Gutenberg, out of copyright) under Island stories, and the CahowCam under Science and conservation. Eleven People cards added on 4 Dec 2026 (Cameron, Perot, Watson, Hodgson, Packwood, Hubert Smith, Hayward, Lang, Hunt, Burgess, Wade), written in the app's own words from Bermuda Biographies (bermudabiographies.bm, Meredith Ebbin), which is credited and linked on each card. Its terms allow non commercial use with credit: ask before any commercial use. Two wreck cards added on 4 Dec 2026 from old Royal Gazettes (British Merchant 1856, Nancy 1795): their positions are not known and the pins are rough. Prospect cemetery pin taken from the Commonwealth War Graves Commission record (pin: cwgc). One wreck card (Ramona 1967, rough pin by North Rock) and one hauntings card (the ghost bell of Paget Church 1907, pin approximate) added on 4 Dec 2026 from old Royal Gazettes. Two lines added to the Somerset cemetery's War graves section from a Royal Gazette article on the war graves. War graves lines added to the Somerset, St George's and Prospect cemetery cards on 4 Dec 2026 from the Commission's records (names and dates, read through astreetnearyou.org) and the Royal Gazettes of February 1915 and June 1918. An earlier line that put all four Daniel's Head men at Somerset was corrected: three are there and the sergeant is at St George's.",
  "kinds": {
   "fort": "Forts and batteries",
   "wreck": "Wrecks",
@@ -21,7 +21,14 @@
   "family": "Playgrounds and rainy days",
   "arts": "Art, writers and music",
   "stories": "Island stories",
-  "people": "People"
+  "people": "People",
+  "taste": "Taste of de rock",
+  "howto": "How things work here",
+  "landmark": "Landmarks and churches",
+  "pubs": "Pubs and nightlife",
+  "onwater": "On the water",
+  "made": "Made in Bermuda",
+  "picks": "Best for"
  },
  "sites": [
   {
@@ -1554,6 +1561,117 @@
     ]
    ],
    "pin": "gov"
+  },
+  {
+   "id": "british-merchant",
+   "kind": "wreck",
+   "name": "British Merchant (1856)",
+   "parish": "North, off the reef line",
+   "lat": 32.475,
+   "lon": -64.825,
+   "approx": true,
+   "era": "Wrecked 29 December 1856",
+   "access": "Not a known dive site. The paper put her about three miles west of North Rock, and the pin is only that: a rough mark on the northern reef.",
+   "kids": "A ship all the way from Egypt, full of seeds and old rags, hit the reef in the dark.",
+   "see": "Nothing is marked on the water. North Rock beacon is the nearest landmark.",
+   "story": "A ship bound from Alexandria in Egypt to New York with flax seed, senna and old rags. Already crippled in her spars by gales, she ran onto the northern reef at one in the morning and never came off.",
+   "sections": [
+    [
+     "The night she struck",
+     [
+      "Boats went out to her at once. The men aboard them judged she could not be saved and began stripping her sails and rigging.",
+      "Her cargo was brought ashore at Mangrove Bay."
+     ]
+    ],
+    [
+     "A bad week on the reefs",
+     [
+      "The same paper lists a brig in from Pictou leaking with her spars gone, another vessel stove in by a collision in thick weather, and a large ship seen to the north with two masts missing.",
+      "The Curlew, which has her own card, was lost on the same northern reef that year."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Royal Gazette, Bermuda National Library digital collection, 30 December 1856",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/15373"
+    ]
+   ],
+   "fact": "In 1856 a ship carrying old rags from Egypt to New York ended her voyage on Bermuda's northern reef."
+  },
+  {
+   "id": "nancy-1795",
+   "kind": "wreck",
+   "name": "Nancy (1795)",
+   "parish": "West, off Sandys",
+   "lat": 32.3,
+   "lon": -64.93,
+   "approx": true,
+   "era": "Wrecked 5 December 1795",
+   "access": "Not a known dive site. The paper says only that she ran on a rock off the west end, so the pin is a rough mark on the western reef.",
+   "kids": "A storm drove a ship onto a rock, and in a few hours there was no ship left. Everyone got off.",
+   "see": "Nothing is marked on the water.",
+   "story": "A brig under Captain Mitchel, bound from Philadelphia to Jamaica with flour. She ran onto a rock off the west end in a heavy gale on a Saturday night and went to pieces within hours.",
+   "sections": [
+    [
+     "What the paper said",
+     [
+      "The crew were saved, along with part of the flour.",
+      "The report is two lines in the Bermuda Gazette of 12 December 1795, one of the oldest wreck reports the app holds from a Bermuda newspaper."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Royal Gazette, Bermuda National Library digital collection, 12 December 1795",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/28620"
+    ]
+   ],
+   "fact": "The brig Nancy broke up on a rock off the west end in 1795, within hours of striking."
+  },
+  {
+   "id": "ramona",
+   "kind": "wreck",
+   "name": "Ramona (1967)",
+   "parish": "North reef, near North Rock",
+   "lat": 32.47,
+   "lon": -64.775,
+   "approx": true,
+   "era": "Wrecked 2 December 1967",
+   "access": "Not a listed dive site in the app. The paper put her on the reef near North Rock light, about seven miles off the North Shore, and the pin is only that: a rough mark.",
+   "kids": "A tall sailing ship hit the reef at night. The crew fired their flares, and nobody on shore saw them.",
+   "see": "Nothing is marked on the water. North Rock beacon is the landmark.",
+   "story": "A 120 foot steel barquentine, three masted, owned by a Nova Scotia captain. She ran onto the reef near the North Rock light at about eight on a Saturday night with ten people aboard.",
+   "cause": "She struck the reef near North Rock in the dark, in rough water.",
+   "lost": "Five of the ten aboard. The other five, four men and a woman, were picked up after about ten hours in the cold sea.",
+   "sections": [
+    [
+     "The night she struck",
+     [
+      "The crew sent up every flare on board. None was seen from shore.",
+      "They put on life jackets and took to small boats, leaving her lying at a steep angle on the reef.",
+      "Nobody knew until 7.30 the next morning, when a St George's man spotted the wreck and rang the police. An air and sea search began within minutes."
+     ]
+    ],
+    [
+     "Afterwards",
+     [
+      "Tenders were invited for her just before the New Year, as she lay on the reef.",
+      "In February 1968 she was sold to three local men for 2,500 pounds."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Royal Gazette, Bermuda National Library digital collection, 4 December 1967",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/16612"
+    ],
+    [
+     "Royal Gazette, 7 February 1968",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP17/id/17531"
+    ]
+   ],
+   "fact": "In 1967 the crew of the Ramona fired every flare they had off North Rock, and nobody on shore saw one."
   },
   {
    "id": "coopers-island-nasa",
@@ -5659,6 +5777,10 @@
     [
      "Commonwealth War Graves Commission, St George's Military Cemetery",
      "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/49807"
+    ],
+    [
+     "Royal Gazette, Bermuda National Library digital collection, 20 February 1915",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/40241"
     ]
    ],
    "pin": "osm",
@@ -5666,7 +5788,9 @@
     [
      "War graves",
      [
-      "Eight Commonwealth burials from the First World War are here, each on the Commission's public record by name."
+      "Eight Commonwealth burials from the First World War are here, each on the Commission's public record by name.",
+      "Sergeant William Fowler of the Bermuda Militia Artillery, 46, is here. He was killed with three of his gunners on 17 February 1915 when part of a structure they were putting up at Daniel's Head, Somerset, gave way. The three gunners lie at Somerset.",
+      "Gunner Wardell Smith of the same regiment, who died in 1916, was 18."
      ]
     ]
    ]
@@ -5698,9 +5822,8 @@
    "bnt": true,
    "name": "Garrison Cemetery, Prospect",
    "parish": "Devonshire",
-   "lat": 32.301,
-   "lon": -64.765,
-   "approx": true,
+   "lat": 32.30147,
+   "lon": -64.76515,
    "era": "1866 to 1966",
    "access": "Free; Greenwich Lane. A quiet place, so tread gently.",
    "kids": "A short, thoughtful stop with a lot of history on the stones.",
@@ -5714,6 +5837,10 @@
     [
      "Commonwealth War Graves Commission, Prospect Hill Military Cemetery",
      "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/49805"
+    ],
+    [
+     "Royal Gazette, Bermuda National Library digital collection, 6 June 1918",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/43471"
     ]
    ],
    "visitors": "Sir Walter Kitchener, Governor from 1908 to 1912 and brother of Lord Kitchener, died in office and is buried at the back.",
@@ -5721,10 +5848,13 @@
     [
      "War graves",
      [
-      "Seventeen Commonwealth burials from the First World War and four from the Second are here, each on the Commission's public record by name."
+      "Seventeen Commonwealth burials from the First World War and four from the Second are here, each on the Commission's public record by name.",
+      "Private Linford of the East Yorkshire Regiment, 28, is here. On 3 June 1918 he went into the sea off the North Shore three times to reach a seven year old boy from Mount Hill, George Stone. He tired, and both were drowned.",
+      "Two men of the British West Indies Regiment who died in April 1916 are here as well. That was the month five of their comrades at Somerset died of pneumonia."
      ]
     ]
-   ]
+   ],
+   "pin": "cwgc"
   },
   {
    "id": "bnt-somerset-military",
@@ -5743,9 +5873,32 @@
     [
      "Bermuda National Trust, historic cemeteries",
      "https://www.bnt.bm/heritage/historic_cemeteries/"
+    ],
+    [
+     "Commonwealth War Graves Commission, Somerset Military Burial Ground",
+     "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/2000029"
+    ],
+    [
+     "Royal Gazette, Stories of war heroes must live on",
+     "https://www.royalgazette.com/?p=40262"
+    ],
+    [
+     "Royal Gazette, Bermuda National Library digital collection, 18 and 20 February 1915",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/40241"
     ]
    ],
-   "pin": "google"
+   "pin": "google",
+   "sections": [
+    [
+     "War graves",
+     [
+      "Thirteen Commonwealth burials from the First World War are here, each on the Commission's public record by name.",
+      "Three gunners of the Bermuda Militia Artillery lie here: Charles Dill, Joseph Butterfield and Ambrose Alick. They were killed on 17 February 1915 when part of a structure they were putting up at Daniel's Head gave way. Their sergeant, William Fowler, died with them and is buried at St George's.",
+      "The three were carried here on biers by their comrades, coffins under the Union Jack, behind the regiment's band. The Governor came, and hundreds lined the road.",
+      "Five soldiers from Jamaica, of the British West Indies Regiment, are here too. They died in a pneumonia outbreak in April 1916."
+     ]
+    ]
+   ]
   },
   {
    "id": "bnt-watford-cemetery",
@@ -7551,6 +7704,47 @@
      "https://www.royalgazette.com/?p=221996"
     ]
    ]
+  },
+  {
+   "id": "haunt-paget-ghost",
+   "kind": "haunted",
+   "name": "The ghost bell of Paget Church",
+   "parish": "Paget",
+   "lat": 32.2796,
+   "lon": -64.7786,
+   "approx": true,
+   "era": "Spring 1907",
+   "access": "St Paul's Church, Middle Road, Paget. A working church and graveyard, so visit quietly.",
+   "kids": "A bell that rang in the graveyard at night, and nobody could find who was ringing it.",
+   "see": "The churchyard, the steeple and the old trees the sound was said to move between.",
+   "story": "For weeks in 1907 people heard a bell tinkling at night among the tombs at Paget Church. It seemed to move: now the steeple, now the trees, now the roof. No figure was ever seen.",
+   "sections": [
+    [
+     "The hunt",
+     [
+      "Mothers bolted their doors and kept candles burning for frightened children.",
+      "The men of the parish went after the sound with clubs and firearms and never caught it.",
+      "People came from all over the island to listen, and the police were about to be called in. Days later the crowds were still turning out."
+     ]
+    ],
+    [
+     "How it ended",
+     [
+      "The papers read so far do not say. If you know the ending, use the report button."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Royal Gazette, Bermuda National Library digital collection, 26 March 1907",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/34672"
+    ],
+    [
+     "Royal Gazette, 30 March 1907",
+     "https://bnl.contentdm.oclc.org/digital/collection/BermudaNP02/id/34678"
+    ]
+   ],
+   "fact": "In 1907 the men of Paget chased a ghostly bell round the churchyard with clubs and guns, and lost."
   },
   {
    "id": "island-camping",
@@ -10623,6 +10817,2456 @@
     ]
    ],
    "fact": "Bill Ming, who made Bermuda's Lost at Sea Memorial, was once a seaman on the Queen of Bermuda."
+  },
+  {
+   "id": "people-barnes",
+   "kind": "people",
+   "name": "Johnny Barnes",
+   "parish": "Paget",
+   "lat": 32.29303,
+   "lon": -64.76981,
+   "approx": true,
+   "era": "1923 to 2016. Mr Happy",
+   "access": "Free, any time. His statue stands on East Broadway, a short walk up from the Crow Lane roundabout and near the Bermuda Underwater Exploration Institute. The traffic is heavy, so take care on foot.",
+   "kids": "Every weekday, before the sun was up, a man with a huge smile stood by the road and told everyone driving past that he loved them. Give his statue a wave when you go by.",
+   "see": "The bronze statue of Johnny with his arms raised, and the roundabout where he stood.",
+   "story": "For about 30 years Johnny Barnes stood at the Crow Lane roundabout every weekday morning, waving at the traffic coming into Hamilton and calling out \"I love you\" to people he had never met. Bermuda called him Mr Happy, and visitors made a point of going to find him.",
+   "sections": [
+    [
+     "Before the roundabout",
+     [
+      "Born John James Randolf Adolphus Mills on 23 June 1923. His parents came from St Kitts.",
+      "He trained as an electrician and worked on the Bermuda Railway until it closed in 1948, then drove buses. He was already waving at people from the driver's seat.",
+      "He married Belvina in 1949. They were together for the rest of his life."
+     ]
+    ],
+    [
+     "The roundabout",
+     [
+      "He told The Royal Gazette he found the spot by accident, stuck there in rush hour traffic, and thought it a lovely place to stand every morning.",
+      "From about 1986 he was there every weekday, from long before dawn until 10 in the morning, in all weather.",
+      "When he missed a morning, people rang the radio stations to ask what had happened to him.",
+      "A Government minister said in a tribute that he stood at Crow Lane during Hurricane Fabian in 2003, while the rest of the island was at home."
+     ]
+    ],
+    [
+     "The statue",
+     [
+      "The life size bronze is by the Bermudian sculptor Desmond Fountain and is called The Spirit of Bermuda. It went up in 1998, paid for by a public appeal led by local businessmen.",
+      "It is reported to have cost 70,000 dollars, and some people objected to a statue of a man who was still alive. Johnny said he was glad to see it while he was.",
+      "In 2019 the statue was given to the Masterworks Museum of Bermuda Art. It stays where it is.",
+      "A copy has stood outside Guelph Collegiate Vocational Institute, a high school in Ontario, Canada, since December 2015."
+     ]
+    ],
+    [
+     "The last wave",
+     [
+      "He gave up the roundabout in December 2015, aged 92, and died on 9 July 2016, aged 93, with Belvina beside him.",
+      "His last message asked Bermuda to share love and kindness with each other.",
+      "In June 2016 Dennis Bean took up the waving at the roundabout at the bottom of Trimingham Road.",
+      "Mr Happy Man, a short documentary about him, came out in 2011."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, Johnny Barnes",
+     "https://en.wikipedia.org/wiki/Johnny_Barnes"
+    ],
+    [
+     "The Royal Gazette, Mr Happy Barnes dies at 93",
+     "https://www.royalgazette.com/?p=114899"
+    ],
+    [
+     "The Royal Gazette, last wish of Johnny Barnes",
+     "https://www.royalgazette.com/?p=114825"
+    ],
+    [
+     "The Royal Gazette, Masterworks accepts Barnes statue",
+     "https://www.royalgazette.com/?p=48728"
+    ],
+    [
+     "Bernews, Bermuda icon Johnny Barnes dies at 93",
+     "https://bernews.com/2016/07/bermuda-icon-johnny-barnes-dies-at-93"
+    ],
+    [
+     "Guelph Today, who is that waving man",
+     "https://guelphtoday.com/local-news/whos-that-waving-man-revisiting-the-legacy-of-johnny-barnes-6218256"
+    ]
+   ],
+   "fact": "A copy of the Johnny Barnes statue stands outside a high school in Guelph, Ontario."
+  },
+  {
+   "id": "people-cameron",
+   "kind": "people",
+   "name": "Earl Cameron",
+   "parish": "All of Bermuda",
+   "era": "1917 to 2020. Actor",
+   "access": "The Earl Cameron Theatre is inside City Hall on Church Street, Hamilton. City Hall has its own card in Explore.",
+   "kids": "A boy from the back of town in Hamilton became a film star in England and was still acting when he was 96.",
+   "see": "The Earl Cameron Theatre at City Hall, named for him in 2012.",
+   "story": "Born in Pembroke on 8 August 1917, Earl Cameron went to sea, landed in wartime London and became one of the first Black stars of British film.",
+   "sections": [
+    [
+     "From Hamilton to the West End",
+     [
+      "He grew up in North Hamilton and joined the merchant navy. He reached London in 1939.",
+      "He got his first stage part in 1941 when another actor did not turn up."
+     ]
+    ],
+    [
+     "Pool of London",
+     [
+      "His first film, Pool of London (1951), gave him a leading part as a seaman who falls for a white woman. It was not shown in Bermuda at the time.",
+      "He went on to Thunderball, Doctor Who and decades of British television."
+     ]
+    ],
+    [
+     "Honours",
+     [
+      "Made a CBE in 2009. The theatre at City Hall was renamed for him in 2012.",
+      "He died in Kenilworth, England, on 3 July 2020, aged 102."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "BFI, Earl Cameron: 10 essential performances",
+     "https://www.bfi.org.uk/lists/earl-cameron-10-essential-performances"
+    ],
+    [
+     "The Royal Gazette, 1st Earl of the silver screen",
+     "https://www.royalgazette.com/?p=27634"
+    ],
+    [
+     "Bermuda Biographies, Earl Cameron",
+     "https://bermudabiographies.bm/Biographies/Biography-EarlCameron.html"
+    ]
+   ],
+   "fact": "The theatre at City Hall is named for Earl Cameron, who lived to 102."
+  },
+  {
+   "id": "people-perot",
+   "kind": "people",
+   "name": "William Bennett Perot",
+   "parish": "All of Bermuda",
+   "era": "1791 to 1871. Postmaster",
+   "access": "The Perot Post Office on Queen Street, Hamilton, has its own card in Explore. His rubber tree stands at the entrance to Queen Elizabeth Park next door.",
+   "kids": "He was the postmaster who made Bermuda's very first stamps, by hand, one at a time.",
+   "see": "The Perot Post Office and the giant rubber tree he planted in 1847.",
+   "story": "Hamilton's postmaster for nearly 43 years, a keen gardener, and the maker of the Perot stamps, the first stamps in Bermuda.",
+   "sections": [
+    [
+     "The postmaster",
+     [
+      "He became postmaster of Hamilton in January 1819 and retired on 7 June 1862.",
+      "He lived most of his life at Par-la-Ville on Queen Street."
+     ]
+    ],
+    [
+     "The Perot stamps",
+     [
+      "In 1848 people were dropping letters in his box without leaving the penny. So he made his own stamps to sell in advance.",
+      "The Perot Post Office card in Explore tells more."
+     ]
+    ],
+    [
+     "The gardener",
+     [
+      "He planted the rubber tree at Par-la-Ville in 1847 as a seedling. His garden is now Queen Elizabeth Park.",
+      "He was also an alderman and a Member of Parliament, and helped start Hamilton's first fire department. He died on 13 October 1871."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, William Bennett Perot",
+     "https://bermudabiographies.bm/Biographies/Biography-WilliamPerot.html"
+    ]
+   ],
+   "fact": "Bermuda's first stamps were made by hand by the Hamilton postmaster in 1848."
+  },
+  {
+   "id": "people-watson",
+   "kind": "people",
+   "name": "Edna Watson",
+   "parish": "Paget",
+   "era": "1895 to 1976. Parliamentarian",
+   "access": "Her portrait hangs in the House of Assembly at Sessions House. She is buried at St Paul's Church, Paget.",
+   "kids": "She survived a plane crash in the sea, helped hold the captain up for hours, and later became one of the first women in Bermuda's Parliament.",
+   "see": "Sessions House in Hamilton, where she was the first woman to speak.",
+   "story": "Born in Montreal, she served with the Canadian Army Medical Corps, made Bermuda her home, survived the Cavalier flying boat crash and became one of the first two women elected to the House of Assembly.",
+   "sections": [
+    [
+     "The Cavalier",
+     [
+      "On 21 January 1939 she was aboard the flying boat Cavalier from New York when it came down in the sea. The survivors were in the water about 11 hours.",
+      "On 4 August 1939 the Governor gave her the Royal Humane Society's Silver Medal for helping keep the captain afloat."
+     ]
+    ],
+    [
+     "Into the House",
+     [
+      "She was elected on 3 June 1948.",
+      "She was the first woman to speak in the House and the first to chair a government board."
+     ]
+    ],
+    [
+     "For children",
+     [
+      "She founded the Committee of 25 for Handicapped Children in 1951. In May 1953 it opened a children's convalescent hospital at Dockyard.",
+      "She was born in Montreal on 2 August 1895 and died on 1 March 1976."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, Edna Watson",
+     "https://bermudabiographies.bm/Biographies/Biography-Edna Watson.html"
+    ]
+   ],
+   "fact": "One of Bermuda's first two women MPs had survived 11 hours in the sea after a flying boat crash."
+  },
+  {
+   "id": "people-hodgson",
+   "kind": "people",
+   "name": "Dr Eva Hodgson",
+   "parish": "Hamilton Parish",
+   "era": "1924 to 2020. Teacher and writer",
+   "access": "Awards for social justice and for non fiction writing carry her name.",
+   "kids": "She was a teacher who spent her whole life saying out loud that everyone in Bermuda should be treated the same.",
+   "see": "Crawl, in Hamilton Parish, where her family had lived for more than two hundred years.",
+   "story": "Teacher, historian and a lifelong campaigner against racism.",
+   "sections": [
+    [
+     "The teacher",
+     [
+      "Born in Hamilton Parish on 9 October 1924.",
+      "She became president of the Bermuda Union of Teachers in 1961."
+     ]
+    ],
+    [
+     "The writer",
+     [
+      "Second Class Citizens, First Class Men (1967) told the story of Black Bermudians' fight for equal rights.",
+      "She earned a doctorate in African and Black American history from Columbia University in 1980."
+     ]
+    ],
+    [
+     "Remembered",
+     [
+      "She helped found the National Association of Reconciliation in 1992 and was made an OBE in 2011.",
+      "She died on 29 May 2020, aged 95. Social justice awards and a non fiction prize now carry her name."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, Dr Eva Hodgson",
+     "https://bermudabiographies.bm/Biographies/Biography-EvaHodgson.html"
+    ]
+   ],
+   "fact": "Eva Hodgson's 1967 book is still the starting point for the story of civil rights in Bermuda."
+  },
+  {
+   "id": "people-packwood",
+   "kind": "people",
+   "name": "Cyril Packwood",
+   "parish": "St George's",
+   "era": "1930 to 1998. Librarian and historian",
+   "access": "The Bermuda National Library on Queen Street, Hamilton, where he was head librarian.",
+   "kids": "He was a librarian who dug through old records to tell a story nobody had written down properly before.",
+   "see": "The library on Queen Street. Ask for Chained on the Rock.",
+   "story": "His book Chained on the Rock (1975) was an early full history of slavery in Bermuda.",
+   "sections": [
+    [
+     "New York and back",
+     [
+      "Born at Wellington, St George's, on 22 November 1930.",
+      "He worked for the New York Public Library from 1957 to 1968 and then at a Manhattan college library."
+     ]
+    ],
+    [
+     "The books",
+     [
+      "Chained on the Rock came out in 1975. He also wrote about Joseph Rainey, who has his own card in Explore."
+     ]
+    ],
+    [
+     "Head librarian",
+     [
+      "In 1985 he became head of the Bermuda Library, the first Black person in the post. He retired in 1993.",
+      "He died on 14 January 1998."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, Cyril Packwood",
+     "https://bermudabiographies.bm/Biographies/Biography-Cyril Packwood.html"
+    ]
+   ],
+   "fact": "The first full history of slavery in Bermuda was written by a librarian."
+  },
+  {
+   "id": "people-hubert-smith",
+   "kind": "people",
+   "name": "Hubert Smith",
+   "parish": "Pembroke",
+   "era": "1918 to 2001. Musician",
+   "access": "His band took its name from the old Coral Island hotel in Flatts.",
+   "kids": "He wrote the song that Bermuda sings about itself: Bermuda Is Another World.",
+   "see": "Look up Bermuda Is Another World and have a listen.",
+   "story": "Singer, bandleader and songwriter from Spanish Point who wrote Bermuda Is Another World in 1969.",
+   "sections": [
+    [
+     "Spanish Point",
+     [
+      "Born on 9 May 1918. His father, a fisherman, held weekend jam sessions at the family home in Spanish Point."
+     ]
+    ],
+    [
+     "The Coral Islanders",
+     [
+      "He formed Hubert Smith and the Coral Islanders about 1951.",
+      "In 1958 his band took over at the Princess Hotel from an overseas band, and stayed into the early 1960s."
+     ]
+    ],
+    [
+     "Another world",
+     [
+      "From 1962 to 1972 he toured the United States, Canada and Britain for the Department of Tourism.",
+      "He was on a Bermuda stamp in March 2008. He died on 3 December 2001."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, Hubert Smith",
+     "https://bermudabiographies.bm/Biographies/Biography-HubertSmith.html"
+    ]
+   ],
+   "fact": "Bermuda Is Another World was written by Hubert Smith in 1969."
+  },
+  {
+   "id": "people-hayward",
+   "kind": "people",
+   "name": "Lance Hayward",
+   "parish": "Pembroke",
+   "era": "1916 to 1991. Pianist",
+   "access": "He is in the Bermuda Music Hall of Fame.",
+   "kids": "He could not see from the time he was a baby, and he became one of the best piano players Bermuda ever had.",
+   "see": "Spanish Point, where he was born.",
+   "story": "A jazz pianist from Spanish Point, blind from infancy, who made the first record ever released by Island Records.",
+   "sections": [
+    [
+     "Bermuda",
+     [
+      "Born on 17 June 1916. He took his first professional job in 1933.",
+      "From 1946 his quintet played at the Imperial Hotel in Hamilton, and he accompanied visiting stars."
+     ]
+    ],
+    [
+     "The first Island record",
+     [
+      "In 1959 he recorded Lance Hayward at the Half Moon. It was the first release on the label that became Island Records."
+     ]
+    ],
+    [
+     "New York",
+     [
+      "He moved to New York in 1966 and played for more than 16 years at the Village Corner in Greenwich Village.",
+      "In 1985 he was the first Bermudian to be a featured artist at the Bermuda Festival. He died on 9 November 1991."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, Lance Hayward",
+     "https://bermudabiographies.bm/Biographies/Biography-Lance Hayward.html"
+    ]
+   ],
+   "fact": "The very first Island Records release was by a blind pianist from Spanish Point."
+  },
+  {
+   "id": "people-lang",
+   "kind": "people",
+   "name": "Byllee Lang",
+   "parish": "Pembroke",
+   "era": "1908 to 1966. Sculptor",
+   "access": "Her work is in the Cathedral of the Most Holy Trinity on Church Street, Hamilton, which has its own card in Explore. She is buried at St John's Church, Pembroke.",
+   "kids": "She carved Jesus and 14 saints for the big church in Hamilton. Go in and count them.",
+   "see": "The reredos behind the altar of the Cathedral: Christ and 14 saints.",
+   "story": "A Canadian sculptor who came for a holiday in 1945, stayed twenty years, and made the figures behind the Cathedral altar.",
+   "sections": [
+    [
+     "From Alberta",
+     [
+      "Born near Didsbury, Alberta, on 4 December 1908. She founded a sculpture school in Winnipeg in 1936.",
+      "She settled in Bermuda in 1946."
+     ]
+    ],
+    [
+     "The Cathedral",
+     [
+      "In 1958 she won her largest commission: the altar screen for the Anglican Cathedral, with statues of Christ and 14 saints.",
+      "The first statue, of Christ, was dedicated in July 1962."
+     ]
+    ],
+    [
+     "Her death",
+     [
+      "She died on 3 December 1966."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, Byllee Lang",
+     "https://bermudabiographies.bm/Biographies/Biography-Byllee Lang.html"
+    ]
+   ],
+   "fact": "The saints behind the Cathedral altar were carved by a sculptor who came to Bermuda for a six month holiday."
+  },
+  {
+   "id": "people-hunt",
+   "kind": "people",
+   "name": "Alma \"Champ\" Hunt",
+   "parish": "Sandys",
+   "era": "1910 to 1999. Cricketer",
+   "access": "He is buried at St James Church, Somerset.",
+   "kids": "They called him Champ. He was so good at cricket that a club in Scotland sent for him.",
+   "see": "St James Church in Somerset, and Cup Match itself each summer.",
+   "story": "Bermuda's leading cricketer of his day, then for nearly twenty years the man who ran Bermuda cricket.",
+   "sections": [
+    [
+     "Cup Match",
+     [
+      "Born in Somerset on 1 October 1910.",
+      "In 1931 he was the first Cup Match player to score fifty in both innings. In 1932 he took the first Cup Match hat trick."
+     ]
+    ],
+    [
+     "Scotland",
+     [
+      "In April 1934 he joined Aberdeenshire Cricket Club, Bermuda's first professional overseas. He played twice for Scotland in 1938.",
+      "He named his Bermuda house Mannofield after the Aberdeenshire ground."
+     ]
+    ],
+    [
+     "The administrator",
+     [
+      "President of the Bermuda Cricket Board of Control from 1966 to 1984. He proposed the ICC Trophy, first played in 1979.",
+      "Made an OBE in 1977. He died on 5 March 1999."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, Alma Hunt",
+     "https://bermudabiographies.bm/Biographies/Biography-Alma Hunt.html"
+    ]
+   ],
+   "fact": "The first Cup Match hat trick was taken by Champ Hunt in 1932."
+  },
+  {
+   "id": "people-burgess",
+   "kind": "people",
+   "name": "Stanley Burgess",
+   "parish": "Smith's",
+   "era": "1901 to 1984. Marathon runner",
+   "access": "The Bermuda Day half marathon derby is run every Bermuda Day. He is buried at St Mark's Church, Smith's.",
+   "kids": "He won Bermuda's big road race when he was 49 years old, and he was still running it when he was 81.",
+   "see": "The derby route on Bermuda Day. Flatts was his home all his life.",
+   "story": "A fisherman and beekeeper from Flatts who won the Marathon Derby six times.",
+   "sections": [
+    [
+     "The runner",
+     [
+      "Born in Flatts on 10 September 1901.",
+      "He won the unofficial race in 1926, 1927 and 1928, and his first official derby in 1930."
+     ]
+    ],
+    [
+     "Oldest winner",
+     [
+      "He won back to back in 1950 and 1951, aged 49, still the oldest winner.",
+      "He ran his last derby in 1983, about a year before he died on 3 June 1984."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, Stanley Burgess",
+     "https://bermudabiographies.bm/Biographies/Biography-StanleyBurgess.html"
+    ]
+   ],
+   "fact": "Stanley Burgess won the Marathon Derby at 49 and ran it for the last time at 81."
+  },
+  {
+   "id": "people-wade",
+   "kind": "people",
+   "name": "L. Frederick Wade",
+   "parish": "Devonshire",
+   "era": "1939 to 1996. Opposition Leader",
+   "access": "The airport carries his name. He is buried at St John's Church, Pembroke.",
+   "kids": "Bermuda's airport is named after him. He was a lawyer and the leader of his party.",
+   "see": "L.F. Wade International Airport, renamed for him in April 2007.",
+   "story": "Leader of the Progressive Labour Party from 1985 until his death in 1996.",
+   "sections": [
+    [
+     "The Class of 68",
+     [
+      "Born in Pembroke on 28 June 1939.",
+      "He was first elected on 22 May 1968 and sat for Devonshire North for 28 years."
+     ]
+    ],
+    [
+     "Leader",
+     [
+      "He became party leader in November 1985.",
+      "In August 1995 he called on supporters to boycott the independence referendum, which failed."
+     ]
+    ],
+    [
+     "His death",
+     [
+      "He died on 13 August 1996 after collapsing at his door as he left for the airport. He was given full military honours."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Biographies, L. Frederick Wade",
+     "https://bermudabiographies.bm/Biographies/Biography-L. Frederick Wade.html"
+    ]
+   ],
+   "fact": "The man the airport is named for collapsed on his way to it."
+  },
+  {
+   "id": "taste-fish-chowder",
+   "kind": "taste",
+   "name": "Fish chowder",
+   "parish": "All of Bermuda",
+   "era": "The national dish",
+   "access": "On most menus on the island. Lonely Planet's picks are Wahoo's Bistro, the Lobster Pot and the Hog Penny.",
+   "kids": "A dark, peppery fish soup. The grown ups add rum and a hot sauce at the table, so taste it first.",
+   "see": "The two bottles that come with the bowl: black rum and sherry peppers.",
+   "story": "Bermuda's fish chowder is nothing like the creamy white kind. It is a dark, spiced soup of fish stock, fish, vegetables and tomato, finished at the table with a dash of black rum and sherry pepper sauce.",
+   "sections": [
+    [
+     "What goes in",
+     [
+      "Fish stock and fish, with potatoes, tomatoes, onions, carrots, green peppers and celery.",
+      "Gosling's says its Black Seal rum is an essential ingredient.",
+      "Every cook has a recipe, and every cook says theirs is the right one."
+     ]
+    ],
+    [
+     "How to eat it",
+     [
+      "Add the rum and the sherry peppers a little at a time. The peppers are hot."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, Bermudian cuisine",
+     "https://en.wikipedia.org/wiki/Bermudian_cuisine"
+    ],
+    [
+     "Bermuda Tourism Authority, fish and seafood",
+     "https://gotobermuda.com/article/bermudas-cuisine-local-specialties-fish-seafood"
+    ],
+    [
+     "Lonely Planet, what to eat and drink in Bermuda",
+     "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-bermuda"
+    ],
+    [
+     "Gosling's Rum",
+     "https://goslingsrum.com"
+    ]
+   ],
+   "fact": "Bermuda fish chowder is finished at the table with black rum and sherry peppers."
+  },
+  {
+   "id": "taste-codfish-breakfast",
+   "kind": "taste",
+   "name": "Codfish and potatoes",
+   "parish": "All of Bermuda",
+   "era": "Sunday morning",
+   "access": "A Sunday breakfast at local restaurants and takeouts. Lonely Planet names Keith's Kitchen, Sensational Delights and the Spot. Go early.",
+   "kids": "Fish, potato, egg and banana on one plate. It sounds odd and it works: the sweet banana balances the salty fish.",
+   "see": "The plate: salt cod, boiled potatoes, a boiled egg, banana and avocado, with a butter sauce or a tomato and onion sauce.",
+   "story": "The traditional Sunday breakfast: boiled salt cod and potatoes with a hard boiled egg, sliced banana and avocado. It is the meal that says Bermuda more than any other.",
+   "sections": [
+    [
+     "Where it comes from",
+     [
+      "Salt cod came to Bermuda in the 18th century and became a staple.",
+      "The Smithsonian's folklife study traces the plate to several places at once: the codfish was a common food of enslaved people, the potatoes are probably from the British Isles, and the bananas from Africa and the Caribbean.",
+      "The Portuguese style adds a tomato and onion sauce."
+     ]
+    ],
+    [
+     "Leftovers",
+     [
+      "Yesterday's codfish, mashed with potato, thyme and parsley and fried, is the Bermuda fish cake."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, Bermudian cuisine",
+     "https://en.wikipedia.org/wiki/Bermudian_cuisine"
+    ],
+    [
+     "Bermuda Tourism Authority, fish and seafood",
+     "https://gotobermuda.com/article/bermudas-cuisine-local-specialties-fish-seafood"
+    ],
+    [
+     "Lonely Planet, what to eat and drink in Bermuda",
+     "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-bermuda"
+    ],
+    [
+     "Smithsonian Folklife, Bermuda Connections: arts of the kitchen",
+     "https://folklife-media.si.edu/docs/folklife/education_exhibits/resources/Bermuda_Connections_065_080.pdf"
+    ]
+   ],
+   "fact": "The traditional Bermuda Sunday breakfast puts salt cod, potato, egg and banana on the same plate."
+  },
+  {
+   "id": "taste-fish-sandwich",
+   "kind": "taste",
+   "name": "The fish sandwich",
+   "parish": "All of Bermuda",
+   "era": "Any day",
+   "access": "From takeouts to smart restaurants, island wide. Ask anyone which is best and expect an argument.",
+   "kids": "A huge pile of fried fish in bread. One is often enough for two children.",
+   "see": "More fish than bread. Many places serve it on raisin bread with tartar sauce and coleslaw.",
+   "story": "Fried fish piled high between slices of bread, and a menu staple from no frills takeouts to fine dining. Locals judge a kitchen by it.",
+   "sections": [
+    [
+     "How it comes",
+     [
+      "A good one has more fish than anything else.",
+      "Raisin bread is a favourite choice, and it is worth trying before you say no."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, fish and seafood",
+     "https://gotobermuda.com/article/bermudas-cuisine-local-specialties-fish-seafood"
+    ],
+    [
+     "Lonely Planet, what to eat and drink in Bermuda",
+     "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-bermuda"
+    ],
+    [
+     "Chef's Pencil, top 10 foods of Bermuda",
+     "https://www.chefspencil.com/top-10-foods-of-bermuda/"
+    ]
+   ],
+   "fact": "In Bermuda a fish sandwich is often served on raisin bread."
+  },
+  {
+   "id": "taste-cassava-pie",
+   "kind": "taste",
+   "name": "Cassava pie",
+   "parish": "All of Bermuda",
+   "era": "Christmas",
+   "access": "A home dish at Christmas. Some restaurants and bakeries offer it in December, and it turns up as a special side.",
+   "kids": "It looks like cake and it is served with the turkey. It is sweet and savoury at once.",
+   "see": "A dense, golden pie with meat baked inside.",
+   "story": "For Bermudians it is not Christmas without cassava pie: grated cassava, butter, eggs and sugar baked around a filling of pork or chicken, somewhere between a cake and a pie.",
+   "sections": [
+    [
+     "The tradition",
+     [
+      "Wikipedia dates the dish to 1612, the first years of the settlement.",
+      "Cassava was once an everyday food here. Now it is used chiefly for this one pie.",
+      "Every family has its own recipe. A variant made with farine, dried cassava, is called farine pie."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, Bermudian cuisine",
+     "https://en.wikipedia.org/wiki/Bermudian_cuisine"
+    ],
+    [
+     "Lonely Planet, what to eat and drink in Bermuda",
+     "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-bermuda"
+    ],
+    [
+     "Frommer's, food and drink in Bermuda",
+     "https://www.frommers.com/destinations/bermuda/in-depth/food--drink"
+    ]
+   ],
+   "fact": "Cassava pie, Bermuda's Christmas dish, is a sweet pie with pork or chicken baked inside."
+  },
+  {
+   "id": "taste-fishcakes-good-friday",
+   "kind": "taste",
+   "name": "Fish cakes and hot cross buns",
+   "parish": "All of Bermuda",
+   "era": "Good Friday",
+   "access": "Bakeries and takeouts sell both in the days before Easter. Fish cakes are sold all year.",
+   "kids": "A fish cake inside a sweet spiced bun, eaten on the day everyone flies kites.",
+   "see": "The fish cake goes inside the bun, like a burger.",
+   "story": "On Good Friday Bermuda eats codfish cakes in hot cross buns and goes out to fly kites. Sweet bun, salty fish cake: the same idea as the Sunday breakfast.",
+   "sections": [
+    [
+     "The fish cake",
+     [
+      "Salt cod mashed with cooked potato, fresh thyme and parsley, shaped into a patty and fried.",
+      "Lonely Planet says the Bermuda style was invented here over a century ago from leftover codfish breakfast."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, Bermudian cuisine",
+     "https://en.wikipedia.org/wiki/Bermudian_cuisine"
+    ],
+    [
+     "Bermuda Tourism Authority, fish and seafood",
+     "https://gotobermuda.com/article/bermudas-cuisine-local-specialties-fish-seafood"
+    ],
+    [
+     "Lonely Planet, what to eat and drink in Bermuda",
+     "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-bermuda"
+    ]
+   ],
+   "fact": "On Good Friday Bermudians eat codfish cakes inside hot cross buns."
+  },
+  {
+   "id": "taste-old-dishes",
+   "kind": "taste",
+   "name": "Shark hash, mussel pie and Hoppin' John",
+   "parish": "All of Bermuda",
+   "era": "The old dishes",
+   "access": "Hard to find on menus now. Look for them at heritage events and local cook outs.",
+   "kids": "Peas and rice is the easy one to try. Shark hash is for the brave.",
+   "see": "Hoppin' John, black eyed peas and rice, is still a common side.",
+   "story": "The dishes islanders lived on for centuries are fading from menus. Frommer's lists shark hash, mussel pie and Hoppin' John among them.",
+   "sections": [
+    [
+     "What they are",
+     [
+      "Shark hash: minced shark sauteed with spices and served on toast.",
+      "Mussel pie: steamed mussels baked with papaya, onions, potatoes, bacon and curry powder.",
+      "Hoppin' John: black eyed peas and rice."
+     ]
+    ],
+    [
+     "A piece of folklore",
+     [
+      "Frommer's records the old habit of hanging up shark liver oil to forecast the weather."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Frommer's, food and drink in Bermuda",
+     "https://www.frommers.com/destinations/bermuda/in-depth/food--drink"
+    ],
+    [
+     "Wikipedia, Bermudian cuisine",
+     "https://en.wikipedia.org/wiki/Bermudian_cuisine"
+    ],
+    [
+     "Fodor's, Bermuda cuisine",
+     "https://www.fodors.com/world/caribbean/bermuda/experiences/bermuda-cuisine-107469630/"
+    ]
+   ],
+   "fact": "Bermudians once forecast the weather with shark liver oil."
+  },
+  {
+   "id": "taste-rum-swizzle",
+   "kind": "taste",
+   "name": "The rum swizzle",
+   "parish": "Hamilton Parish",
+   "lat": 32.3497,
+   "lon": -64.7127,
+   "approx": true,
+   "era": "Served at the Swizzle Inn since 1932",
+   "access": "Any bar on the island. The Swizzle Inn at 3 Blue Hole Hill, Bailey's Bay, calls itself the home of the drink.",
+   "kids": "A grown ups' drink. The fruit punch without the rum is the children's version.",
+   "see": "The Swizzle Inn's walls and ceiling, covered in visitors' names and business cards.",
+   "story": "Bermuda's national cocktail: two rums, fruit juices, bitters and falernum, stirred until it froths. The Swizzle Inn's motto warns you: swizzle in, swagger out.",
+   "sections": [
+    [
+     "The story",
+     [
+      "The Outerbridge family opened the Swizzle Inn at Bailey's Bay in 1932 and it served its first swizzle that year. The drink's roots go back further.",
+      "The inn's early recipe used Gosling's Black Seal and Barbados rums, orange, pineapple and lemon juice and falernum.",
+      "The Correia family has run the inn since 1962. A second Swizzle Inn in Warwick closed during the pandemic."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Smithsonian Magazine, the story behind the rum swizzle",
+     "https://www.smithsonianmag.com/travel/story-behind-bermudas-rum-swizzle-cocktail-180971701/"
+    ],
+    [
+     "Wikipedia, Rum swizzle",
+     "https://en.wikipedia.org/wiki/Rum_swizzle"
+    ],
+    [
+     "Bermuda Tourism Authority, the rum swizzle",
+     "https://www.gotobermuda.com/index%2ephp/plan/inspiration/article/the-rum-swizzle-bermudas-national-cocktail"
+    ],
+    [
+     "Porthole, a history of Bermuda in three glasses",
+     "https://porthole.com/a-history-of-bermuda-in-three-glasses/"
+    ]
+   ],
+   "fact": "The Swizzle Inn's motto is: swizzle in, swagger out."
+  },
+  {
+   "id": "taste-dark-n-stormy",
+   "kind": "taste",
+   "name": "The Dark 'n Stormy",
+   "parish": "All of Bermuda",
+   "era": "A trademark since 1980",
+   "access": "Any bar on the island.",
+   "kids": "Ginger beer on its own is the children's half of this one, and it has a real kick.",
+   "see": "The rum floated on top of the ginger beer, like a storm cloud.",
+   "story": "Black rum over ginger beer and ice. It is one of very few cocktails with a legal recipe: the name is a Gosling's trademark, so a real one must be made with Gosling's Black Seal.",
+   "sections": [
+    [
+     "The story",
+     [
+      "Gosling's tells it this way: the Royal Naval Officers' Club ran a ginger beer factory on the island, and a splash of the local black rum turned out to be what the ginger beer was missing.",
+      "The name is said to come from a fisherman who called it the colour of a cloud only a fool or a dead man would sail under.",
+      "The first John Gosling landed at St George's in 1806, after 91 days at sea on a ship chartered for America.",
+      "The original was made with Barritt's, the Bermuda ginger beer."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Gosling's Rum",
+     "https://goslingsrum.com"
+    ],
+    [
+     "Wikipedia, Dark 'n' stormy",
+     "https://en.wikipedia.org/wiki/Dark_%27n%27_stormy"
+    ],
+    [
+     "Smithsonian Magazine, the litigious history of the Dark 'n' Stormy",
+     "https://www.smithsonianmag.com/smart-news/surprising-litigious-history-dark-n-stormy-180955518/"
+    ]
+   ],
+   "fact": "The Dark 'n Stormy is a trademark: by law it must be made with Gosling's Black Seal rum."
+  },
+  {
+   "id": "taste-island-fruit",
+   "kind": "taste",
+   "name": "Loquats, Surinam cherries and bay grapes",
+   "parish": "All of Bermuda",
+   "era": "In season",
+   "access": "Growing along roads, trails and garden walls. Ask before you pick from someone's tree.",
+   "kids": "Free fruit, if you know what you are looking at. Pick only what a grown up who knows says is safe.",
+   "see": "Small orange loquats in late winter, ribbed red Surinam cherries, and bunches of bay grapes by the shore.",
+   "story": "Most of Bermuda's food is imported, but some of the best of it grows wild. Loquats, Surinam cherries and bay grapes are the fruit islanders pick as they walk.",
+   "sections": [
+    [
+     "In the kitchen",
+     [
+      "Bay grapes are made into jelly.",
+      "Bermuda also grows its own small sweet bananas, the ones on the codfish plate."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, Bermudian cuisine",
+     "https://en.wikipedia.org/wiki/Bermudian_cuisine"
+    ],
+    [
+     "Frommer's, food and drink in Bermuda",
+     "https://www.frommers.com/destinations/bermuda/in-depth/food--drink"
+    ]
+   ],
+   "fact": "Bay grapes, which grow along Bermuda's shore, are made into jelly."
+  },
+  {
+   "id": "how-good-morning",
+   "kind": "howto",
+   "name": "Say good morning first",
+   "parish": "All of Bermuda",
+   "era": "Every day",
+   "access": "Free, and it opens every door.",
+   "kids": "Say good morning to the bus driver. It is how everyone here does it.",
+   "see": "Listen on any bus: each person greets the driver as they get on.",
+   "story": "The most important rule on the island. Greet people with good morning, good afternoon or good evening before you ask for anything. To ask a question without it is considered abrupt and rude.",
+   "sections": [
+    [
+     "How it works",
+     [
+      "It applies in shops, on buses, at counters and when asking the way.",
+      "A former Governor, asked what newcomers must know, said the most important thing is always to say good morning."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Hamilton Princess, island tips",
+     "https://www.thehamiltonprincess.com/destination/local-tips/"
+    ],
+    [
+     "Wikipedia, Culture of Bermuda",
+     "https://en.wikipedia.org/wiki/Culture_of_Bermuda"
+    ],
+    [
+     "New Resident Guide, island etiquette",
+     "https://issuu.com/ibcoles/docs/newresident_2/21"
+    ]
+   ],
+   "fact": "In Bermuda it is rude to ask for directions without saying good morning first."
+  },
+  {
+   "id": "how-bermuda-shorts",
+   "kind": "howto",
+   "name": "Bermuda shorts and what to wear",
+   "parish": "All of Bermuda",
+   "era": "Every day",
+   "access": "The Hamilton shops sell the shorts and the socks.",
+   "kids": "Look for men in pink or yellow shorts, long socks, a jacket and a tie. That is office dress here.",
+   "see": "Front Street at lunchtime on a working day.",
+   "story": "Bermuda shorts are formal wear here. Worn with knee socks, a blazer and a tie, they are proper dress for the office.",
+   "sections": [
+    [
+     "The rest of the dress code",
+     [
+      "Swimsuits and beachwear are for the beach and the pool, not for town.",
+      "People tend to dress up to go out to dinner.",
+      "Golf courses expect collared shirts."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Hamilton Princess, island tips",
+     "https://www.thehamiltonprincess.com/destination/local-tips/"
+    ],
+    [
+     "Wikipedia, Culture of Bermuda",
+     "https://en.wikipedia.org/wiki/Culture_of_Bermuda"
+    ],
+    [
+     "New Resident Guide, island etiquette",
+     "https://issuu.com/ibcoles/docs/newresident_2/21"
+    ],
+    [
+     "Expat Focus, Bermuda dress and manners",
+     "https://expatfocus.com/?p=1444"
+    ]
+   ],
+   "fact": "In Bermuda, shorts worn with knee socks, a jacket and a tie count as formal dress."
+  },
+  {
+   "id": "how-roof-water",
+   "kind": "howto",
+   "name": "Why the roofs are white: water",
+   "parish": "All of Bermuda",
+   "era": "Every day",
+   "access": "Every house on the island.",
+   "kids": "The roof of your house is a rain catcher. The steps on it slow the water down so it can run into the tank.",
+   "see": "The stepped white roofs, and the gutters leading down into a tank under the house.",
+   "story": "Bermuda has no rivers and no lakes of fresh water. The law requires every house to catch rain on its roof and store it in a tank underneath. That is the water in the tap.",
+   "sections": [
+    [
+     "Living with it",
+     [
+      "Go easy on the water, especially in a dry summer. A tank can run out.",
+      "Hotels ask guests to keep showers short for the same reason."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Hamilton Princess, island tips",
+     "https://www.thehamiltonprincess.com/destination/local-tips/"
+    ],
+    [
+     "Wikivoyage, Bermuda (mirror)",
+     "https://guides.travel.sygic.com/production/en/Bermuda"
+    ],
+    [
+     "SmarterTravel, surprising things about Bermuda",
+     "https://www.smartertravel.com/10-surprising-things-we-love-about-bermuda/"
+    ]
+   ],
+   "fact": "Every Bermuda house must by law catch its own drinking water on its roof."
+  },
+  {
+   "id": "how-money-tipping",
+   "kind": "howto",
+   "name": "Money and tipping",
+   "parish": "All of Bermuda",
+   "era": "Every day",
+   "access": "US dollars are taken everywhere.",
+   "kids": "Bermuda dollars have fish, birds and flowers on them.",
+   "see": "Check the bill for a service charge before you add a tip.",
+   "story": "The Bermuda dollar is worth exactly one US dollar and the two are used side by side. Bermuda notes are not accepted abroad, so spend them before you leave.",
+   "sections": [
+    [
+     "Tipping",
+     [
+      "Many restaurants add a service charge to the bill. Where they have not, guides suggest 15 to 17 percent."
+     ]
+    ],
+    [
+     "Good to know",
+     [
+      "Credit cards are widely accepted.",
+      "You must be 18 to buy or drink alcohol."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Hamilton Princess, island tips",
+     "https://www.thehamiltonprincess.com/destination/local-tips/"
+    ],
+    [
+     "CIA World Factbook, Bermuda travel facts",
+     "https://www.cia.gov/the-world-factbook/countries/bermuda/travel-facts"
+    ],
+    [
+     "Wikivoyage, Bermuda (mirror)",
+     "https://guides.travel.sygic.com/production/en/Bermuda"
+    ]
+   ],
+   "fact": "A Bermuda dollar is worth exactly one US dollar, but it cannot be spent anywhere else."
+  },
+  {
+   "id": "how-taxis",
+   "kind": "howto",
+   "name": "Taxis",
+   "parish": "All of Bermuda",
+   "era": "Fares read December 2026",
+   "access": "Ranks at the airport, the big hotels, Hamilton, St George's and Dockyard. You can also flag one down.",
+   "kids": "Taxi drivers are some of the best tour guides on the island. Ask them about what you are passing.",
+   "see": "The meter. Every taxi has one and the Government sets the rates.",
+   "story": "All taxis are metered at rates set by the Government. The Tourism Authority gives the fare for one to four passengers as $9.20 for the first mile and $3.25 for each mile after.",
+   "sections": [
+    [
+     "The fares",
+     [
+      "A taxi for five to seven passengers: $11.55 for the first mile and $4.25 a mile after.",
+      "By the hour for sightseeing: $60 for one to four passengers, $85 for five to seven.",
+      "Fares are 25 percent higher for a one to four passenger taxi between 10pm and 6am.",
+      "Fares change. Other guides quote different figures, so go by the meter."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, transportation tips",
+     "https://www.gotobermuda.com/plan/inspiration/article/bermuda-transportation-tips-tricks"
+    ]
+   ],
+   "fact": "Bermuda's taxi fares are set by the Government and every taxi runs on a meter."
+  },
+  {
+   "id": "how-scooters-minicars",
+   "kind": "howto",
+   "name": "Scooters and electric minicars",
+   "parish": "All of Bermuda",
+   "era": "Prices read December 2026",
+   "access": "Rental shops island wide. Minicar drivers must be 25 or over, scooter riders 18 or over.",
+   "kids": "The tiny two seat electric cars are the only cars visitors may rent.",
+   "see": "The little two seaters, such as the Renault Twizy, plugged in outside hotels.",
+   "story": "Visitors cannot rent an ordinary car in Bermuda. Since 2017 they have been able to rent a two seat electric minicar, and scooters have been rented for decades.",
+   "sections": [
+    [
+     "What it costs",
+     [
+      "Scooters: about $40 to $60 a day for a single seat, helmet included.",
+      "Electric minicars: about $80 to $130 a day."
+     ]
+    ],
+    [
+     "Before you ride",
+     [
+      "We drive on the left.",
+      "The US Consulate warns that scooter accidents involving visitors are common and can be serious. Narrow roads and stone walls leave little room for a mistake.",
+      "Helmets are compulsory for rider and passenger."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Move to Bermuda, cars, bikes and mopeds",
+     "https://movetobermuda.com/guides/driving-in-bermuda/"
+    ],
+    [
+     "Expat Focus, car rental in Bermuda",
+     "https://www.expatfocus.com/guide/bermuda-car-rental"
+    ],
+    [
+     "Visit Bermuda, transportation",
+     "https://visitbermudanow.com/transportation/"
+    ]
+   ],
+   "fact": "Visitors to Bermuda cannot rent a car, only a scooter or a two seat electric minicar."
+  },
+  {
+   "id": "how-bus-poles",
+   "kind": "howto",
+   "name": "Pink poles and blue poles",
+   "parish": "All of Bermuda",
+   "era": "Every day",
+   "access": "Every bus stop. Routes and times are under Bus and ferry in Explore.",
+   "kids": "Pink goes into town, blue goes out. Easy.",
+   "see": "The colour of the pole at the stop.",
+   "story": "A bus stop with a pink pole is for buses heading into Hamilton. A blue pole is for buses heading out. All but one route starts at the Hamilton terminal.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "Greet the driver as you get on.",
+      "Buses do not take luggage, so they are no use from the airport with suitcases."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikivoyage, Bermuda (mirror)",
+     "https://guides.travel.sygic.com/production/en/Bermuda"
+    ],
+    [
+     "Travellerspoint, Hamilton",
+     "https://guide.travellerspoint.com/Hamilton_(Bermuda)/"
+    ]
+   ],
+   "fact": "At a Bermuda bus stop a pink pole means into Hamilton and a blue pole means out of it."
+  },
+  {
+   "id": "how-harbour-nights",
+   "kind": "howto",
+   "name": "Harbour Nights",
+   "parish": "Pembroke",
+   "lat": 32.2936,
+   "lon": -64.7833,
+   "approx": true,
+   "era": "Wednesdays, May to September",
+   "access": "Free. Front Street, Hamilton, 7pm to 10pm. The 2026 season ran every Wednesday from 13 May to 16 September. Dates for next summer come from the Chamber of Commerce in spring.",
+   "kids": "Gombeys, food stalls and a street with no cars. Go early with little ones, before the crowd.",
+   "see": "The town crier opens the night at 7pm, and the Gombeys dance up the street.",
+   "story": "On summer Wednesdays Front Street is closed to traffic and becomes a street festival of local vendors, artisans, food stalls and performers. The Chamber of Commerce has run it for more than 30 years.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "2026 was its 34th year, and the season was stretched from 16 weeks to 19.",
+      "Bad weather cancels it, so check on the day."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bernews, Harbour Nights 2026",
+     "https://bernews.com/2026/05/first-harbour-nights-event-to-feature-fireworks/"
+    ],
+    [
+     "Bermuda Tourism Authority, Harbour Nights",
+     "https://www.gotobermuda.com/article/harbour-nights-bermudas-weekly-summer-street-party"
+    ],
+    [
+     "The Royal Gazette, a longer Harbour Nights",
+     "https://www.royalgazette.com/?p=513656"
+    ]
+   ],
+   "fact": "Harbour Nights has closed Front Street to traffic on summer Wednesdays for more than 30 years."
+  },
+  {
+   "id": "landmark-st-peters",
+   "kind": "landmark",
+   "name": "St Peter's Church",
+   "parish": "St George's",
+   "lat": 32.3817,
+   "lon": -64.6775,
+   "approx": true,
+   "era": "Founded 1612, oldest parts 1620",
+   "access": "Duke of York Street, St George's. A working church, open to visitors most days. Services on Sunday.",
+   "kids": "People have been coming to church on this spot for more than 400 years.",
+   "see": "The cedar woodwork inside, and the two graveyards.",
+   "story": "The oldest Anglican church in continuous use outside the British Isles. It was established in 1612, the year the town was settled. The oldest parts of the building standing now date from 1620.",
+   "sections": [
+    [
+     "History",
+     [
+      "Bermuda's Parliament held its first meeting here on 1 August 1620, while the State House was being finished.",
+      "It is also styled Their Majesties Chappell.",
+      "The churchyard to the west holds the graves of enslaved and free Black Bermudians.",
+      "It is part of the St George's World Heritage Site."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, St Peter's Church",
+     "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_St._George%27s"
+    ],
+    [
+     "Frommer's, the best historic sites in Bermuda",
+     "https://www.frommers.com/destinations/bermuda/things-to-do/the-best-historic-sites/"
+    ]
+   ],
+   "fact": "Bermuda's Parliament held its very first meeting in St Peter's Church, on 1 August 1620."
+  },
+  {
+   "id": "landmark-state-house",
+   "kind": "landmark",
+   "name": "The State House",
+   "parish": "St George's",
+   "lat": 32.3817,
+   "lon": -64.6757,
+   "approx": true,
+   "era": "1620",
+   "access": "Princess Street, at the top of King Street, St George's. Seen from outside. The Peppercorn Ceremony is held each April.",
+   "kids": "The rent for this building is one peppercorn a year, handed over on a velvet cushion.",
+   "see": "The plain Italian style front, unlike anything else in the town.",
+   "story": "Bermuda's oldest stone building, put up in 1620 as the first purpose built home of the House of Assembly. Parliament met here until the capital moved to Hamilton in 1815.",
+   "sections": [
+    [
+     "The peppercorn",
+     [
+      "Since 1815 the building has been leased to the Freemasons of Lodge St George No. 200. The rent is one peppercorn a year.",
+      "Paying it has become a ceremony with the Governor, the Regiment and the town crier, held each April."
+     ]
+    ],
+    [
+     "The building",
+     [
+      "Governor Nathaniel Butler had it built along Italian lines because he believed Bermuda shared Italy's latitude and climate.",
+      "Frommer's says its mortar was made of turtle oil and lime."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, State House, Bermuda",
+     "https://en.wikipedia.org/wiki/State_House,_Bermuda"
+    ],
+    [
+     "Frommer's, Old State House",
+     "https://www.frommers.com/destinations/bermuda/attractions/old-state-house"
+    ]
+   ],
+   "fact": "The rent on Bermuda's oldest stone building is one peppercorn a year."
+  },
+  {
+   "id": "landmark-unfinished-church",
+   "kind": "landmark",
+   "name": "The Unfinished Church",
+   "parish": "St George's",
+   "lat": 32.3834,
+   "lon": -64.6765,
+   "approx": true,
+   "era": "Begun 1874",
+   "access": "Government Hill Road, at the top of Duke of Kent Street, St George's. Free to see from the path. Its ghost story is under Haunted Bermuda.",
+   "kids": "A church with no roof. Look up and you see sky where the ceiling should be.",
+   "see": "Gothic arches and pillars open to the sky.",
+   "story": "Work on this church began in 1874. It was meant to replace St Peter's. Money ran short and the congregation split, and it was never finished.",
+   "sections": [
+    [
+     "What happened",
+     [
+      "St Peter's was restored instead, and is still in use.",
+      "The roofless shell became one of the most photographed ruins on the island."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Atlas Obscura, the Unfinished Church",
+     "https://atlasobscura.com/places/the-unfinished-church-bermuda"
+    ],
+    [
+     "Frommer's, St George's in one day",
+     "https://www.frommers.com/destinations/bermuda/suggested-itineraries/in-one-day/"
+    ]
+   ],
+   "fact": "The Unfinished Church was begun in 1874 to replace St Peter's and was never completed."
+  },
+  {
+   "id": "landmark-sessions-house",
+   "kind": "landmark",
+   "name": "The Sessions House",
+   "parish": "Pembroke",
+   "lat": 32.2947,
+   "lon": -64.7801,
+   "approx": true,
+   "era": "1819, tower added 1887",
+   "access": "Parliament Street, Hamilton, between Reid and Church Streets. The House of Assembly sits on Fridays when in session, and the public may watch.",
+   "kids": "The Speaker of the House wears a wig and a long black robe.",
+   "see": "The terracotta clock tower and arches.",
+   "story": "Home of the House of Assembly. It was built four years after Hamilton became the capital in 1815. The clock tower and arches were added in 1887 for Queen Victoria's Golden Jubilee.",
+   "sections": [
+    [
+     "Inside",
+     [
+      "The Speaker wears a full wig and a flowing black robe."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "The Bermudian, Dockyard Times: Hamilton",
+     "https://issuu.com/thebermudian/docs/dockyard_times_2015_issuu/23"
+    ],
+    [
+     "Frommer's, Hamilton walking tour",
+     "https://www.frommers.com/destinations/bermuda/suggested-itineraries/in-two-days/"
+    ]
+   ],
+   "fact": "The Sessions House clock tower was added in 1887 for Queen Victoria's Golden Jubilee."
+  },
+  {
+   "id": "landmark-cathedral",
+   "kind": "landmark",
+   "name": "Cathedral of the Most Holy Trinity",
+   "parish": "Pembroke",
+   "lat": 32.2951,
+   "lon": -64.7826,
+   "approx": true,
+   "era": "Consecrated 1911",
+   "access": "Church Street, Hamilton. Free to enter. There is a small charge to climb the tower.",
+   "kids": "Climb the tower: 157 steps to see the whole city and the harbour.",
+   "see": "The view from the top of the tower.",
+   "story": "The Anglican cathedral. It stands where Trinity Church stood until arsonists burned it in 1884. The new building became a cathedral in 1894 and was consecrated in 1911.",
+   "sections": [
+    [
+     "The building",
+     [
+      "Designed by the Scottish architect William Hay.",
+      "Frommer's counts 157 steps to the top of the tower."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, Cathedral of the Most Holy Trinity",
+     "https://en.wikipedia.com/wiki/Bermuda_Cathedral"
+    ],
+    [
+     "Frommer's, Cathedral of the Most Holy Trinity",
+     "https://www.frommers.com/destinations/bermuda/attractions/cathedral-of-the-most-holy-trinity"
+    ],
+    [
+     "Afar, Cathedral of the Most Holy Trinity",
+     "https://www.afar.com/places/cathedral-of-the-most-holy-trinity-hamilton"
+    ]
+   ],
+   "fact": "Hamilton's cathedral stands where an earlier church was burned down by arsonists in 1884."
+  },
+  {
+   "id": "landmark-city-hall",
+   "kind": "landmark",
+   "name": "City Hall and Arts Centre",
+   "parish": "Pembroke",
+   "lat": 32.2956,
+   "lon": -64.7847,
+   "approx": true,
+   "era": "Opened 11 February 1960",
+   "access": "17 Church Street, Hamilton. Free. The Bermuda National Gallery and the Bermuda Society of Arts are upstairs.",
+   "kids": "Look at the tower. The dial on it is not a clock: it shows which way the wind is blowing.",
+   "see": "The white tower with its wind dial, and the galleries upstairs.",
+   "story": "Hamilton's city hall looks like a giant Bermuda cottage. It was designed by the Bermudian architect Wil Onions and opened in 1960, a year after he died.",
+   "sections": [
+    [
+     "How it came about",
+     [
+      "It stands on the site of the Hamilton Hotel, Bermuda's first major hotel, which burned down in December 1955.",
+      "Catherine Browne Tucker left more than $120,000 in 1933 towards a new city hall.",
+      "The Telephone Company and the Sessions House already had clocks, so the designers chose something Bermudian for the tower."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "City of Hamilton, history corner",
+     "https://www.cityofhamilton.bm/about/2023_history_corner.php"
+    ],
+    [
+     "Bermuda Biographies, Wil Onions",
+     "https://bermudabiographies.bm/photo galleries/Wil Onions/Wil Onions.html"
+    ],
+    [
+     "City of Hamilton, about",
+     "https://cityofhamilton.bm/about/"
+    ]
+   ],
+   "fact": "Hamilton's City Hall was built on the site of Bermuda's first big hotel, which burned down in 1955."
+  },
+  {
+   "id": "landmark-perot-post-office",
+   "kind": "landmark",
+   "name": "Perot Post Office",
+   "parish": "Pembroke",
+   "lat": 32.2944,
+   "lon": -64.7861,
+   "approx": true,
+   "era": "1840s",
+   "access": "Queen Street, Hamilton, beside the park that was once the postmaster's garden. Still a working post office.",
+   "kids": "Bermuda's first stamps were made here by hand. Only 11 are known to survive.",
+   "see": "The plain little building, kept much as Perot had it.",
+   "story": "William Bennett Perot, Hamilton's postmaster, made Bermuda's first postage stamps here in 1848. He stamped the words Hamilton Bermuda in a circle and signed each one.",
+   "sections": [
+    [
+     "Why he did it",
+     [
+      "People used to leave letters with pennies for the postage, and the pennies did not always add up.",
+      "Perot also began the first house to house delivery of mail in Hamilton."
+     ]
+    ],
+    [
+     "The stamps now",
+     [
+      "Frommer's says only 11 Perot stamps are known to exist, and that one sold for $135,000 in 1986."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikipedia, postage stamps and postal history of Bermuda",
+     "https://www.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Bermuda"
+    ],
+    [
+     "The Royal Gazette, the Perot stamp",
+     "https://royalgazette.com/?p=145903"
+    ],
+    [
+     "Frommer's, Hamilton walking tour",
+     "https://www.frommers.com/destinations/bermuda/suggested-itineraries/in-two-days/"
+    ]
+   ],
+   "fact": "Only 11 of Bermuda's first postage stamps, made by hand in 1848, are known to exist."
+  },
+  {
+   "id": "landmark-somerset-bridge",
+   "kind": "landmark",
+   "name": "Somerset Bridge",
+   "parish": "Sandys",
+   "lat": 32.2816,
+   "lon": -64.8785,
+   "approx": true,
+   "era": "17th century",
+   "access": "Somerset Road, where Somerset Island meets the main island. Free, any time. Mind the traffic.",
+   "kids": "The gap that opens in this bridge is only wide enough for the mast of a sailing boat.",
+   "see": "The wooden plank in the middle of the road that lifts out.",
+   "story": "Described as the smallest working drawbridge in the world. It links Somerset Island to the rest of Sandys and dates from the 17th century.",
+   "sections": [
+    [
+     "How it works",
+     [
+      "A plank in the middle is lifted by hand so that a sailing boat's mast can pass through."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikivoyage, Sandys Parish",
+     "https://en.wikivoyage.org/wiki/Sandys_Parish"
+    ]
+   ],
+   "fact": "Somerset Bridge is described as the smallest working drawbridge in the world."
+  },
+  {
+   "id": "landmark-st-davids-lighthouse",
+   "kind": "landmark",
+   "name": "St David's Lighthouse",
+   "parish": "St George's",
+   "lat": 32.364,
+   "lon": -64.6515,
+   "approx": true,
+   "era": "Lit 1879",
+   "access": "Lighthouse Hill, St David's. Free to walk up to. The tower itself opens only at times.",
+   "kids": "The red and white striped one. Gibbs Hill, the other lighthouse, is plain white.",
+   "see": "The view over the airport, Castle Harbour and the open Atlantic.",
+   "story": "The lighthouse at the east end of the island, in use since 1879. The wreck of the Pelinaion, a dive site, lies offshore nearby.",
+   "sections": [
+    [
+     "Nearby",
+     [
+      "St David's Battery and Great Head Park, with the Lost at Sea memorial, are a short walk away. Both have cards in Explore."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Wikivoyage, St George's (mirror)",
+     "https://guides.travel.sygic.com/production/en/Saint_George_(Bermuda)"
+    ]
+   ],
+   "fact": "St David's Lighthouse has guided ships at the east end of Bermuda since 1879."
+  },
+  {
+   "id": "pub-guide",
+   "kind": "pubs",
+   "name": "Going out: the guide",
+   "parish": "All of Bermuda",
+   "era": "Any night",
+   "access": "Most nightlife is in and around Hamilton, with pubs at Dockyard, Bailey's Bay and St George's.",
+   "kids": "Most of the pubs here welcome families for lunch and an early dinner.",
+   "see": "Front Street after dark.",
+   "story": "Bermuda's nights are pubs first, clubs second. Hamilton is the centre, with live music and DJs at weekends. Each end of the island has a pub worth the trip.",
+   "sections": [
+    [
+     "Where",
+     [
+      "Hamilton: the Hog Penny on Burnaby Hill and the Robin Hood on Richmond Road, both with cards here.",
+      "Front Street: guides also list Flanagan's Irish Pub, the Docksider and the Pickled Onion. Check they are open before you go.",
+      "Dockyard: the Frog and Onion and Bone Fish.",
+      "East: the Swizzle Inn at Bailey's Bay and the White Horse in St George's."
+     ]
+    ],
+    [
+     "Good to know",
+     [
+      "You must be 18 to drink.",
+      "Buses mostly stop in the early evening, so plan the taxi home."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, where to go out now",
+     "https://www.gotobermuda.com/inspiration/article/bermuda-nightlife-where-go-out-now"
+    ],
+    [
+     "Fodor's, best bars in Bermuda",
+     "https://fodors.com/world/caribbean/bermuda/things-to-do/nightlife"
+    ],
+    [
+     "Frommer's, things to do in Bermuda",
+     "https://www.frommers.com/destinations/bermuda/things-to-do/"
+    ]
+   ],
+   "fact": "Hamilton is the centre of Bermuda's nightlife, but each end of the island has its own famous pub."
+  },
+  {
+   "id": "pub-hog-penny",
+   "kind": "pubs",
+   "name": "The Hog Penny",
+   "parish": "Pembroke",
+   "lat": 32.29314,
+   "lon": -64.78411,
+   "approx": true,
+   "era": "Open since 1957",
+   "access": "5 Burnaby Hill, Hamilton. 441-292-2534. Lunch and dinner daily, with the pub open late.",
+   "kids": "A cosy place for an early pub supper.",
+   "see": "The dark wood booths, and the music most nights.",
+   "story": "Hamilton's best known pub, open since 1957. Fodor's says it was the inspiration for the Boston pub that became the bar in Cheers.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "Live entertainment most nights."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Frommer's, Hog Penny Pub",
+     "https://www.frommers.com/destinations/bermuda/nightlife/hog-penny-pub"
+    ],
+    [
+     "Fodor's, best bars in Bermuda",
+     "https://fodors.com/world/caribbean/bermuda/things-to-do/nightlife"
+    ],
+    [
+     "Bermuda Tourism Authority, Hog Penny",
+     "https://www.gotobermuda.com/taxonomy/term/185"
+    ]
+   ],
+   "fact": "The Hog Penny in Hamilton is said to have inspired the bar in the TV series Cheers."
+  },
+  {
+   "id": "pub-swizzle-inn",
+   "kind": "pubs",
+   "name": "The Swizzle Inn",
+   "parish": "Hamilton Parish",
+   "lat": 32.3497,
+   "lon": -64.7127,
+   "approx": true,
+   "era": "Since 1932",
+   "access": "3 Blue Hole Hill, Bailey's Bay. 441-293-1854. Open daily from 11am.",
+   "kids": "Write your name on the wall. They want you to.",
+   "see": "Walls and ceiling covered in names and business cards.",
+   "story": "It calls itself Bermuda's oldest pub and the home of the rum swizzle. Visitors have been signing its walls since it opened in 1932.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "Read the story of the drink under Taste of de rock.",
+      "Crystal Caves and Blue Hole Park are a few minutes' walk away."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, where to go out now",
+     "https://www.gotobermuda.com/inspiration/article/bermuda-nightlife-where-go-out-now"
+    ],
+    [
+     "Frommer's, the Swizzle Inn",
+     "https://www.frommers.com/destinations/bermuda/nightlife/the-swizzle-inn/"
+    ]
+   ],
+   "fact": "Visitors to the Swizzle Inn are encouraged to write on the walls."
+  },
+  {
+   "id": "pub-frog-and-onion",
+   "kind": "pubs",
+   "name": "The Frog and Onion",
+   "parish": "Sandys",
+   "lat": 32.3247,
+   "lon": -64.8353,
+   "approx": true,
+   "era": "In the 1831 Cooperage",
+   "access": "The Cooperage, Maritime Lane, Royal Naval Dockyard. 441-234-2900. Lunch and dinner daily.",
+   "kids": "Children are welcome, and the fireplace is big enough to stand in.",
+   "see": "The huge fireplace, and the beer brewed on the premises.",
+   "story": "A British style pub in the stone cooperage where barrels were once made for the Royal Navy. It serves the beers of the Dockyard Brewing Company, made next door.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "Pub food and some island dishes.",
+      "The Bermuda Craft Market is in the same building."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, where to go out now",
+     "https://www.gotobermuda.com/inspiration/article/bermuda-nightlife-where-go-out-now"
+    ],
+    [
+     "Wikivoyage, Sandys Parish",
+     "https://en.wikivoyage.org/wiki/Sandys_Parish"
+    ],
+    [
+     "The Royal Gazette, the 16 best bars in Bermuda",
+     "https://www.royalgazette.com/?p=503692"
+    ]
+   ],
+   "fact": "The Frog and Onion pub is in the building where barrels were made for the Royal Navy."
+  },
+  {
+   "id": "pub-white-horse",
+   "kind": "pubs",
+   "name": "The White Horse",
+   "parish": "St George's",
+   "lat": 32.3811,
+   "lon": -64.6766,
+   "approx": true,
+   "era": "A pub since 1930",
+   "access": "8 King's Square, St George's. 441-297-1838. Daily from late morning.",
+   "kids": "Sit on the deck and watch the fish under it.",
+   "see": "The waterside deck on the harbour.",
+   "story": "The pub on King's Square, right on the water. The business dates from 1930 and the building, once called Esten House, from the 18th century.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "A children's menu, and the square and Ordnance Island on the doorstep."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Hotels.com, best nightlife in Bermuda",
+     "https://uk.hotels.com/go/bermuda/best-nightlife-bermuda"
+    ]
+   ],
+   "fact": "The White Horse in St George's has been a pub since 1930, in a house from the 1700s."
+  },
+  {
+   "id": "pub-robin-hood",
+   "kind": "pubs",
+   "name": "The Robin Hood",
+   "parish": "Pembroke",
+   "era": "Any night",
+   "access": "25 Richmond Road, Hamilton, a short walk from Front Street.",
+   "kids": "Pizza on the patio.",
+   "see": "The patio, and a big match on the screens.",
+   "story": "A casual pub popular with locals and expats, known for inexpensive pub food, pizza, a weekly trivia night and sport on nine screens.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "Fodor's recommends the patio under the stars."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, Robin Hood",
+     "https://www.gotobermuda.com/taxonomy/term/185"
+    ],
+    [
+     "Fodor's, best bars in Bermuda",
+     "https://fodors.com/world/caribbean/bermuda/things-to-do/nightlife"
+    ]
+   ],
+   "fact": "The Robin Hood pub in Hamilton runs a weekly trivia night."
+  },
+  {
+   "id": "pub-bone-fish",
+   "kind": "pubs",
+   "name": "Bone Fish Bar and Grill",
+   "parish": "Sandys",
+   "era": "Any day",
+   "access": "6 Dockyard Terrace, Royal Naval Dockyard. 441-234-5151. Lunch and dinner daily.",
+   "kids": "A big outdoor patio with room to move.",
+   "see": "The view across the Great Sound from the patio.",
+   "story": "A Dockyard bar and grill with a large patio for watching the comings and goings. Local fish, Italian dishes, burgers and ribs. It has nothing to do with the American chain of a similar name.",
+   "sections": [
+    [
+     "Nearby",
+     [
+      "Wikivoyage also lists Calico Jack's, a floating bar on a pirate style ship moored at the Dockyard. Check it is there this season."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, where to go out now",
+     "https://www.gotobermuda.com/inspiration/article/bermuda-nightlife-where-go-out-now"
+    ],
+    [
+     "Wikivoyage, Sandys Parish",
+     "https://en.wikivoyage.org/wiki/Sandys_Parish"
+    ]
+   ],
+   "fact": "Bone Fish at Dockyard is not part of the American restaurant chain with a similar name."
+  },
+  {
+   "id": "water-jet-ski",
+   "kind": "onwater",
+   "name": "Jet ski tours",
+   "parish": "All of Bermuda",
+   "era": "Summer season",
+   "access": "Guided tours, booked ahead. Call for prices: they change by season.",
+   "kids": "Children ride as passengers with a grown up driving.",
+   "see": "The Great Sound, with its 60 or so islands, from water level.",
+   "story": "A guided jet ski tour reaches coves, islands and wrecks that are hard to get to any other way. The Great Sound and Hamilton Harbour are the classic route.",
+   "sections": [
+    [
+     "Who runs them",
+     [
+      "BDA Watersports, from Sandys.",
+      "K.S. WaterSports, from Dockyard, Southampton, Hamilton and St George's."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, jet skiing in Bermuda",
+     "https://www.gotobermuda.com/index%2ephp/plan/inspiration/article/jet-skiing-in-bermuda"
+    ],
+    [
+     "Bermuda Tourism Authority, BDA Watersports",
+     "https://gotobermuda.com/profile/bda-watersports/3075"
+    ],
+    [
+     "Bermuda Tourism Authority, K.S. WaterSports",
+     "https://gotobermuda.com/profile/ks-watersports-adventure-tours-rentals/4053"
+    ]
+   ],
+   "fact": "The Great Sound holds about 60 islands, and a jet ski tour is one way to weave between them."
+  },
+  {
+   "id": "water-parasailing",
+   "kind": "onwater",
+   "name": "Parasailing",
+   "parish": "All of Bermuda",
+   "era": "Summer season",
+   "access": "Booked ahead with an operator. Weather decides whether it runs.",
+   "kids": "You take off from the back of the boat and land on it again, so you can stay dry.",
+   "see": "The whole island from above: reefs, forts and all.",
+   "story": "Fly behind a boat under a parachute for a view of the reefs and the island that you otherwise only get from a plane.",
+   "sections": [
+    [
+     "Who runs it",
+     [
+      "K.S. WaterSports lists parasailing among its tours."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, K.S. WaterSports",
+     "https://gotobermuda.com/profile/ks-watersports-adventure-tours-rentals/4053"
+    ],
+    [
+     "Bermuda Tourism Authority, water sports",
+     "https://gotobermuda.com/things-to-do/water-sports"
+    ]
+   ],
+   "fact": "From a parasail you can see Bermuda's reefs laid out like a map."
+  },
+  {
+   "id": "water-glass-bottom",
+   "kind": "onwater",
+   "name": "Glass bottom boats and reef tours",
+   "parish": "All of Bermuda",
+   "era": "Mainly May to October",
+   "access": "Tours leave from Dockyard and Hamilton. Book ahead on cruise ship days.",
+   "kids": "See the reef and the fish without getting wet. Good for small children and grandparents.",
+   "see": "Reefs only a few feet under the glass, and often a wreck.",
+   "story": "The way to see the reef without swimming. Boats with glass panels cruise over the shallow reefs and wrecks, and many stop for a snorkel.",
+   "sections": [
+    [
+     "Who runs them",
+     [
+      "Reef Explorer, a large glass bottom boat.",
+      "Captain Kirk's Coral Reef Adventures, with snorkel, glass bottom and sightseeing tours."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda.com, sightseeing and glass bottom",
+     "https://www.bermuda.com/category/water-sports-2/sightseeing-glass-bottom/"
+    ],
+    [
+     "Visit Bermuda, activities",
+     "https://issuu.com/northsouthnet4/docs/activities_overrun_2023/s/21598576"
+    ]
+   ],
+   "fact": "On a glass bottom boat the top of the reef passes just a few feet under your shoes."
+  },
+  {
+   "id": "water-boat-kayak-rental",
+   "kind": "onwater",
+   "name": "Rent a boat, kayak or paddleboard",
+   "parish": "All of Bermuda",
+   "era": "Summer season",
+   "access": "Rental centres at Dockyard, Somerset, Hamilton, Southampton and St George's. You need no licence for the small self drive boats.",
+   "kids": "The clear kayaks let you watch the fish under your feet.",
+   "see": "The mangroves and coves that have no road to them.",
+   "story": "You can be your own captain. Operators rent small Boston Whalers and pontoon boats by the hour, as well as kayaks and paddleboards.",
+   "sections": [
+    [
+     "Who rents",
+     [
+      "BDA Watersports: Boston Whalers, pontoons, kayaks, paddleboards and clear kayaks.",
+      "K.S. WaterSports: self drive boats and pontoons, and boats with a captain.",
+      "Check the Weather tab's wind and the boat day planner before you go."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, BDA Watersports",
+     "https://gotobermuda.com/profile/bda-watersports/3075"
+    ],
+    [
+     "Bermuda Tourism Authority, K.S. WaterSports",
+     "https://gotobermuda.com/profile/ks-watersports-adventure-tours-rentals/4053"
+    ],
+    [
+     "Bermuda Tourism Authority, 40 greatest outdoor adventures",
+     "https://www.gotobermuda.com/plan/inspiration/list/bermudas-40-greatest-outdoor-adventures"
+    ]
+   ],
+   "fact": "In Bermuda you can rent a small motor boat for the afternoon and captain it yourself."
+  },
+  {
+   "id": "water-fishing-charters",
+   "kind": "onwater",
+   "name": "Fishing charters",
+   "parish": "All of Bermuda",
+   "era": "All year, best in summer",
+   "access": "Half day, three quarter day and full day trips, booked with a captain. Boats leave from several harbours.",
+   "kids": "Reef fishing trips close to shore suit children better than a long day offshore.",
+   "see": "Marlin, tuna and wahoo offshore.",
+   "story": "Bermuda is a serious deep sea fishing ground, with marlin, tuna and wahoo. Charters run all year for half a day or a full day, for beginners and old hands.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "Many captains will fillet your catch for you.",
+      "Shorter reef fishing trips stay inside the reef line."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, 40 greatest outdoor adventures",
+     "https://www.gotobermuda.com/plan/inspiration/list/bermudas-40-greatest-outdoor-adventures"
+    ],
+    [
+     "Visit Bermuda, on the water",
+     "https://issuu.com/northsouthnet4/docs/hamilton_princess/s/21612205"
+    ]
+   ],
+   "fact": "Bermuda's offshore waters hold marlin, tuna and wahoo."
+  },
+  {
+   "id": "made-lili-bermuda",
+   "kind": "made",
+   "name": "Lili Bermuda, the Perfumery",
+   "parish": "St George's",
+   "era": "Since 1928",
+   "access": "Stewart Hall, Queen Street, St George's, with a boutique on Front Street in Hamilton. The perfumery is open to visitors.",
+   "kids": "See how a smell is made, and guess the flowers.",
+   "see": "The little garden, and the perfume recreated from a shipwreck.",
+   "story": "Bermuda's perfume house has made fragrances from the island's flowers since 1928. It works from Stewart Hall, a Bermuda National Trust house in St George's.",
+   "sections": [
+    [
+     "The scents",
+     [
+      "Easter lily, jasmine, oleander and passion flower among them.",
+      "One, Mary Celestia, was recreated from a 150 year old perfume found in the wreck of that name. The wreck has a card under Wrecks."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, local businesses",
+     "https://gotobermuda.com/inspiration/article/local-businesses-international-shipping"
+    ],
+    [
+     "Moon, made in Bermuda",
+     "https://www.hachettebookgroup.com/?p=576888"
+    ],
+    [
+     "Bermuda Tourism Authority, gifts for all five senses",
+     "https://www.gotobermuda.com/inspiration/article/holiday-shopping-bermuda-gifts-all-5-senses"
+    ]
+   ],
+   "fact": "A Bermuda perfume was recreated from a bottle found in a Civil War shipwreck."
+  },
+  {
+   "id": "made-craft-market",
+   "kind": "made",
+   "name": "Bermuda Craft Market",
+   "parish": "Sandys",
+   "lat": 32.3247,
+   "lon": -64.8352,
+   "approx": true,
+   "era": "In the 1831 Cooperage",
+   "access": "The Cooperage, Royal Naval Dockyard. 441-234-3208.",
+   "kids": "Sea glass, cedar and fudge, and the makers are often there working.",
+   "see": "Makers at their benches: sea glass, cedar, jewellery, soap and candles.",
+   "story": "The island's largest permanent craft outlet, in the Dockyard's historic Cooperage. The stalls sell work made here, and the makers are often at them.",
+   "sections": [
+    [
+     "What you will find",
+     [
+      "Sea glass pendants and pink sand jewellery.",
+      "Bermuda cedar ware, candles and handmade soap.",
+      "Bermuda Fudge Company fudge."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Fodor's, best places to shop in Bermuda",
+     "https://www.fodors.com/world/caribbean/bermuda/things-to-do/shopping"
+    ],
+    [
+     "Bermuda.com, the Bermuda Craft Market",
+     "https://www.bermuda.com/?p=22653"
+    ]
+   ],
+   "fact": "Bermuda's biggest craft market is in a building where barrels were made in 1831."
+  },
+  {
+   "id": "made-jon-faulkner",
+   "kind": "made",
+   "name": "Jon Faulkner Gallery",
+   "parish": "Sandys",
+   "era": "Working pottery",
+   "access": "7 Camber Road, Royal Naval Dockyard.",
+   "kids": "You can paint your own piece of pottery here.",
+   "see": "Pots being made and fired on site.",
+   "story": "A pottery and gallery at Dockyard, once called Bermuda Clayworks. Everything is handmade, most of it on the premises, and much of it salt fired.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "You can order a piece made to your own design."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Bermuda Tourism Authority, local businesses",
+     "https://gotobermuda.com/inspiration/article/local-businesses-international-shipping"
+    ],
+    [
+     "Afar, the best shopping on Bermuda",
+     "https://www.afar.com/travel-tips/the-best-shopping-on-bermuda"
+    ],
+    [
+     "Trip101, what to buy in Bermuda",
+     "https://trip101.com/article/what-to-buy-in-bermuda"
+    ]
+   ],
+   "fact": "Most of the pottery sold at the Jon Faulkner Gallery is made on site at Dockyard."
+  },
+  {
+   "id": "made-glassworks-rum-cake",
+   "kind": "made",
+   "name": "Dockyard Glassworks and Bermuda Rum Cake Company",
+   "parish": "Sandys",
+   "era": "Working studio and bakery",
+   "access": "1 Maritime Lane, Royal Naval Dockyard.",
+   "kids": "Watch glass being blown, then try a free taste of cake.",
+   "see": "Glassblowers at the furnace, and rum cakes coming out of the oven.",
+   "story": "Two makers under one roof: a glass studio where you can watch the work, and the bakery of the Bermuda Rum Cake Company, whose cakes are soaked in island rum.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "The rum cakes travel well and come in several flavours."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Trip101, what to buy in Bermuda",
+     "https://trip101.com/article/what-to-buy-in-bermuda"
+    ],
+    [
+     "Afar, the best shopping on Bermuda",
+     "https://www.afar.com/travel-tips/the-best-shopping-on-bermuda"
+    ],
+    [
+     "Frommer's, things to do in Bermuda",
+     "https://www.frommers.com/destinations/bermuda/things-to-do/"
+    ]
+   ],
+   "fact": "At Dockyard you can watch glass being blown and rum cakes being baked in the same building."
+  },
+  {
+   "id": "made-alexandra-mosher",
+   "kind": "made",
+   "name": "Alexandra Mosher Studio Jewellery",
+   "parish": "Pembroke",
+   "era": "Pink sand jewellery",
+   "access": "3 Queen Street, Hamilton. 441-295-3698.",
+   "kids": "Jewellery with real pink sand from the beach inside it.",
+   "see": "The pink sand mosaic at the door.",
+   "story": "Jewellery made with Bermuda's pink sand. Alexandra Mosher began at craft markets and Harbour Nights before opening her own shop.",
+   "sections": [
+    [
+     "Good to know",
+     [
+      "The mosaic at the entrance is by the local artist Nikki Murray-Mason."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Fodor's, best places to shop in Bermuda",
+     "https://www.fodors.com/world/caribbean/bermuda/things-to-do/shopping"
+    ],
+    [
+     "Bermuda Tourism Authority, local businesses",
+     "https://gotobermuda.com/inspiration/article/local-businesses-international-shipping"
+    ]
+   ],
+   "fact": "A Hamilton jeweller sets Bermuda's pink beach sand into her pieces."
+  },
+  {
+   "id": "made-arts-centre",
+   "kind": "made",
+   "name": "Bermuda Arts Centre at Dockyard",
+   "parish": "Sandys",
+   "era": "Gallery and studios",
+   "access": "Maritime Lane, Royal Naval Dockyard.",
+   "kids": "Artists work in the studios here and do not mind being watched.",
+   "see": "Prints and paintings of the island, and artists at work.",
+   "story": "A gallery with working studios, and a rule: it sells only things made in Bermuda. It holds the island's largest selection of Bermuda prints.",
+   "sections": [
+    [
+     "Also in town",
+     [
+      "The Bermuda Society of Arts shows local artists at City Hall in Hamilton."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Visit Bermuda, shopping",
+     "https://issuu.com/northsouthnet4/docs/bermuda_maps_2023/s/19807884"
+    ],
+    [
+     "Bermuda Tourism Authority, gifts for all five senses",
+     "https://www.gotobermuda.com/inspiration/article/holiday-shopping-bermuda-gifts-all-5-senses"
+    ]
+   ],
+   "fact": "The Bermuda Arts Centre at Dockyard sells only things made in Bermuda."
+  },
+  {
+   "id": "pick-toddler-beaches",
+   "kind": "picks",
+   "name": "Best beaches for small children",
+   "parish": "All of Bermuda",
+   "era": "De Rock's picks",
+   "access": "All free. Each has its own card under Beaches.",
+   "kids": "Shallow, calm and with something else to do when the swimming is over.",
+   "see": "Knee deep water and no surf.",
+   "story": "Five beaches where the water stays shallow and calm, picked from De Rock's beach cards.",
+   "sections": [
+    [
+     "The picks",
+     [
+      "Port Royal Cove (Baby Beach), Southampton: knee deep, enclosed by rocks, no surf.",
+      "Shelly Bay, Hamilton Parish: shallow a long way out, with the playground beside it.",
+      "Somerset Long Bay, Sandys: long, shallow and calm, with a playground and a lawn.",
+      "Clearwater Beach and Turtle Bay, St George's: sandy and sheltered, with lifeguards in summer.",
+      "Mangrove Bay, Sandys: calm, easy with a stroller, and ice cream a minute away."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "De Rock's own Explore cards",
+     "https://mkatzsch.github.io/bermuda-hub/#explore"
+    ]
+   ],
+   "fact": "Port Royal Cove at Horseshoe Bay is known as Baby Beach."
+  },
+  {
+   "id": "pick-snorkel-beaches",
+   "kind": "picks",
+   "name": "Best beaches for snorkelling from the sand",
+   "parish": "All of Bermuda",
+   "era": "De Rock's picks",
+   "access": "All free. More spots, with maps, are under Snorkel in Sports.",
+   "kids": "For children who can already swim well. Go in with them.",
+   "see": "Reef you can reach in a few strokes.",
+   "story": "Four beaches where the reef starts close to the shore.",
+   "sections": [
+    [
+     "The picks",
+     [
+      "Church Bay, Southampton: the best easy snorkelling on the island, with reef a few metres out. Check the tide.",
+      "Tobacco Bay, St George's: shallow water inside the rocks. Busy in summer.",
+      "John Smith's Bay, Smith's: reef close in, lifeguards in summer.",
+      "Elbow Beach, public end, Paget: a reef close to the sand."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "De Rock's own Explore cards",
+     "https://mkatzsch.github.io/bermuda-hub/#explore"
+    ]
+   ],
+   "fact": "At Church Bay the reef starts only a few metres from the sand."
+  },
+  {
+   "id": "pick-quiet-beaches",
+   "kind": "picks",
+   "name": "Best beaches when you want it quiet",
+   "parish": "All of Bermuda",
+   "era": "De Rock's picks",
+   "access": "All free, with few or no facilities. Bring water.",
+   "kids": "Room to run, and nobody to mind the noise.",
+   "see": "Sand with nobody on it.",
+   "story": "Five beaches that stay quiet when Horseshoe Bay is full.",
+   "sections": [
+    [
+     "The picks",
+     [
+      "Warwick Long Bay: half a mile of sand, usually nearly empty.",
+      "Stonehole Bay and Chaplin Bay, Warwick: small, quiet, with a natural arch.",
+      "Marley Beach, Warwick: sheltered by reef and missed by visitors.",
+      "Daniel's Head, Sandys: sandy coves, with the bow of the Vixen wreck in view.",
+      "Long Bay, St David's: a locals' beach."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "De Rock's own Explore cards",
+     "https://mkatzsch.github.io/bermuda-hub/#explore"
+    ]
+   ],
+   "fact": "Warwick Long Bay has half a mile of sand and is usually nearly empty."
+  },
+  {
+   "id": "pick-rainy-day",
+   "kind": "picks",
+   "name": "Best for a rainy day",
+   "parish": "All of Bermuda",
+   "era": "De Rock's picks",
+   "access": "Check opening times before you set out.",
+   "kids": "Caves, fish and bowling: none of them mind the rain.",
+   "see": "Things that are under a roof, or under the ground.",
+   "story": "Where to go when the weather turns.",
+   "sections": [
+    [
+     "With children",
+     [
+      "Bermuda Aquarium, Museum and Zoo, Flatts.",
+      "Crystal and Fantasy Caves, Bailey's Bay.",
+      "Warwick Lanes or Strykz for bowling.",
+      "The Youth Library in Hamilton."
+     ]
+    ],
+    [
+     "Without",
+     [
+      "The Bermuda National Gallery, upstairs at City Hall.",
+      "The Masterworks Museum, in the Botanical Gardens.",
+      "The Bermuda Underwater Exploration Institute and its Triangle exhibit.",
+      "The National Museum in the Keep at Dockyard."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "De Rock's own Explore cards",
+     "https://mkatzsch.github.io/bermuda-hub/#explore"
+    ],
+    [
+     "New Resident Guide, a former Governor's picks",
+     "https://issuu.com/ibcoles/docs/newresident_ptp/24"
+    ]
+   ],
+   "fact": "Bermuda's caves are a good wet weather plan: it never rains underground."
+  },
+  {
+   "id": "pick-three-hours-st-georges",
+   "kind": "picks",
+   "name": "Three hours in St George's",
+   "parish": "St George's",
+   "era": "De Rock's picks",
+   "access": "On foot from King's Square. Flat, with cobbles in the alleys.",
+   "kids": "Finish at Tobacco Bay if the swimsuits are in the bag.",
+   "see": "The oldest English town in the New World still lived in.",
+   "story": "A short visit that takes in the best of the old town. Every stop has its own card in Explore.",
+   "sections": [
+    [
+     "The route",
+     [
+      "Start in King's Square and cross to Ordnance Island for the statue of Sir George Somers.",
+      "St Peter's Church, then up to the State House.",
+      "Tucker House or the Globe Museum.",
+      "The back alleys: Shinbone, Featherbed and the rest.",
+      "Up to the Unfinished Church, and on to Tobacco Bay if there is time."
+     ]
+    ],
+    [
+     "Want more?",
+     [
+      "The story walks in Explore go deeper: Rogues and runners, the Sea Venture trail and the Freedom walk."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "De Rock's own Explore cards",
+     "https://mkatzsch.github.io/bermuda-hub/#explore"
+    ]
+   ],
+   "fact": "St George's, settled in 1612, is the oldest surviving English town in the New World."
+  },
+  {
+   "id": "pick-dockyard-day",
+   "kind": "picks",
+   "name": "A day from the cruise ship at Dockyard",
+   "parish": "Sandys",
+   "era": "De Rock's picks",
+   "access": "On foot around Dockyard, then the ferry or the number 7 or 8 bus.",
+   "kids": "The fun golf, the snorkel park and the dolphins are all inside a ten minute walk.",
+   "see": "A fortress, a pub in a barrel works and a ferry ride across the Great Sound.",
+   "story": "One good day for visitors whose ship docks at the Royal Naval Dockyard.",
+   "sections": [
+    [
+     "Morning, on foot",
+     [
+      "The National Museum in the Keep and the Commissioner's House.",
+      "The Craft Market, the Arts Centre, the Glassworks and the pottery.",
+      "Lunch at the Frog and Onion or Bone Fish."
+     ]
+    ],
+    [
+     "Afternoon, pick one",
+     [
+      "The ferry to Hamilton for Front Street, about 20 minutes each way.",
+      "The number 7 bus to Horseshoe Bay.",
+      "The orange route ferry to St George's, when it is running."
+     ]
+    ],
+    [
+     "Good to know",
+     [
+      "Wednesday evening in summer means Harbour Nights in Hamilton."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "De Rock's own Explore cards",
+     "https://mkatzsch.github.io/bermuda-hub/#explore"
+    ],
+    [
+     "Wikivoyage, Sandys Parish",
+     "https://en.wikivoyage.org/wiki/Sandys_Parish"
+    ]
+   ],
+   "fact": "The Royal Naval Dockyard was the Royal Navy's headquarters in the western Atlantic until the 1950s."
+  },
+  {
+   "id": "pick-first-week",
+   "kind": "picks",
+   "name": "New on de rock: your first week",
+   "parish": "All of Bermuda",
+   "era": "De Rock's picks",
+   "access": "Everything here is in De Rock already. This is the order to find it in.",
+   "kids": "Find your nearest playground and your nearest shallow beach first.",
+   "see": "The island, end to end, by ferry and bus.",
+   "story": "Just moved here? Seven things to do in your first week, each of which teaches you something about how the island works.",
+   "sections": [
+    [
+     "The list",
+     [
+      "Say good morning to everyone. See How things work here.",
+      "Ride the ferry to Dockyard and the bus back, to see both shores.",
+      "Eat a codfish breakfast on Sunday and a fish sandwich in the week.",
+      "Find your trash days and the public holidays on the Today tab.",
+      "Walk a stretch of the Railway Trail.",
+      "Compare the grocery stores in Deals before the big shop.",
+      "Play the street name game on the Today tab until you know your parish."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "De Rock's own Explore cards",
+     "https://mkatzsch.github.io/bermuda-hub/#explore"
+    ]
+   ],
+   "fact": "The quickest way to see both shores of Bermuda is the ferry one way and the bus back."
+  },
+  {
+   "id": "story-twain-1877",
+   "kind": "stories",
+   "name": "Bermuda in 1877, as Mark Twain saw it",
+   "parish": "All of Bermuda",
+   "era": "May 1877",
+   "access": "The whole account is free to read on Project Gutenberg: Some Rambling Notes of an Idle Excursion.",
+   "kids": "He said the island had about a million cats and hardly any dogs. Count the cats on your next walk.",
+   "see": "White roofs, clean roads and tame birds. Most of what he noticed is still here.",
+   "story": "Mark Twain sailed from New York on the steamship Bermuda in May 1877 to get away from the mail and the telegraph. He wrote the trip up for the Atlantic Monthly, and it is one of the best descriptions of the island as it was. He called it \"the tidiest country in the world\".",
+   "sections": [
+    [
+     "What he saw",
+     [
+      "Hamilton: a very white town on its hills. The ship came in on a Sunday afternoon to a pier crowded with well dressed Bermudians, Black and white.",
+      "Houses: built of sawn blocks of stone, roofed with slabs of the same and whitewashed thick. He compared the white to the icing on a cake.",
+      "Roads: cut through the white rock and so bright that the glare made walkers sneeze.",
+      "Onions: the pride of the island. People asked the price of onions before they asked for the news, and to call someone an onion was high praise.",
+      "People: polite and friendly, with greetings from everyone he passed on the road.",
+      "Animals: tame birds, few dogs and, by his count, about a million cats."
+     ]
+    ],
+    [
+     "A walk in the country",
+     [
+      "He and his friend set out along the cedar roads and managed to get lost, which he said takes talent in Bermuda.",
+      "His new shoes pinched so badly that he walked home barefoot.",
+      "In St George's he admired a row of cabbage palms that stood like a colonnade, and noted that the town's main business was repairing damaged ships."
+     ]
+    ],
+    [
+     "His verdict",
+     [
+      "The perfect place to loaf and rest. He hoped the telegraph would never arrive to spoil it.",
+      "He came back many times. His later visits are on the card The writers: Twain, O'Neill, Coward and Thurber."
+     ]
+    ],
+    [
+     "The record",
+     [
+      "The account ran in four parts in the Atlantic Monthly from October 1877 to January 1878.",
+      "He wrote to a friend afterwards that he had travelled under an assumed name and been left in peace."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Project Gutenberg, Some Rambling Notes of an Idle Excursion",
+     "https://www.gutenberg.org/ebooks/3182"
+    ],
+    [
+     "Mark Twain Project, letter of 29 May 1877",
+     "https://marktwainproject.org/letters/uccl02509/"
+    ]
+   ],
+   "fact": "Mark Twain wrote in 1877 that Bermudians asked the price of onions before they asked for the news."
+  },
+  {
+   "id": "science-cahowcam",
+   "kind": "science",
+   "name": "The CahowCam: live from a cahow burrow",
+   "parish": "St George's",
+   "era": "Each season, about October to June",
+   "access": "Free to watch at nonsuchisland.com/live-cahow-cam. The picture is in infrared, so it looks black and white. Nonsuch Island itself is closed to casual visitors.",
+   "kids": "A hidden camera inside a real nest, underground. In late winter you can watch a fluffy grey chick being fed.",
+   "see": "The pair arriving at night, the single egg in January, and the chick from late winter.",
+   "story": "Cameras inside the underground nesting burrows of the cahow, Bermuda's national bird, stream live from Nonsuch Island. The 2026 to 2027 season is the fifteenth with a live picture.",
+   "sections": [
+    [
+     "How it works",
+     [
+      "The CahowCams are infrared cameras built by LookBermuda's Nonsuch Expeditions, working with the Department of Environment and Natural Resources.",
+      "They sit in burrows of the colony that was started on Nonsuch by moving chicks there.",
+      "There are three cameras, and a second project films the longtails."
+     ]
+    ],
+    [
+     "This season",
+     [
+      "The season began on 14 October 2026, when one of the CahowCam 1 parents was filmed coming home, two weeks earlier than the long run average.",
+      "A cahow lays one egg a year. In the last season the CahowCam 1 egg was laid on 5 January.",
+      "The feeds run until the chicks leave in June."
+     ]
+    ],
+    [
+     "Read more",
+     [
+      "The cahow's story is on the cards The cahow comeback, David Wingate and Nonsuch Island."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Nonsuch Expeditions, live CahowCam",
+     "https://nonsuchisland.com/live-cahow-cam"
+    ],
+    [
+     "Audubon Magazine, how webcams are helping save a rare seabird",
+     "https://www.audubon.org/magazine/how-webcams-are-helping-scientists-save-one-of-worlds-rarest-seabirds"
+    ],
+    [
+     "The Royal Gazette, drama on Nonsuch Island",
+     "https://www.royalgazette.com/?p=510745"
+    ],
+    [
+     "Cornell Lab, Bermuda petrels",
+     "https://www.allaboutbirds.org/cams/bermuda-petrels/"
+    ]
+   ],
+   "fact": "You can watch Bermuda's national bird on its nest, live, from a camera inside the burrow."
   }
  ],
  "routes": [

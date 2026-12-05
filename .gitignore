@@ -21,3 +21,4 @@ log.txt
 .env
 config.local.*
 node_modules/
+events/data/gazette_candidates.json

@@ -1,10 +1,28 @@
-"""Bermuda Hub orchestrator: one scheduled run for the deals collector and the what's-on planner.
+"""De Rock (formerly Bermuda Hub) orchestrator: one scheduled run for the deals collector and the what's-on planner.
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
-Version: 2.18
-Last Updated: 2026-11-29
+Version: 2.22
+Last Updated: 2026-12-04
 
 Change Log
+  2.22 2026-12-04  On this day (Matt: it is all about clicks and keeping people's interest). Every entry in
+                   onthisday.json can carry "r", a rating from 1 to 5 where 5 is the best and ticks every box, and
+                   "h", a short headline. The Today card now leads with the best rated event of the day, headline
+                   first, and folds the rest under a "More from this day" button. With nothing on the day it
+                   shows the best rated event within a week. Nothing is deleted: a dull entry is rated 1 and
+                   never leads. Usage counts: which entry led, taps on Read the story, More and the timeline.
+  2.21 2026-12-04  On the water moved to Ocean (Matt: it belongs there). Ocean has an On the water button, and the
+                   five cards (jet skis, parasailing, glass bottom boats, rentals, fishing charters) are shown
+                   there in full. The kind is no longer listed among the Explore kinds; search still finds it.
+  2.20 2026-12-04  Explore: seven new kinds, added after comparing De Rock with the travel guides (Matt's ask):
+                   Taste of de rock, How things work here, Landmarks and churches, Pubs and nightlife, On the
+                   water, Made in Bermuda and Best for. 51 cards in events/data/explore.json, each with its own
+                   colour here. Landmarks also count for History near me. Nothing else in the code changed.
+  2.19 2026-12-04  New name (Matt's decision): the app is now called De Rock. Changed where people see it: the
+                   page title ("De Rock: the Bermuda everything app"), the header, the home screen name in the
+                   manifest, the share text and link previews, the GoatCounter page label, and the wording
+                   that said "the Hub". Not changed: the web address, the GitHub repository, the folder, the
+                   scheduled task and the file headers, so every link already shared keeps working.
   2.18 2026-11-29  Street game: the small streets are drawn thicker and brighter. On Matt's phone the main roads
                    stood out and the lanes were hard to see.
   2.17 2026-11-29  Usage counts (Matt's ask): the website can now count visits and what people open, through
@@ -676,12 +694,12 @@ def share_pages() -> None:
     def page(fname, title, desc, target, image):
         url = SHARE_BASE + "s/" + fname
         doc = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-               '<title>%s | Bermuda Hub</title><meta name="description" content="%s">'
-               '<meta property="og:type" content="website"><meta property="og:site_name" content="Bermuda Hub">'
+               '<title>%s | De Rock</title><meta name="description" content="%s">'
+               '<meta property="og:type" content="website"><meta property="og:site_name" content="De Rock">'
                '<meta property="og:title" content="%s"><meta property="og:description" content="%s">'
                '<meta property="og:image" content="%s"><meta property="og:url" content="%s"><meta name="twitter:card" content="summary">'
                '<meta http-equiv="refresh" content="0;url=%s"><script>location.replace(%s)</script></head>'
-               '<body style="font-family:sans-serif;background:#170f3a;color:#fff;padding:24px"><p>%s</p><p><a style="color:#2af0d9" href="%s">Open it in Bermuda Hub</a></p></body></html>'
+               '<body style="font-family:sans-serif;background:#170f3a;color:#fff;padding:24px"><p>%s</p><p><a style="color:#2af0d9" href="%s">Open it in De Rock</a></p></body></html>'
                % (esc(title), esc(desc), esc(title), esc(desc), esc(image), esc(url), esc(target), json.dumps(target), esc(title), esc(target)))
         with open(os.path.join(out, fname), "w", encoding="utf-8") as f:
             f.write(doc)
@@ -846,7 +864,7 @@ def front_door() -> None:
             pages[name] = html_in.replace("</script", "<\\/script")  # keep the embedded page out of its holder tag
     if len(pages) == 2:
         best = best_buys(os.path.join(SITE, "deals.html"))
-        hub = html.replace("<title>Bermuda Hub</title>", "<title>Bermuda Hub</title>" + "".join(
+        hub = html.replace("<title>De Rock: the Bermuda everything app</title>", "<title>De Rock: the Bermuda everything app</title>" + "".join(
             '\n<script type="text/plain" id="page-%s">%s</script>' % (n, pages[n]) for n in ("planner", "deals"))
             + '\n<script type="application/json" id="best-buys">%s</script>' % json.dumps(best, ensure_ascii=False).replace("</", "<\\/")
             + '\n<script type="application/json" id="weather-data">%s</script>' % json.dumps(weather_doc(), ensure_ascii=False).replace("</", "<\\/")
@@ -907,7 +925,7 @@ def write_share_files() -> None:
     icons/icon.png and icons/icon-lights.png (the icon, and the same with Christmas lights, each 1024 pixels
     square); events/data/seasons.json to know whether a "lights" occasion is on today. Without the icon files
     the old icon is drawn here (a dusk sky, a sun and the sea). Without Pillow only the manifest is written."""
-    manifest = {"name": "Bermuda Hub", "short_name": "Bermuda Hub", "description": "The Bermuda everything app",
+    manifest = {"name": "De Rock", "short_name": "De Rock", "description": "The Bermuda everything app",
                 "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#170f3a", "theme_color": "#170f3a",
                 "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
                           {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
@@ -1350,7 +1368,8 @@ def ferry_doc() -> dict:
 def onthisday_doc() -> dict:
     """Dated events in Bermuda's history for the Today tab's "On this day" card.
 
-    Depends on: events/data/onthisday.json (kept by hand, see its "how" note). Empty when the file is missing."""
+    Depends on: events/data/onthisday.json (kept by hand, see its "how" note). Empty when the file is missing.
+    Each event may carry "r" (rating 1 to 5, 5 the best) and "h" (a short headline): the card leads with the best."""
     if not os.path.exists(ONTHISDAY_JSON):
         return {}
     try:
@@ -2723,8 +2742,8 @@ def best_buys(deals_html: str, n: int = 16) -> dict:
 
 
 FRONT = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bermuda Hub</title>
-<meta name="description" content="The Bermuda everything app: what is on, grocery deals, weather, ocean, wind sports and places to explore."><meta name="theme-color" content="#170f3a"><meta name="apple-mobile-web-app-title" content="Bermuda Hub"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:title" content="Bermuda Hub"><meta property="og:description" content="The Bermuda everything app: what is on, grocery deals, weather, ocean, wind sports and places to explore."><meta property="og:image" content="https://mkatzsch.github.io/bermuda-hub/icon-512.png"><meta property="og:url" content="https://mkatzsch.github.io/bermuda-hub/">
+<title>De Rock: the Bermuda everything app</title>
+<meta name="description" content="The Bermuda everything app: what is on, grocery deals, weather, ocean, wind sports and places to explore."><meta name="theme-color" content="#170f3a"><meta name="apple-mobile-web-app-title" content="De Rock"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:title" content="De Rock"><meta property="og:description" content="The Bermuda everything app: what is on, grocery deals, weather, ocean, wind sports and places to explore."><meta property="og:image" content="https://mkatzsch.github.io/bermuda-hub/icon-512.png"><meta property="og:url" content="https://mkatzsch.github.io/bermuda-hub/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Yellowtail&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#170f3a;--ink:#fdf3ff;--line:#4b2d8a;--accent:#2af0d9;--accent-ink:#170f3a}
@@ -3010,6 +3029,9 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
 .tlist li span{font-size:13px;color:#cdbbea}
 .tsb{background:#2af0d9;color:#12062b;border:0;border-radius:999px;padding:10px 16px;font:700 15px inherit;font-family:inherit;margin:6px 8px 0 0;cursor:pointer}
 .tsb.alt{background:transparent;color:#2af0d9;border:1px solid #2af0d9}
+.tcard .toh{font-weight:800;font-size:19px;line-height:1.25;color:#fff}
+#totmore{display:flex;flex-direction:column;gap:8px;padding-top:10px;border-top:1px solid rgba(255,255,255,.18)}
+#totmore[hidden]{display:none}
 .tacts{display:flex;flex-wrap:wrap;gap:6px}
 .tacts span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;border:1.5px solid #4b2d8a}
 .tacts .go{border-color:#2af0d9;color:#2af0d9}.tacts .maybe{border-color:#fff27a;color:#fff27a}.tacts .skip{border-color:#ff4fa3;color:#ff7ab8}
@@ -3280,7 +3302,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
 .xsheet .src a{color:#cdbbea}
 #explore button:focus-visible,#explore a:focus-visible,#explore input:focus-visible{outline:3px solid #ff4fa3;outline-offset:2px}
 </style></head><body><div id="app">
-<header><h1>Bermuda Hub</h1><small>updated {{STAMP}}</small><button type="button" id="hshare">Share</button><button type="button" id="hfind">Search</button><button type="button" id="hbug" hidden>Report</button>
+<header><h1>De Rock</h1><small>updated {{STAMP}}</small><button type="button" id="hshare">Share</button><button type="button" id="hfind">Search</button><button type="button" id="hbug" hidden>Report</button>
 <div class="seg" role="group" aria-label="Pages in this tab"><button data-p="today" aria-pressed="false">Today</button><button data-p="planner" aria-pressed="true">Events</button><button data-p="sports" aria-pressed="false">Sports</button><button data-p="deals" aria-pressed="false">Deals</button><button data-p="list" aria-pressed="false">List</button><button data-p="weather" aria-pressed="false">Weather</button><button data-p="explore" aria-pressed="false">Places</button><button data-p="guide" aria-pressed="false">Field guide</button><button data-p="ocean" aria-pressed="false">Ocean</button><button data-p="transit" aria-pressed="false">Bus &amp; ferry</button></div></header>
 <nav class="tabbar" aria-label="Main tabs"><button type="button" data-g="today" aria-pressed="false">Today</button><button type="button" data-g="whatson" aria-pressed="false">What&#39;s on</button><button type="button" data-g="shop" aria-pressed="false">Shop &amp; eat</button><button type="button" data-g="weather" aria-pressed="false">Weather</button><button type="button" data-g="explore" aria-pressed="false">Explore</button></nav>
 <iframe id="f" src="planner.html" title="page"></iframe>
@@ -3375,7 +3397,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
   // one visit, how the Hub was opened and where it landed
   let mode='browser'; try{if(matchMedia('(display-mode: standalone)').matches)mode='installed'}catch(e){}
   const land=QS&&QS.get('place')?'shared place':QS&&QS.get('event')?'shared event':(location.hash.slice(1,30)||'today');
-  hit('/hub','Bermuda Hub',false); ev('open',mode); ev('land',land);
+  hit('/hub','De Rock',false); ev('open',mode); ev('land',land);
   // pages, sports and places: the main script already reports each one to window.hubUsed
   window.addEventListener('load',()=>{const orig=window.hubUsed; if(typeof orig!=='function')return;
     window.hubUsed=function(k,id,label){try{if(id&&id!=='today')ev(k,id,label?k+': '+label:'')}catch(e){} return orig.apply(this,arguments)}});
@@ -3391,7 +3413,7 @@ h2.w{font:700 21px/1.2 Outfit,"Segoe UI",sans-serif;margin:12px 0 0;color:#fff}
   // a whole Hub search that found nothing, counted once the typing has stopped for two seconds
   let wait=0;
   document.addEventListener('input',e=>{try{const i=e.target; if(!i||!i.closest||!i.closest('#hs'))return; clearTimeout(wait);
-    wait=setTimeout(()=>{try{const q=clean(i.value), n=document.querySelector('#hsr .hsnote'); if(q.length>=3&&n&&n.textContent.indexOf('Nothing in the Hub')===0)ev('search none',q,'no result: '+q)}catch(x){}},2000)}catch(x){}},true);
+    wait=setTimeout(()=>{try{const q=clean(i.value), n=document.querySelector('#hsr .hsnote'); if(q.length>=3&&n&&n.textContent.indexOf('Nothing in De Rock')===0)ev('search none',q,'no result: '+q)}catch(x){}},2000)}catch(x){}},true);
 })();
 </script>
 <script>
@@ -3438,14 +3460,14 @@ window.hubShare=function(btn,title,text,url){
   try{d.showModal()}catch(x){d.setAttribute('open','')}};
 tdSec.addEventListener('click',e=>{const b=e.target.closest('button[data-go]');if(b)go(b.dataset.go)});
 // Share: always the public website address for the tab in view, so a link sent from the artifact still opens for anyone.
-document.getElementById('hshare').addEventListener('click',e=>{window.hubShare(e.currentTarget,'Bermuda Hub','Bermuda Hub, the Bermuda everything app','https://mkatzsch.github.io/bermuda-hub/'+(location.hash||''))});
+document.getElementById('hshare').addEventListener('click',e=>{window.hubShare(e.currentTarget,'De Rock','De Rock, the Bermuda everything app','https://mkatzsch.github.io/bermuda-hub/'+(location.hash||''))});
 // Add to home screen: a one time tip on phones, on the website only, until it is installed or dismissed.
 (function(){const tip=document.getElementById('ttip'), ua=navigator.userAgent||''; let off=false; try{off=localStorage.getItem('hub-tip-home')==='1'}catch(e){}
   const phone=/iPhone|iPad|iPod|Android/i.test(ua), installed=(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
   if(!tip||off||!phone||installed||!location.hostname.endsWith('github.io'))return;
   const ios=/iPhone|iPad|iPod/i.test(ua);
   tip.className='ttip'; tip.hidden=false;
-  tip.innerHTML='<b>Keep the Hub on your home screen</b>'+(ios?'In Safari, tap the Share button at the bottom of the screen, then Add to Home Screen.':'Tap the three dots at the top of the browser, then Add to Home screen.')+'<button type="button" aria-label="Dismiss">×</button>';
+  tip.innerHTML='<b>Keep De Rock on your home screen</b>'+(ios?'In Safari, tap the Share button at the bottom of the screen, then Add to Home Screen.':'Tap the three dots at the top of the browser, then Add to Home screen.')+'<button type="button" aria-label="Dismiss">×</button>';
   tip.querySelector('button').addEventListener('click',()=>{tip.hidden=true;try{localStorage.setItem('hub-tip-home','1')}catch(e){}});})();
 if(wantEvent)window.hubWantEvent=wantEvent;  // the planner page reads this when it loads inside the Hub
 go(p);
@@ -3471,7 +3493,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   const el=document.getElementById('xp'); if(!X||!X.sites||!X.sites.length)return;
   const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const kinds=Object.assign({},X.kinds||{},{turtle:'Turtle sightings'}); let kind='all', q='', map=null, layer=null, pins={}, placing=false, all=false;
-  const COL={trail:'#9fd3ff',turtle:'#3fe0a0',house:'#f7a8ff',grave:'#b8c4d6',fort:'#ffb25e',wreck:'#2af0d9',ruin:'#c9a7ff',beach:'#fff27a',art:'#ff4fa3',park:'#7ff0a8',nature:'#7ff0a8',tattoo:'#ff7a59',science:'#5ad1ff',lionfish:'#ff3b3b',triangle:'#b3ff5a',haunted:'#f2f2f7',island:'#ffd9a0',kiln:'#e9e2c8',stories:'#ffe08a',people:'#ffb3a7',family:'#ff9ecb',arts:'#ffd24a'};
+  const COL={trail:'#9fd3ff',turtle:'#3fe0a0',house:'#f7a8ff',grave:'#b8c4d6',fort:'#ffb25e',wreck:'#2af0d9',ruin:'#c9a7ff',beach:'#fff27a',art:'#ff4fa3',park:'#7ff0a8',nature:'#7ff0a8',tattoo:'#ff7a59',science:'#5ad1ff',lionfish:'#ff3b3b',triangle:'#b3ff5a',haunted:'#f2f2f7',island:'#ffd9a0',kiln:'#e9e2c8',stories:'#ffe08a',people:'#ffb3a7',family:'#ff9ecb',arts:'#ffd24a',taste:'#ffa94d',howto:'#8be9fd',landmark:'#f5c2ff',pubs:'#ffcf5c',onwater:'#4fd8ff',made:'#c8f27a',picks:'#ff8fb1'};
   const col=k=>COL[k]||'#ffffff';
   const cls=s=>/^(no |no,|not |closed|private|by boat only, no)/i.test(s.access)?'no':/look only|look from|from a boat|from the ferry|from the harbour|visible from|seen from|^dive/i.test(s.access+' '+s.kids)?'look':'ok';
   const goWord={ok:'You can go',look:'Look from outside, or a dive',no:'Closed or private'};
@@ -3504,7 +3526,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     +(live?'<div class="xmapbox"><div id="xmap" role="application" aria-label="Map of Bermuda with a pin for each place"></div><span class="xmaphint" id="xmaphint">Loading the map...</span><div class="xbase" id="xbase" role="group" aria-label="Map style" hidden><button type="button" data-b="street">Map</button><button type="button" data-b="sat">Satellite</button></div></div>':'')
     +'<div class="xfindrow"><input id="xfind" type="search" placeholder="Find a place, a parish or a kind" aria-label="Find a place">'+'</div>'
     +'<div class="xkinds" id="xkinds"></div><div class="xcards" id="xcards"></div><p class="wsrc">'+esc(X.note||'')+'</p></div>'
-    +'<div id="xguide" class="xpane" hidden><p class="xlead">What people are seeing in Bermuda, from the sightings islanders and visitors log on iNaturalist. Tap one for its story and where it was last seen.</p><div class="wcard sea gturtle"><h3>Seen a sea turtle?</h3><p>Young green turtles and hawksbills grow up on Bermuda&#39;s seagrass beds and reefs. Log each one you see and it goes on your own map with the date, the time and the spot.</p><div class="acts"><button type="button" id="gturtlelog">Log a turtle sighting</button><a href="tel:+14412932727">Hurt or stranded turtle: call 293-2727, then #999</a></div></div><div class="xchips" id="gchips"></div><div class="xchips" id="gopts"></div><div class="xprog" id="gprog"></div><div class="gcards" id="gcards"></div><p class="wsrc">Sightings, names and photos from iNaturalist (inaturalist.org), limited to confirmed records in Bermuda, saved into the Hub by the morning run. Descriptions from Wikipedia. Photos are shown only where the photographer has shared them under a Creative Commons licence.</p></div>';
+    +'<div id="xguide" class="xpane" hidden><p class="xlead">What people are seeing in Bermuda, from the sightings islanders and visitors log on iNaturalist. Tap one for its story and where it was last seen.</p><div class="wcard sea gturtle"><h3>Seen a sea turtle?</h3><p>Young green turtles and hawksbills grow up on Bermuda&#39;s seagrass beds and reefs. Log each one you see and it goes on your own map with the date, the time and the spot.</p><div class="acts"><button type="button" id="gturtlelog">Log a turtle sighting</button><a href="tel:+14412932727">Hurt or stranded turtle: call 293-2727, then #999</a></div></div><div class="xchips" id="gchips"></div><div class="xchips" id="gopts"></div><div class="xprog" id="gprog"></div><div class="gcards" id="gcards"></div><p class="wsrc">Sightings, names and photos from iNaturalist (inaturalist.org), limited to confirmed records in Bermuda, saved into De Rock by the morning run. Descriptions from Wikipedia. Photos are shown only where the photographer has shared them under a Creative Commons licence.</p></div>';
   // Near me: where the phone is, kept only while the page is open. Distances are straight lines in kilometres.
   let me=null, meDot=null;
   const far=s=>{if(!me||!s.lat||!s.lon)return Infinity;const R=6371,r=Math.PI/180,a=Math.sin((s.lat-me.lat)*r/2),b=Math.sin((s.lon-me.lon)*r/2),h=a*a+Math.cos(me.lat*r)*Math.cos(s.lat*r)*b*b;return 2*R*Math.asin(Math.sqrt(h))};
@@ -3531,12 +3553,12 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     const h=atHome(), kb=document.getElementById('xkinds'), mb=el.querySelector('.xmapbox'); if(!kb)return;
     ['xchips','xprog','xroutes','xcards'].forEach(id=>{const e=document.getElementById(id); if(e)e.style.display=h?'none':''});
     if(mb)mb.style.display=h?'none':''; kb.style.display=h?'':'none';
-    if(h)kb.innerHTML=Object.keys(kinds).filter(k=>nOf(k)).map(k=>'<button type="button" data-k="'+k+'"><i style="background:'+col(k)+'"></i><b>'+esc(kinds[k])+'</b><span>'+nOf(k)+(nOf(k)===1?' place':' places')+'</span></button>').join('')+'<button type="button" data-k="bnt"><i style="background:#fff"></i><b>National Trust</b><span>'+X.sites.filter(s=>s.bnt).length+' places</span></button><button type="button" data-k="all"><i style="background:#ff4fa3"></i><b>Everything</b><span>'+X.sites.length+' places</span></button>';
+    if(h)kb.innerHTML=Object.keys(kinds).filter(k=>nOf(k)&&k!=='onwater').map(k=>'<button type="button" data-k="'+k+'"><i style="background:'+col(k)+'"></i><b>'+esc(kinds[k])+'</b><span>'+nOf(k)+(nOf(k)===1?' place':' places')+'</span></button>').join('')+'<button type="button" data-k="bnt"><i style="background:#fff"></i><b>National Trust</b><span>'+X.sites.filter(s=>s.bnt).length+' places</span></button><button type="button" data-k="all"><i style="background:#ff4fa3"></i><b>Everything</b><span>'+X.sites.length+' places</span></button>';
     if(wasHome===true&&!h&&map)setTimeout(()=>{try{map.invalidateSize();drawPins()}catch(e){}},90);
     wasHome=h;
   }
   function chips(){
-    document.getElementById('xchips').innerHTML='<button type="button" data-k="home" aria-pressed="false">All kinds</button><button type="button" data-k="all" aria-pressed="'+(kind==='all')+'">Everything ('+X.sites.length+')</button>'+Object.keys(kinds).map(k=>'<button type="button" data-k="'+k+'" aria-pressed="'+(kind===k)+'"><i style="background:'+col(k)+'"></i>'+esc(kinds[k])+' ('+X.sites.filter(s=>s.kind===k||(s.also||[]).indexOf(k)>-1).length+')</button>').join('')+'<button type="button" data-k="bnt" aria-pressed="'+(kind==='bnt')+'"><i style="background:#fff"></i>National Trust ('+X.sites.filter(s=>s.bnt).length+')</button>';
+    document.getElementById('xchips').innerHTML='<button type="button" data-k="home" aria-pressed="false">All kinds</button><button type="button" data-k="all" aria-pressed="'+(kind==='all')+'">Everything ('+X.sites.length+')</button>'+Object.keys(kinds).filter(k=>k!=='onwater').map(k=>'<button type="button" data-k="'+k+'" aria-pressed="'+(kind===k)+'"><i style="background:'+col(k)+'"></i>'+esc(kinds[k])+' ('+X.sites.filter(s=>s.kind===k||(s.also||[]).indexOf(k)>-1).length+')</button>').join('')+'<button type="button" data-k="bnt" aria-pressed="'+(kind==='bnt')+'"><i style="background:#fff"></i>National Trust ('+X.sites.filter(s=>s.bnt).length+')</button>';
   }
   function cards(){
     homeView();
@@ -3647,7 +3669,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     try{dlg.showModal()}catch(x){dlg.setAttribute('open','')}
     dlg.scrollTop=0;
     document.getElementById('xclose').onclick=()=>dlg.close();
-    {const sb=document.getElementById('xshare'); if(sb)sb.onclick=()=>window.hubShare(sb,s.name,s.name+(s.parish?', '+s.parish:'')+', on Bermuda Hub','https://mkatzsch.github.io/bermuda-hub/s/p-'+encodeURIComponent(s.id)+'.html')}
+    {const sb=document.getElementById('xshare'); if(sb)sb.onclick=()=>window.hubShare(sb,s.name,s.name+(s.parish?', '+s.parish:'')+', on De Rock','https://mkatzsch.github.io/bermuda-hub/s/p-'+encodeURIComponent(s.id)+'.html')}
     hush(); const sy=document.getElementById('xsay'); if(sy)sy.onclick=()=>{const flat=v=>Array.isArray(v)?v.join('. '):v;say(sy,[s.name+'.',s.era?s.era+'.':'',s.story,s.built&&'Who built it. '+flat(s.built),s.visitors&&'Who has been here. '+flat(s.visitors),s.unique&&'Only here. '+flat(s.unique),s.tidbits&&'Good to know. '+flat(s.tidbits),s.walk&&'The walk. '+flat(s.walk),s.see&&'Look for. '+flat(s.see),s.kids&&'With children. '+flat(s.kids),s.access&&'Getting there. '+flat(s.access)])};
     const dv=document.getElementById('xdive'); if(dv)dv.onclick=()=>dive(s);
     if(hasPhoto.has(id))getPhoto(id).then(b=>{const ph=document.getElementById('xphoto');if(b&&ph){ph.innerHTML='<img alt="Your photo of '+esc(s.name)+'" src="'+URL.createObjectURL(b)+'">';ph.hidden=false}}).catch(()=>{});
@@ -3663,7 +3685,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   const SKIP=['references','external links','see also','notes','bibliography','further reading','sources','citations','footnotes','gallery'];
   async function dive(s){
     const box=document.getElementById('xdeep'), btn=document.getElementById('xdive'); if(!box)return;
-    if(!live){box.hidden=false;btn.hidden=true;box.innerHTML='<p class="src">The deep dive fetches the full article, which this copy of the Hub is not allowed to do. It works on the website: <a href="https://mkatzsch.github.io/bermuda-hub/#explore" target="_blank" rel="noopener" style="color:#2af0d9">mkatzsch.github.io/bermuda-hub</a></p>';return}
+    if(!live){box.hidden=false;btn.hidden=true;box.innerHTML='<p class="src">The deep dive fetches the full article, which this copy of De Rock is not allowed to do. It works on the website: <a href="https://mkatzsch.github.io/bermuda-hub/#explore" target="_blank" rel="noopener" style="color:#2af0d9">mkatzsch.github.io/bermuda-hub</a></p>';return}
     box.hidden=false; btn.disabled=true; btn.textContent='Fetching the history...';
     let out='';
     for(const title of s.wiki){
@@ -3740,7 +3762,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
         if(rest.length)document.getElementById('gprog').innerHTML+='<span style="display:block;margin-top:8px">Not recorded in '+gMonth+', but seen in other months: <b>'+rest.slice(0,6).map(r=>esc(FG.sp[r[0]].n)).join(', ')+'</b>'+(rest.length>6?' and '+(rest.length-6)+' more':'')+'. '+(SEASON[gGroup]?esc(SEASON[gGroup])+' ':'')+'<button type="button" data-w="year" style="background:none;border:0;color:#2af0d9;font:inherit;font-weight:700;padding:6px 0;cursor:pointer">Show all year</button></span>';}
       box.innerHTML=gList.length?gList.map(r=>gCard(r.taxon,r.sp.ph?'guide/'+r.taxon.id+'.jpg':'',r.count)).join(''):'<p class="xlead">Nothing recorded for that choice. Try All year or Everything.</p>';
       return}
-    if(!live){document.getElementById('gprog').innerHTML='';box.innerHTML='<p class="xlead">The Field guide loads live sightings, which this copy of the Hub is not allowed to fetch. It works on the website: <a href="https://mkatzsch.github.io/bermuda-hub/#explore" target="_blank" rel="noopener" style="color:#2af0d9">mkatzsch.github.io/bermuda-hub</a></p>';return}
+    if(!live){document.getElementById('gprog').innerHTML='';box.innerHTML='<p class="xlead">The Field guide loads live sightings, which this copy of De Rock is not allowed to fetch. It works on the website: <a href="https://mkatzsch.github.io/bermuda-hub/#explore" target="_blank" rel="noopener" style="color:#2af0d9">mkatzsch.github.io/bermuda-hub</a></p>';return}
     box.innerHTML='<p class="xlead">Looking up the sightings...</p>';
     try{
       const j=await gget(INAT+'observations/species_counts?place_id='+BDA+'&preferred_place_id='+BDA+'&locale=en&quality_grade=research&per_page=48&iconic_taxa='+gGroup+(gWhen==='month'?'&month='+monthNo:'')+(gOrigin!=='all'?'&'+gOrigin+'=true':''));
@@ -4565,8 +4587,8 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   if(pc){pc.hidden=false; const P=N.power;
     let h='<h3>Power</h3>';
     if(P){const ps=Object.keys(P.parishes||{}).map(k=>esc(k)+' '+P.parishes[k]).join(', ');
-      h+='<p><b>'+(P.total?P.total+' customers without power':'No outages')+'</b> when the Hub last checked, '+esc(at(N.read))+'.</p>'+(ps?'<p class="tmuted">'+ps+'</p>':'')}
-    else h+='<p>The Hub could not read the BELCO outage map this time.</p>';
+      h+='<p><b>'+(P.total?P.total+' customers without power':'No outages')+'</b> when De Rock last checked, '+esc(at(N.read))+'.</p>'+(ps?'<p class="tmuted">'+ps+'</p>':'')}
+    else h+='<p>De Rock could not read the BELCO outage map this time.</p>';
     h+=(N.planned===false?'<p class="tmuted">BELCO lists no planned interruptions.</p>':'<p class="tmuted">BELCO may have planned interruptions listed. Check the link below.</p>');
     h+='<div><a class="tsb" style="display:inline-block;text-decoration:none" href="'+esc(N.belco_map)+'" target="_blank" rel="noopener">Live outage map</a><a class="tsb alt" style="display:inline-block;text-decoration:none" href="'+esc(N.belco_planned)+'" target="_blank" rel="noopener">Planned work</a></div>';
     if(N.belco_frame===true&&location.hostname.endsWith('github.io'))h+='<details><summary style="cursor:pointer;font-weight:700;color:#2af0d9;padding:6px 0">Show the live map here</summary><iframe src="'+esc(N.belco_map)+'" title="BELCO outage map" loading="lazy" style="width:100%;height:440px;border:0;border-radius:14px;background:#fff"></iframe></details>';
@@ -4759,7 +4781,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   function paint(){
     const q=box.querySelector('input').value.trim(), out=box.querySelector('#hsr'), res=find(q); last=[];
     if(!res){out.innerHTML='<p class="hsnote">Type two or more letters. Try a food, a place, a bird, a bus stop or a class.</p>';return}
-    if(!res.length){out.innerHTML='<p class="hsnote">Nothing in the Hub matches that.</p>';return}
+    if(!res.length){out.innerHTML='<p class="hsnote">Nothing in De Rock matches that.</p>';return}
     out.innerHTML=res.map(g=>'<h3>'+g[0]+' <span>'+g[1].length+'</span></h3>'+g[1].slice(0,6).map(x=>{last.push(x);return '<button type="button" data-i="'+(last.length-1)+'"><b>'+esc(x.t)+'</b>'+(x.s?'<span>'+esc(x.s)+'</span>':'')+'</button>'}).join('')+(g[1].length>6?'<p class="hsmore">and '+(g[1].length-6)+' more. Add a word to narrow it down.</p>':'')).join('');
   }
   const fill=(id,val)=>{const el=document.getElementById(id); if(el){el.value=val; el.dispatchEvent(new Event('input',{bubbles:true}))}};
@@ -4774,8 +4796,8 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   }
   function close(){if(box)box.hidden=true}
   function open(){
-    if(!box){box=document.createElement('div'); box.id='hs'; box.setAttribute('role','dialog'); box.setAttribute('aria-label','Search the Hub');
-      box.innerHTML='<div class="hsbar"><input type="search" placeholder="Search the whole Hub" aria-label="Search the whole Hub" autocomplete="off"><button type="button" id="hsx" class="hubx">Close</button></div><div id="hsr"></div>';
+    if(!box){box=document.createElement('div'); box.id='hs'; box.setAttribute('role','dialog'); box.setAttribute('aria-label','Search De Rock');
+      box.innerHTML='<div class="hsbar"><input type="search" placeholder="Search all of De Rock" aria-label="Search all of De Rock" autocomplete="off"><button type="button" id="hsx" class="hubx">Close</button></div><div id="hsr"></div>';
       document.body.appendChild(box);
       box.querySelector('input').addEventListener('input',paint);
       box.querySelector('#hsx').addEventListener('click',close);
@@ -5072,7 +5094,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   html+=dials();
   // The sea has its own tab (Ocean): ships first, then the boat day, sea state, marine forecast and tides.
   let ocean='<h2 class="xtitle">Ocean</h2><p class="xlead">Ships around the island, the boat day, the sea and the tides.</p>'
-    +'<div class="xchips" id="occh" role="group" aria-label="Which part of Ocean">'+[['ships','Ships'],['boat','Boat day'],['beaches','Beaches'],['tides','Tides'],['science','Science'],['all','All']].map(c=>'<button type="button" data-oc="'+c[0]+'" aria-pressed="false">'+c[1]+'</button>').join('')+'</div>';
+    +'<div class="xchips" id="occh" role="group" aria-label="Which part of Ocean">'+[['ships','Ships'],['boat','Boat day'],['water','On the water'],['beaches','Beaches'],['tides','Tides'],['science','Science'],['all','All']].map(c=>'<button type="button" data-oc="'+c[0]+'" aria-pressed="false">'+c[1]+'</button>').join('')+'</div>';
   for(const w of (W.warnings||[]))ocean+='<div class="wwarn">'+esc(w.title)+(w.valid?'<small>'+esc(w.valid)+'</small>':'')+'</div>';
   // Each part of the page sits in a group (class ocg) that the buttons at the top show or hide.
   ocean+='<div class="ocg" data-g="ships"><div id="oships"></div>';
@@ -5130,6 +5152,15 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   ocean+='</div><div class="ocg" data-g="tides">';
   if(tides.length){ocean+='<h2 class="w">Tides at St George&#39;s</h2>'+tideGraph()+'<div class="wtides">'+tides.map(d=>'<div class="wtide"><b>'+esc(d.day)+'</b>'+d.events.map(e=>'<div class="'+(e.kind==='High'?'hi':'')+'">'+esc(e.kind)+' '+esc(e.time)+' <span style="opacity:.6">'+esc(e.ft)+' ft</span></div>').join('')+'</div>').join('')+'</div>';}
   ocean+='</div>';
+  // On the water: jet skis, parasailing, glass bottom boats, rentals and fishing charters. The cards are kept in
+  // explore.json (kind onwater) and shown here in full, so nobody is sent to Explore to read them.
+  (function(){let XO={};try{XO=JSON.parse(document.getElementById('explore-data').textContent)}catch(e){}
+    const ow=(XO.sites||[]).filter(s=>s.kind==='onwater'); if(!ow.length)return;
+    ocean+='<div class="ocg" data-g="water"><h2 class="w">On the water</h2>'+ow.map(s=>'<div class="wcard sea" style="margin-bottom:12px"><h3>'+esc(s.name)+'</h3>'+(s.era?'<p class="hl">'+esc(s.era)+'</p>':'')+'<p>'+esc(s.story||'')+'</p>'
+      +(s.sections||[]).map(c=>'<p style="margin-top:8px"><b>'+esc(c[0])+'</b></p><ul style="margin:4px 0 0;padding-left:20px;font-size:14px;line-height:1.45">'+c[1].map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>').join('')
+      +(s.kids?'<p style="margin-top:8px"><b>With children:</b> '+esc(s.kids)+'</p>':'')+(s.access?'<p style="margin-top:8px"><b>Booking:</b> '+esc(s.access)+'</p>':'')
+      +((s.links||[]).length?'<p class="wsrc" style="margin-top:8px">'+s.links.map(l=>'<a href="'+esc(l[1])+'" target="_blank" rel="noopener">'+esc(l[0])+'</a>').join(' &middot; ')+'</p>':'')+'</div>').join('')
+      +'<p class="wsrc">Operators and seasons were read in December 2026. Call ahead: prices change with the season.</p></div>';})();
   ocean+='<p class="wsrc">Marine forecast and tides from the Bermuda Weather Service, issued '+esc(W.issued)+'. Collected '+esc(W.asof)+'.</p>';
   const ocEl=document.getElementById('oc'); if(ocEl){ocEl.innerHTML=ocean;if(window.hubAE)window.hubAE();if(window.hubBIOS)window.hubBIOS();
     // the buttons at the top: one part at a time, the last pick kept on this phone, a button with nothing behind it hidden
@@ -5167,7 +5198,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   (function(){
     const sb=document.getElementById('oships'), host=location.hostname; if(!sb)return;
     if(!(host.endsWith('github.io')||host==='localhost'||host==='127.0.0.1'||location.protocol==='file:')){
-      sb.innerHTML='<div class="wcard sea"><h3>Ships around Bermuda</h3><p>The live ship map cannot load in this copy of the Hub. It works on the website: <a href="https://mkatzsch.github.io/bermuda-hub/#ocean" target="_blank" rel="noopener" style="color:#2af0d9">mkatzsch.github.io/bermuda-hub</a></p></div>';return}
+      sb.innerHTML='<div class="wcard sea"><h3>Ships around Bermuda</h3><p>The live ship map cannot load in this copy of De Rock. It works on the website: <a href="https://mkatzsch.github.io/bermuda-hub/#ocean" target="_blank" rel="noopener" style="color:#2af0d9">mkatzsch.github.io/bermuda-hub</a></p></div>';return}
     const keep=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}, recall=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
     let shipZoom=recall('hub-ship-zoom')==='7'?'7':'10', shipSrc=recall('hub-ship-src')==='vf'?'vf':'mt';
     sb.innerHTML='<div class="wmap"><h2 class="w" style="margin:0 0 10px">Ships around Bermuda</h2><div class="wrseg" role="group" aria-label="Ship map range" style="margin-bottom:10px"><button type="button" data-z="10">Around the island</button><button type="button" data-z="7">Ships on the way</button><button type="button" data-p="mt">MarineTraffic</button><button type="button" data-p="vf">VesselFinder</button></div><iframe class="wwf" id="wsf" title="Live map of ships around Bermuda"></iframe><p class="wsrc" id="osnote"></p></div>';
@@ -5308,16 +5339,16 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
       local=true; canWrite=true; try{rows=JSON.parse(localStorage.getItem(LKEY)||'[]')||[]}catch(e){rows=[]}
       status.textContent='Your own list, kept on this phone only. Nobody else sees it.'; renderBest(); render(); return}
     db=await claude.use('db');
-    if(!db){status.textContent='Sign in to the Hub link to see the shared list.';return}
+    if(!db){status.textContent='Sign in to the De Rock link to see the shared list.';return}
     const user=await claude.use('user');
     const cw=user?await user.can('data.write'):null;
     canWrite=cw!==false;  // null: not told, keep the inputs and let a refused write decide
-    if(!canWrite)status.textContent='You can see the list but not change it (ask Matt to share the Hub with you as an Editor).';
+    if(!canWrite)status.textContent='You can see the list but not change it (ask Matt to share De Rock with you as an Editor).';
     renderBest(); render();
     let timer=setTimeout(()=>{status.textContent='The list cannot be reached yet; it may be out of date.'},10000);
     db.collection('list').orderBy('ts').limit(300).onSnapshot(snap=>{
       rows=snap.docs.map(d=>Object.assign({id:d.id},d.data()));
-      if(!snap.metadata.fromCache){clearTimeout(timer);status.textContent=canWrite?'Shared with everyone who has the Hub. Tick things off as you shop.':status.textContent}
+      if(!snap.metadata.fromCache){clearTimeout(timer);status.textContent=canWrite?'Shared with everyone who has De Rock. Tick things off as you shop.':status.textContent}
       render();
     },e=>{clearTimeout(timer);status.textContent='The shared list is unavailable right now.';});
   }
@@ -5326,7 +5357,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     if(local){rows.push({id:'l'+Date.now()+Math.floor(Math.random()*1000),name:name.slice(0,80),store:store||'',note:note||'',done:false,ts:Date.now()});saveLocal();render();return}
     if(!db)return;
     try{await db.collection('list').add({name:name.slice(0,80),store:store||'',note:note||'',done:false,ts:Date.now()})}
-    catch(e){if(e&&e.code==='invalid_argument'){canWrite=false;status.textContent='You can see the list but not change it (ask Matt to share the Hub with you as an Editor).';renderBest();render()}else status.textContent='Could not add that just now.'}
+    catch(e){if(e&&e.code==='invalid_argument'){canWrite=false;status.textContent='You can see the list but not change it (ask Matt to share De Rock with you as an Editor).';renderBest();render()}else status.textContent='Could not add that just now.'}
   }
   document.getElementById('ladd').addEventListener('submit',async e=>{e.preventDefault();const n=document.getElementById('lname');const v=n.value.trim();if(!v)return;n.value='';await add(v,document.getElementById('lstore').value,'')});
   bestEl.addEventListener('click',async e=>{const b=e.target.closest('button[data-i]');if(!b)return;const it=BEST.items[+b.dataset.i];b.disabled=true;await add(it.name,it.store,'$'+it.price+' '+it.unit);b.disabled=!canWrite});
@@ -5359,10 +5390,15 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   // On this day: a dated event that falls today, or failing that the nearest one within a week either side
   (function(){const O=read('otd-data'), c=document.getElementById('td-otd'), ev=O.events||[]; if(!c||!ev.length)return;
     const yr=+today.slice(0,4), T=new Date(today+'T12:00:00Z'), gap=e=>Math.round((new Date(yr+'-'+e.d+'T12:00:00Z')-T)/86400000);
-    const hit=ev.filter(e=>gap(e)===0), near=ev.filter(e=>Math.abs(gap(e))<=7&&gap(e)!==0).sort((a,b)=>Math.abs(gap(a))-Math.abs(gap(b)));
+    // "r" is the rating, 1 to 5, 5 the best (3 when an entry has none). The best of the day leads and the rest fold away.
+    // Equal ratings: the one that opens a card goes first, then the more recent.
+    const rate=e=>+e.r||3, key=e=>e.d+' '+e.y, cnt=(g,id)=>{try{if(window.hubCount)window.hubCount(g,id)}catch(z){}};
+    const hit=ev.filter(e=>gap(e)===0).sort((a,b)=>rate(b)-rate(a)||(b.id?1:0)-(a.id?1:0)||b.y-a.y), near=ev.filter(e=>Math.abs(gap(e))<=7&&gap(e)!==0).sort((a,b)=>rate(b)-rate(a)||Math.abs(gap(a))-Math.abs(gap(b)));
     const show=hit.length?hit:near.slice(0,1); if(!show.length)return;
     const when=e=>new Date(yr+'-'+e.d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',timeZone:'UTC'})+' '+e.y;
-    c.hidden=false; c.innerHTML='<h3>'+(hit.length?'On this day':'This week in Bermuda history')+'</h3>'+show.map(e=>'<p><b>'+esc(when(e))+'</b>, '+(yr-e.y)+(yr-e.y===1?' year ago':' years ago')+'</p><p>'+esc(e.t)+'</p>'+(e.id?'<button type="button" class="tsb" data-otd="'+esc(e.id)+'">Read the story</button>':'')).join('')+'<button type="button" id="totl">See the whole timeline</button>';
+    const one=e=>(e.h?'<p class="toh">'+esc(e.h)+'</p>':'')+'<p><b>'+esc(when(e))+'</b>, '+(yr-e.y)+(yr-e.y===1?' year ago':' years ago')+'</p><p>'+esc(e.t)+'</p>'+(e.id?'<button type="button" class="tsb" data-otd="'+esc(e.id)+'" data-k="'+esc(key(e))+'">Read the story</button>':'');
+    c.hidden=false; c.innerHTML='<h3>'+(hit.length?'On this day':'This week in Bermuda history')+'</h3>'+one(show[0])+(show.length>1?'<button type="button" class="tsb alt" id="totm" aria-expanded="false">More from this day ('+(show.length-1)+')</button><div id="totmore" hidden>'+show.slice(1).map(one).join('')+'</div>':'')+'<button type="button" id="totl">See the whole timeline</button>';
+    window.addEventListener('load',()=>cnt('otd-lead',key(show[0])));
     const story=id=>{window.hubGo('explore'); if(window.hubOpenPlace)window.hubOpenPlace(id)};
     // the timeline: every dated event, oldest first, with a button per century
     const dlg=document.getElementById('tldlg'), body=document.getElementById('tlbody'), all=ev.slice().sort((a,b)=>a.y-b.y||(a.d<b.d?-1:a.d>b.d?1:0)), cent=e=>Math.floor(e.y/100)*100;
@@ -5371,8 +5407,9 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
       body.innerHTML='<h2>Bermuda timeline</h2><p class="tmuted">'+all.length+' dated events, oldest first. Pick a century.</p><div class="tlc"><button type="button" data-c="" aria-pressed="'+(cn==null)+'">All</button>'+cs.map(x=>'<button type="button" data-c="'+x+'" aria-pressed="'+(cn===x)+'">'+x+'s</button>').join('')+'</div><ol class="tll">'+list.map(e=>'<li><b>'+e.y+'</b><span>'+esc(dm(e))+'</span><p>'+esc(e.t)+'</p>'+(e.id?'<button type="button" data-otd="'+esc(e.id)+'">Read the story</button>':'')+'</li>').join('')+'</ol>'; dlg.scrollTop=0}
     if(dlg&&body){document.getElementById('tlx').addEventListener('click',()=>dlg.close());
       body.addEventListener('click',x=>{const b=x.target.closest('button'); if(!b)return; if(b.dataset.otd){dlg.close(); story(b.dataset.otd); return} if(b.dataset.c!=null)tl(b.dataset.c===''?null:+b.dataset.c)})}
-    c.addEventListener('click',x=>{const b=x.target.closest('button'); if(!b)return; if(b.dataset.otd){story(b.dataset.otd); return}
-      if(b.id==='totl'&&dlg&&body){tl(null); try{dlg.showModal()}catch(z){dlg.setAttribute('open','')}}});
+    c.addEventListener('click',x=>{const b=x.target.closest('button'); if(!b)return; if(b.dataset.otd){cnt('otd-story',b.dataset.k||b.dataset.otd); story(b.dataset.otd); return}
+      if(b.id==='totm'){const m=document.getElementById('totmore'); if(m){m.hidden=!m.hidden; b.setAttribute('aria-expanded',String(!m.hidden)); if(!m.hidden)cnt('otd-more',show[0].d)} return}
+      if(b.id==='totl'&&dlg&&body){cnt('otd-timeline','open'); tl(null); try{dlg.showModal()}catch(z){dlg.setAttribute('open','')}}});
   })();
   // Daily quiz: one question a day from quiz.json, taken in order, with an easier list for children. The mode, the
   // answers and the runs of days are kept on this phone (key hub-quiz2): {m: 'a' or 'k', a: {d, p, n}, k: {d, p, n}}.
@@ -5423,7 +5460,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
       c.innerHTML='<h3>Street game</h3>'+(done
         ?'<p><b>'+esc(pname)+': '+st.sc.reduce((a,b)=>a+b,0)+' out of '+(st.sc.length*100)+'</b> '+st.sc.map(sq).join('')+'</p><p class="tmuted">'+(st.n>1?st.n+' days in a row. ':'')+(tomorrow?'Tomorrow: '+esc(tomorrow)+'.':'')+'</p><button type="button" data-st="practice">Practice five more</button><button type="button" data-st="share">Share</button>'
         :'<p><b>Today: '+esc(pname)+'.</b> Five streets. Tap where each one is on the map.</p><button type="button" data-st="play">Play</button><p class="tmuted">A new parish every day. Your scores stay on this phone.</p>')}
-    function shareIt(btn){const st=get(); if(!window.hubShare||!st.sc)return; window.hubShare(btn,'Bermuda Hub street game','Bermuda Hub street game, '+pname+': '+st.sc.reduce((a,b)=>a+b,0)+' out of '+(st.sc.length*100)+' '+st.sc.map(sq).join('')+' Can you beat it?','https://mkatzsch.github.io/bermuda-hub/')}
+    function shareIt(btn){const st=get(); if(!window.hubShare||!st.sc)return; window.hubShare(btn,'De Rock street game','De Rock street game, '+pname+': '+st.sc.reduce((a,b)=>a+b,0)+' out of '+(st.sc.length*100)+' '+st.sc.map(sq).join('')+' Can you beat it?','https://mkatzsch.github.io/bermuda-hub/')}
     c.addEventListener('click',e=>{const b=e.target.closest('button[data-st]'); if(!b||!P)return; if(b.dataset.st==='share'){shareIt(b);return} start(b.dataset.st==='practice')});
     // the map: positions are whole metres east and north, drawn north up and fitted to the parish
     const cv=dlg.querySelector('canvas'), ctx=cv.getContext('2d'), head=dlg.querySelector('.sthead'), ask=dlg.querySelector('.stask'), foot=dlg.querySelector('.stfoot');
@@ -5480,7 +5517,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     el.hidden=!top.length; el.innerHTML=top.length?'<h3>Your shortcuts</h3><div class="xchips">'+top.map(u=>'<button type="button" data-uk="'+esc(u.k)+'" data-uid="'+esc(u.id)+'">'+esc(u.l)+'</button>').join('')+'<button type="button" id="tuclr" style="opacity:.6">Clear</button></div>':''}
   let lastPage='today';
   document.addEventListener('click',()=>setTimeout(()=>{const b=document.querySelector('.seg button[aria-pressed=true]'), pg=b?b.dataset.p:''; if(pg&&pg!==lastPage){lastPage=pg; if(pg!=='today')window.hubUsed('page',pg,b.textContent)}},60));
-  home.innerHTML='<button type="button" class="thq" id="thq">Search the whole Hub</button>'
+  home.innerHTML='<button type="button" class="thq" id="thq">Search all of De Rock</button>'
     +(bits.length?'<p class="tbrief">'+bits.map(b=>'<span class="tbw">'+b+'.</span>').join(' ')+'</p>':'')
     +'<div class="tnear" id="tuse" hidden></div>'
     +'<div class="ttiles">'+tiles.map(t=>'<button type="button" data-to="'+(t[0].indexOf('card:')===0?t[0]:'go:'+t[0])+'"><span aria-hidden="true">'+t[1]+'</span>'+t[2]+'</button>').join('')+'</div>';
@@ -5520,7 +5557,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     if(b.id==='thb'){const out=document.getElementById('tnl'); b.textContent='Finding you...';
       // History near me: the forts, ruins, houses, cemeteries, kilns and monuments within a kilometre, nearest first
       navigator.geolocation.getCurrentPosition(p=>{
-        const la=p.coords.latitude, lo=p.coords.longitude, rad=Math.PI/180, HK=['fort','ruin','house','grave','kiln'];
+        const la=p.coords.latitude, lo=p.coords.longitude, rad=Math.PI/180, HK=['fort','ruin','house','grave','kiln','landmark'];
         const km=s=>{const dy=(s.lat-la)*111.2, dx=(s.lon-lo)*111.2*Math.cos(la*rad);return Math.sqrt(dx*dx+dy*dy)};
         const near=(X.sites||[]).filter(s=>s.lat&&s.lon&&s.pin!==false&&(HK.indexOf(s.kind)>-1||String(s.id).indexOf('sight-')===0)).map(s=>({s:s,d:km(s)})).sort((a,b)=>a.d-b.d);
         b.textContent='History near me';
@@ -5528,7 +5565,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
         const close=near.filter(x=>x.d<=1), show=(close.length?close:near).slice(0,8), far=d=>d<1?Math.round(d*100)*10+' m':d.toFixed(1)+' km';
         const line=s=>{const t=String(s.story||''), i=t.indexOf('. '); return i>0&&i<170?t.slice(0,i+1):t.slice(0,150)};
         out.innerHTML='<p class="tmuted">'+(close.length?close.length+(close.length===1?' historic place':' historic places')+' within a kilometre of you.':'Nothing historic within a kilometre. The nearest are:')+'</p><ul>'+show.map(x=>'<li><button type="button" data-id="'+esc(x.s.id)+'">'+esc(x.s.name)+'<small>'+far(x.d)+' away. '+esc(line(x.s))+'</small></button></li>').join('')+'</ul><p class="tmuted">Distances are in a straight line. Your location stays on this phone.</p>';
-      },()=>{b.textContent='History near me';out.innerHTML='<p class="tmuted">The Hub could not get your location. Allow location for this site in your browser settings, then try again.</p>'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
+      },()=>{b.textContent='History near me';out.innerHTML='<p class="tmuted">De Rock could not get your location. Allow location for this site in your browser settings, then try again.</p>'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
       return}
     if(b.id==='tnb'){const out=document.getElementById('tnl'); b.textContent='Finding you...';
       navigator.geolocation.getCurrentPosition(p=>{
@@ -5539,7 +5576,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
         if(!near.length||near[0].d>60){out.innerHTML='<p class="tmuted">You do not seem to be in Bermuda, so there is nothing close by to show.</p>';return}
         const far=d=>d<1?Math.round(d*100)*10+' m':d.toFixed(1)+' km';
         out.innerHTML='<ul>'+near.map(n=>'<li><button type="button" data-id="'+esc(n.s.id)+'">'+esc(n.s.name)+'<small>'+far(n.d)+' away, '+esc((X.kinds||{})[n.s.kind]||n.s.parish||'')+'</small></button></li>').join('')+'</ul><p class="tmuted">Distances are in a straight line. Your location stays on this phone.</p>';
-      },()=>{b.textContent='What is near me?';out.innerHTML='<p class="tmuted">The Hub could not get your location. Allow location for this site in your browser settings, then try again.</p>'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
+      },()=>{b.textContent='What is near me?';out.innerHTML='<p class="tmuted">De Rock could not get your location. Allow location for this site in your browser settings, then try again.</p>'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
     }
   };
   home.addEventListener('click',onTap); if(nearBox)nearBox.addEventListener('click',onTap);

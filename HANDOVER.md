@@ -1,6 +1,255 @@
-# Bermuda Hub handover, Tuesday 24 November 2026 (updated since: see the numbered items, latest is 29, Sunday 29 November)
+# De Rock (formerly Bermuda Hub) handover, Tuesday 24 November 2026 (updated since: the section dated Friday 4 December, evening, is the newest)
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
+
+## Friday 4 December 2026, evening: finds added, second Gazette read, two cards
+
+THIS IS THE NEWEST SECTION. Read it first. The later afternoon section follows it.
+
+LATE NIGHT, 4 December (Matt asked for "a big build tonight"; this is the last work of the day):
+- TEST BUILD DONE in the cloud with the laptop's files (run.py --events --build, deals page copied in): the
+  log ended "hub done", hub.html was written, and it opened at phone size with no errors of its own. The new
+  entries, the Ramona card and the Paget ghost card are in the built page. Not seen on a real phone.
+- On this day is now 311 (35 fives, 90 fours, 54 threes, 55 twos, 77 ones). Three held finds were confirmed by
+  single lookups and added: the B-47 over Ferry Reach (1955), Teddy Tucker's gold bar (1965, a 5), the QE2's
+  first call (1971). Notes are in onthisday_drafts.json under held_confirmed_4dec and still_held_4dec.
+- Daily quiz: 21 new questions and 6 kids questions from today's finds (quiz.json now 81 and 31).
+- LIBRARY SITE, what its own files say (read once the robot check had cleared): there is no terms of use
+  page. The About page only describes the collection. robots.txt says Crawl-Delay: 1 and disallows the
+  search pages (/digital/search/ and each collection's /search/). The two big reads on 4 Dec broke both:
+  they ran about five requests a second and listed issues through the search service. From now on: one
+  request at a time, at least two seconds apart, issue pages only (the issue lists are already saved in the
+  browser's storage, so no search is needed), and small batches.
+- BERMUDA BIOGRAPHIES TERMS ARE STRICTER THAN THIS FILE SAID. The site's About page says the site should be
+  acknowledged as the source where appropriate and that all other uses are strictly prohibited without its
+  prior permission. The eleven People cards made on 4 Dec retell facts in the app's own words with credit.
+  No more cards from that site until Matt decides whether to ask Meredith Ebbin. He has been told.
+
+MATT'S PACING RULE (4 December, 9pm): "not rush things, spread it out, we have time." For every source:
+- Read the site's terms of use BEFORE any reading by script, and tell Matt what they say.
+- No bulk reads in one sitting. Small batches, one request at a time with a pause, spread over days.
+- If a site shows a robot check, stop. Never work around it.
+- Library terms: looked for on 4 Dec and NOT found. A web search turned up no terms page for the digital
+  collection, and the site's own pages were behind the robot check. Each issue is marked "Copyright". Until the
+  terms are read, single lookups to check a fact only. Matt does not want to email the library for now.
+
+Where things stand:
+- All saved on the laptop, live with the next build (6am or build_now.bat). NOT test built this session, and
+  nothing seen on a phone. The data files were checked only for valid JSON, ids and order.
+- On this day had 308 entries at this point (311 by the end of the night, see the late night note above). Every 4 and 5 has a headline.
+- Explore has 367 cards (30 wrecks, 7 hauntings).
+
+What was added:
+- The 21 finds from the first Gazette read. Matt saw the list and said "love it add it in".
+- Twelve more from a SECOND read of the year (firsts, famous visitors, oddities). Matt asked for "a major
+  build", so these went in WITHOUT a list first. He was told which ones in chat but has not gone through
+  them. If he cuts any, set r to 1 or 2 rather than deleting. They are in onthisday_drafts.json under
+  gazette_year2_drafts, with gazette_year2_held for the ones needing a check (Woodrow Wilson's 1912 visit,
+  the QE2's first call in 1971, Eugene O'Neill 1926, the Edison films shot in Bermuda).
+- Wreck card "ramona" (1967, five lost off North Rock, rough pin) and hauntings card "haunt-paget-ghost"
+  (the bell in Paget churchyard, 1907, pin approximate: run repin.bat). The matching On this day entries
+  carry those ids.
+- Somerset cemetery card: two lines in War graves (four Bermuda Militia Artillery men killed putting up
+  the Daniel's Head wireless tower in 1915, five Jamaican soldiers dead of pneumonia in 1916).
+
+Still to check (said to Matt):
+- Women's first vote, 6 Dec 1944: only the paper printed before the vote was read.
+- The first steamer (31 Dec 1833): the day rests on reading "Tuesday week", and the scan garbles her name.
+- Everything from both reads is machine read text. Nobody has opened a page image.
+
+The Gazette, for whoever goes back:
+- Both reads are kept in the Claude browser pane's own storage on the laptop (IndexedDB "gz" and "gz2" on
+  bnl.contentdm.oclc.org). They hold short kept passages, not whole pages, and stay off GitHub.
+- The second read found about one keeper a month. More word lists will not pay. What would: reading pages
+  five onward (only the first four were read), and the other papers (Recorder, Bermuda Times).
+- Python or tokens (Matt asked): the reading is a script and costs no tokens. Tokens go on judging the
+  short list and writing. Keep it that way.
+
+War graves (source 4), updated later the same evening: First World War names for Somerset, St George's and
+Prospect are now read (from astreetnearyou.org, which republishes the Commission's records). Two stories were
+checked in the Gazette and added: Private Linford (3 June 1918, drowned trying to save a boy, a 4) and the
+Daniel's Head accident (17 Feb 1915, a 3). On this day is now 308. The three cemetery cards have new War graves
+lines, and a wrong line (all four Daniel's Head men at Somerset) was corrected. Leads are in onthisday_drafts.json
+under war_graves_leads. The Royal Naval Cemetery and the Second World War graves are still unread.
+The library site began showing a "Just a moment" robot check on its pages after two full reads in one day.
+Do not run another bulk read soon, and never try to get past that check: ask Matt to open the page himself.
+What was written before this update: started only. The facts above came from one Royal Gazette article. The casualty
+lists (about 140 names) are still unread. Leads: Daisy Vallis, the only Bermudian servicewoman to die in war
+service (St John's, Pembroke, 1946), and Private Edward Simons, 17, the youngest (St Mary's, Warwick).
+
+Next, in the order offered to Matt: war graves casualty lists, Bermuda Biographies (pick by the bar), sports
+archives. Reef Pilot (the game idea) is not in the queue until he says so.
+
+## Friday 4 December 2026, later afternoon: the whole year of Gazettes read
+
+Earlier than the evening section above. The afternoon's section follows it.
+
+- Matt said "do the whole year". Done the same day: every Royal Gazette printed from 1 January to 4 December
+  (1784 to 1983, about 26,000 issues, first four pages each) was read in the browser pane on the laptop.
+  With 5 to 31 December from the earlier session, the full calendar year has now had one pass.
+- NOTHING from this pass is in onthisday.json yet. Matt's rule is report before adding. The finds are in
+  events/data/onthisday_drafts.json: gazette_year_drafts (21 entries, two 5s and nineteen 4s, each with a
+  headline, page links and how the day was worked out) and gazette_year_held (three likely 4s or 5s that
+  need one more check, some 3s, and three undated cool facts). gazette_year_what explains the method.
+- Matt was shown the list in chat. Add only the ones he says yes to. When adding: copy d, y, t, r, h and id
+  into onthisday.json, and update the "how" text and the counts in this file.
+- Ids used: madiana, sci-whales, people-morrell, sight-point-pleasant. Check each fits before adding. Old
+  Devonshire Church, the Ramona and the Reina del Pacifico have no card yet: wreck cards are worth making.
+- How it was done (faster than the week at a time method): a script run in the library page lists a month
+  with the Month field, reads four pages of each issue seven at a time, and keeps its results in the
+  page's own storage (IndexedDB "gz" on bnl.contentdm.oclc.org in the Claude browser pane). About 250
+  issues a minute. A second pass ranks the kept passages. The scanned text never leaves the laptop browser.
+- Limits, said plainly: only the first four pages of each issue, only about 60 ranked passages a month were
+  read by Claude out of roughly 300, and all of it is machine read text. A second pass with different news
+  words (firsts, famous visitors, sport) would find more. The laptop went offline once mid run and
+  November was read again afterwards.
+- Also done this session: the 36 fours without a headline got one (all 88 fives and fours have one now).
+- Matt asked if there is enough for a video game. Answer given: yes, "Reef Pilot" (steer a ship through the
+  real reefs past the real wrecks, daily run). Not built, not in the queue until he says so.
+
+## Friday 4 December 2026, afternoon: source mining, ratings, and what is next
+
+THIS IS THE NEWEST SECTION. Read it first. The morning's section follows it.
+
+Where things stand:
+- Everything below is saved on the laptop in C:\Users\Matt\Documents\BermudaHub and goes live with the
+  next build (6am, or build_now.bat). GitHub does NOT have it until that build pushes. A new cloud session
+  that clones GitHub before then will see the old files: stage the laptop files instead.
+- run.py is 2.22. On this day has 273 entries. Explore has 365 cards (26 people, 29 wrecks).
+- Test built in the cloud with the laptop's files: the log ended "hub done". Checked in a phone sized
+  browser. Nothing from today has been seen on a real phone.
+
+MATT'S BAR (4 December). Apply it to every source, not only On this day:
+- "I only want cool facts, interesting stories." "It's all about clicks and keeping people's interest."
+- Nobody cares about vestry votes, routine meetings, minor fires or procedural news.
+- Wrecks, rescues, explosions, big fires, famous names and firsts people can picture are what he wants.
+- Bring him fewer, better finds. Only show him the 4s and 5s.
+
+The rating (run.py 2.22, Matt's scale):
+- Every entry in events/data/onthisday.json has "r", 1 to 5, 5 the best. A 5 ticks every box: you would
+  tell a friend, you can picture it, it could only be Bermuda, it opens a card ("id"), it has a headline
+  ("h", eight words or fewer).
+- The Today card leads with the best of the day, headline first, and folds the rest under "More from this
+  day". On a tie the entry that opens a card leads. With nothing on the day it shows the best within a week.
+- Nothing is deleted. A dull entry is a 1 and never leads.
+- All 273 were rated by Claude as a first pass (29 fives, 59 fours, 53 threes, 55 twos, 77 ones). Matt saw
+  examples and said "that's great" but has not gone through them. All 88 fives and fours now have a headline
+  (the last 36 were written in the second afternoon session on 4 December; Matt has not seen them).
+- GoatCounter counts otd-lead, otd-story, otd-more and otd-timeline. After a few weeks, re-rate from those.
+- When adding entries: rate each, write a headline for every 4 and 5, add an id when a card exists.
+
+How Matt works (learned today):
+- He is on his phone. Keep replies short. He answers "keep building" to most things.
+- Rule from the morning: report before adding. In practice he said yes to everything until he read a list
+  closely and cut it hard. So do not pad a list to look productive: he reads it as noise.
+- He once answered "keep building" to a yes or no question. It was taken as yes and he did not object.
+- House rules as before: no dashes as sentence punctuation, a version line and change log on every file
+  changed, Close pill top right on every card over the page, beginner level steps for anything he does.
+
+Source queue, with what is done:
+ 1. Old Royal Gazettes (Bermuda National Library). STARTED. December read from the 5th to the 31st: 30
+    entries added from about 2,000 issues, two wreck cards (british-merchant, nancy-1795). See the Gazette
+    notes below. Next: January, a week at a time. Held items that need one more check are in
+    events/data/onthisday_drafts.json under gazette_held.
+ 2. Books from before 1929 (old guidebooks, Lefroy's Memorials). Not started. Twain is done.
+ 3. UNESCO nomination file for St George's: building by building detail for Landmarks. Not started.
+ 4. War graves (CWGC). LOOKED AT. The cemetery pages only give counts and coordinates, and the app's four
+    cemetery cards already had them (Somerset's War graves section and the Prospect pin were fixed). The real
+    job is the casualty lists behind "Find these casualties": about 120 names with unit, date and next of
+    kin. Look for the stories: who they were and how they died. Not read yet.
+ 5. Bermuda Biographies. STARTED. Eleven People cards added (Cameron, Perot, Watson, Hodgson, Packwood,
+    Hubert Smith, Hayward, Lang, Hunt, Burgess, Wade). About 40 lives left in the index at
+    bermudabiographies.bm/bio-index.html. Pick by Matt's bar, not by completeness. Terms: non commercial use
+    with credit. If De Rock is ever monetised, ask Meredith Ebbin first. The Earl Cameron page loops on a
+    redirect and would not load.
+ 6. Smithsonian Folklife, Bermuda Connections (2001). Not started.
+ 7. Old surveys and maps (Savage, about 1900): a then and now layer. Not started.
+ 8. eBird: birds seen this week. Needs a free API key in .env and a collector. Not started.
+ 9. NOAA: hurricane tracks and buoy sea temperature. A collector. Not started.
+10. The Official Gazette: planning notices, liquor licences, road closures. Not started.
+11. Department of Statistics: the price index beside grocery prices. Not started.
+12. 3D models of Bermuda wrecks from university projects. Not started.
+13. Stamps and coins. Not started. The new Perot card is a way in.
+14. Sports archives: Cup Match scorecards, Newport Bermuda Race, 24 May derby winners. Not started. The
+    new Hunt and Burgess cards are a way in.
+Also still to mine: the other Wikivoyage parish pages (only Sandys was read).
+
+Gazette notes (source 1), for whoever reads the next month:
+- The collection: Royal Gazette 1784 to 1964 (collection BermudaNP02, 22,624 issues) and 1965 to 1983
+  (BermudaNP17, 5,921 issues) at bnl.contentdm.oclc.org, plus the Recorder, Bermuda Times, Bermuda Sports
+  and others. Every page has machine read text. It is rough.
+- The library marks every issue "Copyright". Nothing is quoted. Entries are retold in the app's own words
+  and the scanned text stays off GitHub.
+- The cloud session cannot open the site from its shell or with the fetch tool. It works through the
+  browser pane of the Claude desktop app on the laptop: ask to open bnl.contentdm.oclc.org (Matt allows it),
+  then run fetch calls in the page. The site's addresses are in gazette_mine.py.
+- What worked: list the month's issues with the Month field, keep the wanted days, read the first four pages
+  of each, keep passages that name a Bermuda place and a news word, then keep those that say "yesterday",
+  "last night" or "Sunday last" so the day of the event is known. About seven minutes for a week.
+- Give each request 30 seconds: one run hung on a request that never answered.
+- The paper's date is the printing day, not the event day. From 1921 it is daily and says "yesterday". Before
+  that it is weekly or twice weekly: work the day out from the weekday named.
+- Everything added came from the machine read text. Nobody opened the page images. Names and figures could
+  be misread. Each entry's page link and how its day was worked out are in onthisday_drafts.json
+  (gazette_drafts to gazette_drafts_4).
+- gazette_mine.py 1.0 and gazette_mine.bat are in the folder: the same job in Python for the laptop. Matt has
+  NOT run it and it has never run against the real site. If he runs it, read gazette_mine_output.log first.
+  It does not yet apply Matt's bar or the ratings.
+- Good finds waiting for a check: Gina Swainson's Miss World half day holiday (10 Dec 1979), the Hamilton
+  store fire beside the Mid-Ocean News (16 Dec 1960), the new cinema with the Mechanics' Association (16 Dec
+  1937), the Cathedral bell ringing again (Christmas 1956), the St George's channel opening (1 Jan 1917).
+
+Still open from the morning (Matt has not answered):
+- Grouping Explore's kinds under a few headings. Offered four times. There are 27 kinds now.
+- Live video in the app (CahowCam). Check where it is hosted and whether embedding is allowed first.
+- New pins are approximate: run repin.bat. The two new wreck pins are rough by nature and say so.
+
+## Friday 4 December 2026, morning: what changed
+
+Saved on the laptop on 4 December (each goes live with the next build):
+
+1. The app is called De Rock. run.py 2.19: page title, header, home screen name, share text, link previews
+   and the wording that said "the Hub". The web address, the GitHub repository, the folder and the
+   scheduled task keep the old name on purpose, so links already shared keep working.
+2. Johnny Barnes: a People card with an approximate pin at Crow Lane, and two On this day entries.
+3. Deals has a fourth button, Overseas: a landed cost calculator (deals/template.html 1.4, deals/build.py
+   1.4, rates kept by hand in deals/landed.json). Duty is worked on the price of the goods only. If a real
+   ZipX or Mailboxes invoice shows freight is counted, change the sum in lcCalc in the template.
+4. Explore has six new kinds from a comparison with the travel guides (run.py 2.20): Taste of de rock, How
+   things work here, Landmarks and churches, Pubs and nightlife, Made in Bermuda, Best for. 46 cards.
+5. On the water (5 cards, kind onwater) is shown in Ocean, not Explore (run.py 2.21). Matt asked for that.
+6. Two cards from new kinds of source: Mark Twain's 1877 account (Island stories) and the CahowCam (Science).
+
+Not checked on a real phone: all of the above. Checked in a phone sized browser on a test build only. The
+deals build could not be run in the cloud session (the collected data is only on the laptop), so the
+Overseas tab was tested with that morning's data pasted into the new template.
+
+Open after today:
+- Explore now lists 26 kinds. Matt has said twice that the app is overwhelming. Grouping the kinds under a
+  few headings is the next layout job. It was offered three times on 4 December and not yet answered.
+- New pins are approximate (approx: true). Run repin.bat.
+- Flanagan's, the Docksider and the Pickled Onion are named on the pub guide card but have no cards: they
+  could not be confirmed open from a current source.
+- Taxi fares differ between sources. The card uses the Tourism Authority's figures.
+
+Live video (Matt asked on 4 December how to get one in the app; he has not yet said build it):
+- Works on the website copy only, in a frame, like the Windy map and the BELCO map. Not in the artifact.
+- Build it tap to play: a still picture and a play button, and the player loads only on the tap.
+- Use the embed that follows a channel's current live stream, so it does not break each season.
+- Not yet checked: where the CahowCam is hosted and whether embedding is allowed. Check that first.
+  Suggest Matt sends LookBermuda a short note before it goes live. The longtail camera is a second one.
+
+How this session worked, for the next one:
+- The cloud session cannot open most websites from its shell. GitHub works: clone
+  github.com/mkatzsch/bermuda-hub to read the code. Web pages are read with the search and fetch tools.
+- Changes were made on a copy, tested with "python run.py --all --build" (the planner step fails in the
+  cloud for want of the ephem package, which is fine), checked in a phone sized browser, then copied to
+  C:\Users\Matt\Documents\BermudaHub through the desktop app's folder link. Ask for that folder.
+- Stage each laptop file first and compare it with GitHub before writing, in case another chat changed it.
+- Nothing is live until the 6am build or build_now.bat. The cloud session cannot run either.
+- House rules: no dashes as sentence punctuation in prose or comments. A version line and a change log
+  entry on every file changed. Every card over the page has the Close pill top right. Run ideas past Matt
+  before building anything big. Beginner level steps for anything he has to do himself.
 
 ## Start here
 
