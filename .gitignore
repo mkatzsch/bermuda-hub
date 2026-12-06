@@ -22,3 +22,8 @@ log.txt
 config.local.*
 node_modules/
 events/data/gazette_candidates.json
+# the usage report and its history: the website is public, the numbers are not
+usage_report.txt
+usage_history.json
+# cards that were taken down, kept locally only
+events/data/removed_*.json

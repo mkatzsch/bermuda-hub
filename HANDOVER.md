@@ -6,6 +6,90 @@ Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
 
 THIS IS THE NEWEST SECTION. Read it first. The later afternoon section follows it.
 
+SUNDAY 6 December, 11am, WOW BUILD STARTED (newest note, the midday note follows):
+- run.py 2.26: "Right now in Bermuda", a living picture at the top of the Today tab (div tlive, classes lv*).
+  Sea at the real tide height, sun or moon in place, ferry crossing while the Blue Route runs, three buttons
+  (daylight, next ferry, research ship). Redraws each minute. Test built and checked by day, dusk and night.
+  Matt saw a mock up first (a Design canvas, "De Rock: a living front page") and said go.
+- Matt added three plugins for design help: UI Design Review, audit-suite, Design. Use them to review screens.
+- Looked at award winners (Awwwards, Webby, Visit Jersey, Aruba, Madeira Ocean Trails). The pattern: a map that
+  is the star, and pictures that carry the story. NEXT IDEAS, not started: pictures on the top stories (need a
+  source with clear rights), an illustrated moving map as Explore's front door, "you are standing on
+  history" as a headline, 3D wrecks. Offered to study four sites closely and bring back ideas.
+- Not yet seen on a real phone. Ask Matt how it feels on his.
+- run.py 2.27, after a design review of the Today tab (UI Design Review plugin): the history card now sits
+  straight under the living picture (it was about 1,800 px down, the likely reason for "shown 15, tapped 0").
+  otd-lead is now counted only when the card is really on screen, so "shown" will read lower from 6 Dec on.
+  STILL OPEN from the review, Matt to decide: the nine tiles repeat the bottom tabs and use emoji as icons;
+  "On today" lists the first five by clock time, so brunches lead; the header gives prime space to "updated",
+  Share and Report; today's lead story has no card to open, so there is nothing to tap but the timeline.
+- run.py 2.28, POP BUILD PART 1 (Matt: "I want all of this, let's do a major build"). Done: press and slide
+  motion, drawn icons on the nine tiles (TI in the page script), the island of lights at the top of Explore
+  (function isle, drawn from the pins), the living picture's headline picks the most pressing thing (last
+  ferry, sunset, sunrise, else tide), the history card shows a photo when its place has one, light buzz on
+  quiz answers and visits (Android only). Test built and tapped through at phone size.
+  POP BUILD PART 2, NOT STARTED, in this order: (1) pictures for the top stories, hand picked from Wikimedia
+  Commons with credits, because the automatic collector is strict by design and found only 37; (2) a stamp
+  book (places visited by group, quiz streak, mosaics, a small celebration); (3) the whole app changing with
+  the island (dusk, rain, storm warning, Cup Match colours); (4) the Today tiles cut to the ones the tabs do
+  not cover and "On today" led by the best, not the earliest; (5) sound, off by default.
+- PICTURES: explore_photos.json holds only 37 photos, and only 2 of the 63 top stories that open a card have
+  one. Filling that in is the next big gain. photos.bat is the collector (Wikimedia Commons, with credits).
+
+SUNDAY 6 December, midday (the later morning note follows):
+- BIOGRAPHY CARDS TAKEN DOWN at Matt's word ("the yes was to take the bios down"). The eleven People cards made
+  from bermudabiographies.bm are out of explore.json (now 356 cards): Cameron, Perot, Watson, Hodgson, Packwood,
+  Hubert Smith, Hayward, Lang, Hunt, Burgess, Wade. Their text is kept on the laptop only, in
+  events/data/removed_people_cards.json (in .gitignore), in case permission ever comes. No email to Meredith
+  Ebbin was sent and Matt did not ask for one: ignore the earlier draft.
+- Five On this day entries lost their card link (Watson twice, Wade twice, Cameron). The entries stay.
+- run.py 2.24: RETIRED_PLACES removes those cards' share pages from site/s and docs/s on the next build.
+- Four other cards only LINK to that site among other sources (sci-mowbray, story-slavery, people-morrell,
+  landmark-city-hall). Left as they are. Matt has been told.
+- GROUPING EXPLORE IS LIVE in run.py 2.25 (Matt saw the picture and said yes). Five groups: History and
+  stories, Sea and shore, Nature and science, Art and culture, Eat drink and do, plus Everything. The groups
+  are EXPLORE_GROUPS in the page script; group taps count as xgroup.
+- NEXT BUILD, Matt's word: "make the wow factor of the app". Offered: a living front page (right now in
+  Bermuda: tide, sun, ship in port, next ferry, animated) with pictures first. Show him a mock up before
+  building. Stays Python for the data, page code for the look.
+- Biographies may come BACK built from several independent sources in the app's own words (Matt asked). Not
+  started: waiting on his go. Likely Watson, Cameron, Wade, Perot only.
+
+SUNDAY 6 December, later morning (the morning note follows):
+- The usage report WORKS against the real GoatCounter (usage.py 1.1, after a 404 on the first try). First real
+  report: 43 opens in four days, On this day shown 15 times and tapped 0.
+- Scheduled task "De Rock morning stats" runs daily at 6:27am Bermuda (after the 6am build, while the laptop is
+  awake). It reads usage_report.txt and sends Matt 60 words or fewer. Read only. If it cannot read the file,
+  the Documents folder needs attaching in the task's settings.
+- Women's vote entry (6 Dec 1944) dropped to r 3 at Matt's word. Still unconfirmed.
+- The library site's robot check came BACK on 6 Dec after a handful of single lookups: the page lookups
+  returned a web page in place of data. Stopped at once. Leave that site alone for at least a week.
+- Matt's answers to the open queue: Bermuda Biographies "yes" meant TAKE THE CARDS DOWN (first misread as
+  ask Meredith Ebbin; see the midday note); CahowCam "check" (done: it is run by Nonsuch Expeditions / LookBermuda and streams
+  through YouTube; Cornell stopped carrying it in Oct 2024; permission not yet asked); grouping Explore's
+  kinds was explained again and is still undecided; the castaway building game is "not now".
+- 3D wrecks: the Bermuda 100 Challenge (UC San Diego with LookBermuda). Site and terms not read yet. LookBermuda
+  is behind both this and the CahowCam, so one ask could cover both.
+
+SUNDAY 6 December, morning (newest note):
+- USAGE REPORT built (Matt: "how can I automate getting results to me"). New files usage.py 1.0 and usage.bat;
+  run.py is 2.23 and calls usage.py once a day on a collecting run (or with --usage). It reads 14 days from
+  GoatCounter's API and writes usage_report.txt in plain words (opens per day, On this day shown against
+  tapped, most used areas, countries), with a copy in OneDrive\BermudaHub-backup as "De Rock usage report.txt".
+  The report and usage_history.json are in .gitignore: the site is public, the numbers are not.
+- It does NOTHING until Matt adds the key. He was given these steps: in GoatCounter tap his name (top right),
+  then API, make a key with only "Read statistics" ticked, copy it, open .env in the BermudaHub folder with
+  Notepad, add one line GOATCOUNTER_TOKEN=the key, save, then double-click usage.bat. Claude must not type
+  the key for him.
+- Tested with made up numbers and in a cloud test build ("hub done"). NOT tested against the real GoatCounter:
+  the first real run is the test. If the report looks wrong, read usage_output.log first. The countries
+  section in particular was written from the API's documentation and may need a fix.
+- First real numbers (Matt pasted the GoatCounter page): about 43 opens in the first four days, 80% Bermuda,
+  96% iPhone, 7 opens from a home screen icon. The Nancy wreck led On this day 13 times on 5 Dec and was
+  tapped fewer than 5 times. Too early to judge. Look again around 18 Dec.
+- derock.com is NOT Matt's: his screenshot shows another owner's parked page at OVHcloud ("Site en
+  construction"). The app still lives at mkatzsch.github.io/bermuda-hub.
+
 LATE NIGHT, 4 December (Matt asked for "a big build tonight"; this is the last work of the day):
 - TEST BUILD DONE in the cloud with the laptop's files (run.py --events --build, deals page copied in): the
   log ended "hub done", hub.html was written, and it opened at phone size with no errors of its own. The new

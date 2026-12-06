@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-04",
- "how": "Kept by hand. Only events with an exact day in the source are listed. Read on 24 Nov 2026 from Wikipedia (list of Bermuda hurricanes, History of Bermuda, Bermuda, Bermuda Railway, Royal Naval Dockyard, L.F. Wade International Airport, Flora Duffy, Bermuda petrel, Bathysphere), The Royal Gazette and bermuda.com on Cup Match, Bernews on the bathysphere broadcast, and the US State Department record of the 1953 meeting. The card shows an event that falls today, or the nearest one within a week. Keep adding dated events. From 24 Nov 2026 otd_mine.py lists dated sentences from about 90 Wikipedia articles in onthisday_candidates.json. Each one is checked and rewritten by hand before it is added here. An entry may carry an id: the Explore card that tells the story, which the Today card then offers to open. The wreck and place dates added on 24 Nov 2026 come from the Hub's own Explore cards. Seven entries added on 24 Nov 2026 (Princess Hotel, Progressive Group, Enterprise, Theatre Boycott, George Duckett) and the 2 Dec 1977 entry corrected, from the sources listed in onthisday_drafts.json. Thirteen more added the same day from the mined candidates and from the Bermuda Conference sources (Wikipedia, Yad Vashem). 24 entries added on 24 Nov 2026 from Hansard, the record of the UK Parliament (api.parliament.uk/historic-hansard): each says what was said or done in Parliament that day. Their links are in onthisday_drafts.json. 17 more added on 24 Nov 2026 from the second run of otd_mine.py, each checked against the Wikipedia sentence it came from. Their links are in onthisday_drafts.json under mined_drafts. Five entries on the 1649 to 1652 standoff with Parliament added on 24 Nov 2026 from the Wikipedia article Governor of Bermuda, and the Act banning trade moved from 30 October to 3 October 1650, the date on the Act itself (British History Online). Two entries on Johnny Barnes added on 4 Dec 2026 from Wikipedia and The Royal Gazette. Nine entries added on 4 Dec 2026 from old Royal Gazettes in the Bermuda National Library digital collection (papers printed 5 to 11 December), each retold in the app's own words. Their page links and how each day was worked out are in onthisday_drafts.json under gazette_drafts. Twelve more added on 4 Dec 2026 from the papers printed 12 to 18 December, links under gazette_drafts_2. Four entries added on 4 Dec 2026 from Bermuda Biographies (Edna Watson, Earl Cameron, L. Frederick Wade), with the Cameron date also in The Scotsman's obituary. Seven more added on 4 Dec 2026 from the papers printed 19 to 25 December, links under gazette_drafts_3. Two more added on 4 Dec 2026 from the papers printed 26 to 31 December (Mari Boeing 1978, British Merchant 1856). Matt's bar from that day: only cool facts and interesting stories go in. Routine meetings, minor fires and procedural news stay out. From 4 Dec 2026 every entry carries \"r\", a rating from 1 to 5 (Matt's scale: 5 is the best and ticks every box). The boxes: you would tell a friend, you can picture it, it could only be Bermuda, it opens a card (id), and it has a headline (\"h\"). The Today card leads with the best rated event of the day and folds the rest away, so rate honestly and never delete: a dull entry is a 1. Give every 4 and 5 a headline of eight words or fewer. On 4 Dec 2026 (afternoon, second session) the 36 fours that had no headline were given one, so every 4 and 5 now has a headline. Twenty-one more added on 4 Dec 2026 from a read of every Gazette printed 1 January to 4 December (links and how each day was worked out are in onthisday_drafts.json under gazette_year_drafts). Matt saw the list and said to add them. They come from the machine read text only, and the women's vote of 6 Dec 1944 still wants confirming from the paper printed after it. Twelve more added on 4 Dec 2026 from a second read of the same year of Gazettes, this time looking for firsts, famous visitors and oddities (gazette_year2_drafts in onthisday_drafts.json). Matt had asked for a major build, so these went in without a list first: he has not seen them. Two more added on 4 Dec 2026 from the war graves work (Private Linford 1918, the Daniel's Head accident 1915), each checked against the Gazette of the week. Three held finds were confirmed by single lookups and added late on 4 Dec 2026 (the B-47 over Ferry Reach 1955, Teddy Tucker's gold bar 1965, the QE2's first call 1971).",
+ "how": "Kept by hand. Only events with an exact day in the source are listed. Read on 24 Nov 2026 from Wikipedia (list of Bermuda hurricanes, History of Bermuda, Bermuda, Bermuda Railway, Royal Naval Dockyard, L.F. Wade International Airport, Flora Duffy, Bermuda petrel, Bathysphere), The Royal Gazette and bermuda.com on Cup Match, Bernews on the bathysphere broadcast, and the US State Department record of the 1953 meeting. The card shows an event that falls today, or the nearest one within a week. Keep adding dated events. From 24 Nov 2026 otd_mine.py lists dated sentences from about 90 Wikipedia articles in onthisday_candidates.json. Each one is checked and rewritten by hand before it is added here. An entry may carry an id: the Explore card that tells the story, which the Today card then offers to open. The wreck and place dates added on 24 Nov 2026 come from the Hub's own Explore cards. Seven entries added on 24 Nov 2026 (Princess Hotel, Progressive Group, Enterprise, Theatre Boycott, George Duckett) and the 2 Dec 1977 entry corrected, from the sources listed in onthisday_drafts.json. Thirteen more added the same day from the mined candidates and from the Bermuda Conference sources (Wikipedia, Yad Vashem). 24 entries added on 24 Nov 2026 from Hansard, the record of the UK Parliament (api.parliament.uk/historic-hansard): each says what was said or done in Parliament that day. Their links are in onthisday_drafts.json. 17 more added on 24 Nov 2026 from the second run of otd_mine.py, each checked against the Wikipedia sentence it came from. Their links are in onthisday_drafts.json under mined_drafts. Five entries on the 1649 to 1652 standoff with Parliament added on 24 Nov 2026 from the Wikipedia article Governor of Bermuda, and the Act banning trade moved from 30 October to 3 October 1650, the date on the Act itself (British History Online). Two entries on Johnny Barnes added on 4 Dec 2026 from Wikipedia and The Royal Gazette. Nine entries added on 4 Dec 2026 from old Royal Gazettes in the Bermuda National Library digital collection (papers printed 5 to 11 December), each retold in the app's own words. Their page links and how each day was worked out are in onthisday_drafts.json under gazette_drafts. Twelve more added on 4 Dec 2026 from the papers printed 12 to 18 December, links under gazette_drafts_2. Four entries added on 4 Dec 2026 from Bermuda Biographies (Edna Watson, Earl Cameron, L. Frederick Wade), with the Cameron date also in The Scotsman's obituary. Seven more added on 4 Dec 2026 from the papers printed 19 to 25 December, links under gazette_drafts_3. Two more added on 4 Dec 2026 from the papers printed 26 to 31 December (Mari Boeing 1978, British Merchant 1856). Matt's bar from that day: only cool facts and interesting stories go in. Routine meetings, minor fires and procedural news stay out. From 4 Dec 2026 every entry carries \"r\", a rating from 1 to 5 (Matt's scale: 5 is the best and ticks every box). The boxes: you would tell a friend, you can picture it, it could only be Bermuda, it opens a card (id), and it has a headline (\"h\"). The Today card leads with the best rated event of the day and folds the rest away, so rate honestly and never delete: a dull entry is a 1. Give every 4 and 5 a headline of eight words or fewer. On 4 Dec 2026 (afternoon, second session) the 36 fours that had no headline were given one, so every 4 and 5 now has a headline. Twenty-one more added on 4 Dec 2026 from a read of every Gazette printed 1 January to 4 December (links and how each day was worked out are in onthisday_drafts.json under gazette_year_drafts). Matt saw the list and said to add them. They come from the machine read text only, and the women's vote of 6 Dec 1944 still wants confirming from the paper printed after it. Twelve more added on 4 Dec 2026 from a second read of the same year of Gazettes, this time looking for firsts, famous visitors and oddities (gazette_year2_drafts in onthisday_drafts.json). Matt had asked for a major build, so these went in without a list first: he has not seen them. Two more added on 4 Dec 2026 from the war graves work (Private Linford 1918, the Daniel's Head accident 1915), each checked against the Gazette of the week. Three held finds were confirmed by single lookups and added late on 4 Dec 2026 (the B-47 over Ferry Reach 1955, Teddy Tucker's gold bar 1965, the QE2's first call 1971). The women's vote entry (6 Dec 1944) was dropped from 4 to 3 on 6 Dec 2026 at Matt's word, so it does not lead until its date is confirmed. Put it back to 4 once the paper of 7 or 8 Dec 1944 confirms the vote. Five entries lost their card link on 6 Dec 2026 when the eleven Bermuda Biographies People cards were taken down.",
  "sources": [
   [
    "List of Bermuda hurricanes",
@@ -135,7 +135,6 @@
    "d": "01-21",
    "y": 1939,
    "t": "The flying boat Cavalier came down in the sea on her way from New York to Bermuda. Edna Watson was among the survivors, rescued after about 11 hours in the water.",
-   "id": "people-watson",
    "r": 5,
    "h": "Eleven hours in the sea"
   },
@@ -587,7 +586,6 @@
    "d": "04-16",
    "y": 2007,
    "t": "The airport was renamed L.F. Wade International Airport.",
-   "id": "people-wade",
    "r": 2
   },
   {
@@ -885,7 +883,6 @@
    "d": "06-03",
    "y": 1948,
    "t": "Edna Watson was elected to the House of Assembly, one of the first two women to win a seat.",
-   "id": "people-watson",
    "r": 3
   },
   {
@@ -1224,7 +1221,6 @@
    "d": "08-08",
    "y": 1917,
    "t": "Earl Cameron was born in Pembroke. He became one of the first Black stars of British film and lived to 102.",
-   "id": "people-cameron",
    "r": 4,
    "h": "Earl Cameron, future film star, is born"
   },
@@ -1251,7 +1247,6 @@
    "d": "08-13",
    "y": 1996,
    "t": "L. Frederick Wade, Leader of the Opposition, died after collapsing at his door as he left for the airport that now carries his name.",
-   "id": "people-wade",
    "r": 3
   },
   {
@@ -1903,7 +1898,7 @@
    "y": 1944,
    "t": "Women voted in Bermuda for the first time, in a parish election. In Southampton about 100 of the 400 voters were women.",
    "id": "people-morrell",
-   "r": 4,
+   "r": 3,
    "h": "Bermuda's women vote for the first time"
   },
   {
