@@ -1,33 +1,9 @@
 {
  "v": 1,
- "read": "2026-12-05",
+ "read": "2026-12-06",
  "days": 8,
  "studios": {
   "shamana": [
-   {
-    "date": "2026-12-05",
-    "start": "08:30",
-    "end": "09:30",
-    "name": "BALANCE",
-    "with": "Camryn",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-05",
-    "start": "10:00",
-    "end": "11:15",
-    "name": "SPIRIT",
-    "with": "Camryn",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-05",
-    "start": "11:30",
-    "end": "12:30",
-    "name": "VINYASA",
-    "with": "Zoey",
-    "venue": "SHAMANA CIRCLE"
-   },
    {
     "date": "2026-12-06",
     "start": "08:30",
@@ -323,41 +299,49 @@
     "name": "VINYASA",
     "with": "David",
     "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "08:30",
+    "end": "09:30",
+    "name": "CONNECTION",
+    "with": "Rose",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "10:00",
+    "end": "11:00",
+    "name": "VINYASA",
+    "with": "Rose",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "11:30",
+    "end": "12:30",
+    "name": "MEGAbarre",
+    "with": "Rose",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "13:00",
+    "end": "14:30",
+    "name": "YOGA ALIGNMENT",
+    "with": "Joel",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "17:30",
+    "end": "18:30",
+    "name": "KARMA",
+    "with": "Moni",
+    "venue": "SHAMANA CIRCLE"
    }
   ],
   "salt": [
-   {
-    "date": "2026-12-05",
-    "start": "08:00",
-    "end": "09:15",
-    "name": "vinyasa flow",
-    "with": "Emily",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-05",
-    "start": "09:30",
-    "end": "10:45",
-    "name": "advanced flow",
-    "with": "Jordan",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-05",
-    "start": "09:30",
-    "end": "10:30",
-    "name": "loren yoga",
-    "with": "Emily",
-    "venue": "the loren at pink beach"
-   },
-   {
-    "date": "2026-12-05",
-    "start": "11:00",
-    "end": "12:00",
-    "name": "handstands",
-    "with": "Jordan",
-    "venue": "salt yoga studio"
-   },
    {
     "date": "2026-12-06",
     "start": "08:30",
@@ -644,6 +628,38 @@
     "end": "12:00",
     "name": "handstands",
     "with": "Jordan",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "08:30",
+    "end": "09:15",
+    "name": "pilates",
+    "with": "Dileri",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "09:30",
+    "end": "10:30",
+    "name": "loren yoga",
+    "with": "Emily",
+    "venue": "the loren at pink beach"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "10:00",
+    "end": "11:15",
+    "name": "heated salt flow + nidra",
+    "with": "Emily",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-13",
+    "start": "11:30",
+    "end": "12:30",
+    "name": "hot 26 + 2",
+    "with": "Emily",
     "venue": "salt yoga studio"
    }
   ]

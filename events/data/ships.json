@@ -1,17 +1,24 @@
 {
  "v": 3,
- "week": "2026-11-28",
- "read": "2026-12-04",
- "source": "https://bernews.com/2026/11/shipping-schedule-week-starting-november-28/",
+ "week": "2026-12-05",
+ "read": "2026-12-06",
+ "source": "https://bernews.com/2026/12/shipping-schedule-week-starting-december-5/",
  "ships": [
   {
-   "date": "2026-11-28",
+   "date": "2026-12-05",
    "day": "Saturday",
-   "name": "CS Reliance",
-   "kind": "bunkers ship"
+   "name": "Ocean Zephyr",
+   "kind": "standby ship"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-05",
+   "day": "Saturday",
+   "name": "Lettie PG",
+   "kind": "bulk cargo ship",
+   "said_kind": "discharge ship"
+  },
+  {
+   "date": "2026-12-07",
    "day": "Monday",
    "name": "Oleander",
    "kind": "container ship",
@@ -20,7 +27,29 @@
    "length_m": 120
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-07",
+   "day": "Monday",
+   "name": "PIS Papua",
+   "kind": "bulk cargo ship",
+   "said_kind": "discharge ship"
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tuesday",
+   "name": "Silver Ray",
+   "kind": "cruise ship"
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tuesday",
+   "name": "Somers Isles",
+   "kind": "container ship",
+   "imo": 9375147,
+   "built": 2012,
+   "length_m": 99
+  },
+  {
+   "date": "2026-12-10",
    "day": "Thursday",
    "name": "Bermuda Islander",
    "kind": "container ship",
