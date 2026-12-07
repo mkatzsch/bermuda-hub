@@ -1,6 +1,6 @@
 {
  "v": 4,
- "read": "2026-12-06T11:43:19",
+ "read": "2026-12-07T06:23:20",
  "roads": [
   {
    "title": "Road Closure In Pembroke On December 5",
@@ -51,11 +51,11 @@
    "src": "The Royal Gazette"
   }
  ],
- "roads_read": "2026-12-06T11:43:19",
+ "roads_read": "2026-12-07T06:23:20",
  "power": {
   "total": 0,
   "parishes": {},
-  "map_updated": "Dec 06, 2026 - 11:30 AM"
+  "map_updated": "Dec 07, 2026 - 06:15 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",
