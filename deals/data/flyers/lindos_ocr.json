@@ -1,9 +1,489 @@
 {
- "source": "december-2-2026-specials december-1-2016-specials november-25-2026-specials",
+ "source": "december-8-2026-specials december-2-2026-specials december-1-2016-specials",
  "valid": "",
- "read": "2026-12-07",
+ "read": "2026-12-08",
  "by": "ocr",
  "items": [
+  {
+   "section": "Grocery",
+   "item": "Certified Angus Beef Smash Burgers",
+   "unit": "pkg",
+   "regular": null,
+   "price": 21.05,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Breakstones Ricotta Cheese",
+   "unit": "",
+   "regular": null,
+   "price": 4.19,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Breakstones Sour Cream",
+   "unit": "tub",
+   "regular": null,
+   "price": 3.95,
+   "conf": 0.85
+  },
+  {
+   "section": "Grocery",
+   "item": "Tyson Chicken Nuggets",
+   "unit": "29 oz. pkg",
+   "regular": null,
+   "price": 1.03,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Ham, Turkey, Chicken",
+   "unit": "",
+   "regular": null,
+   "price": 7.79,
+   "conf": 0.82
+  },
+  {
+   "section": "Grocery",
+   "item": "Carving Board",
+   "unit": "",
+   "regular": null,
+   "price": 75.02,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Anchor Sal.Buttealted",
+   "unit": "454 gm pkg",
+   "regular": null,
+   "price": 7.59,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Aisles Tyson IQF Chicken Tenderloins",
+   "unit": "2.5 lb. pkg",
+   "regular": null,
+   "price": 1.56,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Mayer Naturally Hardwood Smoked Center Cut Bacon",
+   "unit": "",
+   "regular": null,
+   "price": 1.03,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "OF Maine Banana Berry Wild Blues",
+   "unit": "3 lb. pkg",
+   "regular": null,
+   "price": 1.81,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "(Pillsbury & Buttery Crescent Rolls",
+   "unit": "",
+   "regular": null,
+   "price": 6.29,
+   "conf": 0.54
+  },
+  {
+   "section": "Vegetables",
+   "item": "Big",
+   "unit": "",
+   "regular": null,
+   "price": 12.88,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "5 roll Margarine Sticks",
+   "unit": "pkg",
+   "regular": null,
+   "price": 4.99,
+   "conf": 0.31
+  },
+  {
+   "section": "Vegetables",
+   "item": "Puddings & Gels 4 cup",
+   "unit": "pkg",
+   "regular": null,
+   "price": 5.79,
+   "conf": 0.62
+  },
+  {
+   "section": "Vegetables",
+   "item": "Cut Green Beans, Mixed Vegetables, Sweet Peas, Cut Broccoli",
+   "unit": "10 oz pkg",
+   "regular": null,
+   "price": 3.69,
+   "conf": 0.8
+  },
+  {
+   "section": "Vegetables",
+   "item": "Your Choice",
+   "unit": "2 lb: pkg",
+   "regular": null,
+   "price": 5.45,
+   "conf": 0.85
+  },
+  {
+   "section": "Vegetables",
+   "item": "Efridays Jalapeno Poppers Cream Cheese",
+   "unit": "pkg",
+   "regular": null,
+   "price": 11.25,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Your Choice 9.6 oz . can",
+   "unit": "",
+   "regular": null,
+   "price": 11.69,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Haagen-Dazs Ice Cream Bars All flavours",
+   "unit": "",
+   "regular": null,
+   "price": 2.79,
+   "conf": 0.61
+  },
+  {
+   "section": "Vegetables",
+   "item": "Your Choice 4 oz. bar",
+   "unit": "5 lb. bag",
+   "regular": null,
+   "price": 4.75,
+   "conf": 0.85
+  },
+  {
+   "section": "Vegetables",
+   "item": "Your ChOICE",
+   "unit": "",
+   "regular": null,
+   "price": 35.39,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Pillsbury Pie Crusts Regular 2 crust",
+   "unit": "",
+   "regular": null,
+   "price": 6.2,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Your",
+   "unit": "4 oz. pkg",
+   "regular": null,
+   "price": 3.55,
+   "conf": 0.45
+  },
+  {
+   "section": "Vegetables",
+   "item": "Household Buys Paper Bowls 24 ct./20 oz",
+   "unit": "",
+   "regular": null,
+   "price": 8.49,
+   "conf": 0.77
+  },
+  {
+   "section": "Vegetables",
+   "item": "Detergent Lavender & Lime, Antibacterial Degreaser;",
+   "unit": "20 0z bottle",
+   "regular": null,
+   "price": 5.6899999999999995,
+   "conf": 0.68
+  },
+  {
+   "section": "Vegetables",
+   "item": "7.5 oz . bag",
+   "unit": "",
+   "regular": null,
+   "price": 5.62,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "encore Plates Paper 48 ct /7-inch",
+   "unit": "",
+   "regular": null,
+   "price": 5.75,
+   "conf": 0.67
+  },
+  {
+   "section": "Vegetables",
+   "item": "11 02. bag",
+   "unit": "",
+   "regular": null,
+   "price": 6.39,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Dove Body Wash All types",
+   "unit": "",
+   "regular": null,
+   "price": 11.29,
+   "conf": 0.4
+  },
+  {
+   "section": "Vegetables",
+   "item": "Degree Deodorant Men, Women",
+   "unit": "pkg",
+   "regular": null,
+   "price": 7.55,
+   "conf": 0.4
+  },
+  {
+   "section": "Grocery",
+   "item": "Lamb Cutlets",
+   "unit": "",
+   "regular": null,
+   "price": 27.99,
+   "conf": 0.44
+  },
+  {
+   "section": "Grocery",
+   "item": "English Pork Belly Roast",
+   "unit": "",
+   "regular": null,
+   "price": 10.99,
+   "conf": 0.44
+  },
+  {
+   "section": "Grocery",
+   "item": "Smithfield Brown Sugar Spiral HAM",
+   "unit": "",
+   "regular": null,
+   "price": 5.89,
+   "conf": 0.64
+  },
+  {
+   "section": "Deli",
+   "item": "Red Tractor English Whole Chickens",
+   "unit": "",
+   "regular": null,
+   "price": 8.99,
+   "conf": 0.48
+  },
+  {
+   "section": "Deli",
+   "item": "Standing RIB Roast",
+   "unit": "",
+   "regular": null,
+   "price": 25.99,
+   "conf": 0.44
+  },
+  {
+   "section": "Deli",
+   "item": "Gaspar' s Chourico Hot, Mild",
+   "unit": "",
+   "regular": null,
+   "price": 9.99,
+   "conf": 0.61
+  },
+  {
+   "section": "Deli",
+   "item": "Sliced from the Hillshire) [Farm sa Black Oak Ham",
+   "unit": "",
+   "regular": null,
+   "price": 9.8,
+   "conf": 0.56
+  },
+  {
+   "section": "Deli",
+   "item": "Kent English Honey Baked Ham",
+   "unit": "",
+   "regular": null,
+   "price": 21.75,
+   "conf": 0.69
+  },
+  {
+   "section": "Deli",
+   "item": "Your lb. pkg Choice",
+   "unit": "",
+   "regular": null,
+   "price": 6.65,
+   "conf": 0.6
+  },
+  {
+   "section": "Deli",
+   "item": "Choice",
+   "unit": "24 oz. pkg",
+   "regular": null,
+   "price": 10.55,
+   "conf": 0.47
+  },
+  {
+   "section": "Deli",
+   "item": "fudes Home Roasted Turkey Breast",
+   "unit": "",
+   "regular": null,
+   "price": 14.5,
+   "conf": 0.55
+  },
+  {
+   "section": "Deli",
+   "item": "Homestyle Chichen & Pies Dutch Apple, Apple",
+   "unit": "34 oz. pkg",
+   "regular": null,
+   "price": 12.1,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Dietz& Watson Oven Classic Turkey Breast",
+   "unit": "",
+   "regular": null,
+   "price": 15.5,
+   "conf": 0.68
+  },
+  {
+   "section": "Deli",
+   "item": "Butter Salted, Unsalted",
+   "unit": "pkg",
+   "regular": null,
+   "price": 6.25,
+   "conf": 0.35
+  },
+  {
+   "section": "Deli",
+   "item": "Sargento Shredded Cheese 8 OZ",
+   "unit": "pkg",
+   "regular": null,
+   "price": 4.6899999999999995,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Hood Whipped Cream",
+   "unit": "6.5 oz can",
+   "regular": null,
+   "price": 4.19,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Dieiz& Watson Pastrami",
+   "unit": "",
+   "regular": null,
+   "price": 16.5,
+   "conf": 0.87
+  },
+  {
+   "section": "Deli",
+   "item": "Dole IQF Mixed Fruit Stock UP ON Pantry Buys",
+   "unit": "2 lb. pkg",
+   "regular": null,
+   "price": 6.29,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Finlandia Swiss Cheese",
+   "unit": "",
+   "regular": null,
+   "price": 18.5,
+   "conf": 0.66
+  },
+  {
+   "section": "Deli",
+   "item": "Organic.lisle Chips",
+   "unit": "5.5 oz",
+   "regular": null,
+   "price": 4.35,
+   "conf": 0.65
+  },
+  {
+   "section": "Deli",
+   "item": "Bragg Cider",
+   "unit": "",
+   "regular": null,
+   "price": 1.6400000000000001,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Honey 32 oz. botlle",
+   "unit": "",
+   "regular": null,
+   "price": 113.35,
+   "conf": 0.39
+  },
+  {
+   "section": "Deli",
+   "item": "Four Choice",
+   "unit": "16 oz. jar",
+   "regular": null,
+   "price": 5.62,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Dietz& Watson Corned Beef",
+   "unit": "",
+   "regular": null,
+   "price": 16.5,
+   "conf": 0.67
+  },
+  {
+   "section": "Deli",
+   "item": "Your Choice",
+   "unit": "24 oz. jar",
+   "regular": null,
+   "price": 3.99,
+   "conf": 0.52
+  },
+  {
+   "section": "Deli",
+   "item": "Linz Roast Beef",
+   "unit": "",
+   "regular": null,
+   "price": 525.5,
+   "conf": 0.57
+  },
+  {
+   "section": "Deli",
+   "item": "Diet Mountain Dew; Zero Cherry Pepsi, 12 Pack/12 OZ. Cans Zero Orange",
+   "unit": "",
+   "regular": null,
+   "price": 16.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Ginger Beer 12 01 Pcks",
+   "unit": "",
+   "regular": null,
+   "price": 9.69,
+   "conf": 0.2
+  },
+  {
+   "section": "Deli",
+   "item": "Picks Extra Strength Antibacterial Cleaner",
+   "unit": "750 ml bottle",
+   "regular": null,
+   "price": 3.39,
+   "conf": 0.4
+  },
+  {
+   "section": "Deli",
+   "item": "Signature MUlTI-SURFACE 6 roll",
+   "unit": "",
+   "regular": null,
+   "price": 2.55,
+   "conf": 0.55
+  },
   {
    "section": "Grocery",
    "item": "reet Discreet Leaks",
@@ -579,122 +1059,22 @@
    "regular": null,
    "price": 2.38,
    "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Nescafe Clasico Roast Dark 15 ob",
-   "unit": "jars",
-   "regular": null,
-   "price": 34.79,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Transforms frozen solid bases into cream; sorbels, milkshakes; and more +4 Pints",
-   "unit": "",
-   "regular": null,
-   "price": 36.5,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Kirkland Sliced Peaches",
-   "unit": "24 oz cans",
-   "regular": null,
-   "price": 23.19,
-   "conf": 0.79
-  },
-  {
-   "section": "Grocery",
-   "item": "Frozen Drink Maker",
-   "unit": "",
-   "regular": null,
-   "price": 32.5,
-   "conf": 0.32
-  },
-  {
-   "section": "Grocery",
-   "item": "Kraft Dressing Zesty Italian",
-   "unit": "2 pack, 24 oz bottles",
-   "regular": null,
-   "price": 5.1,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Lawry'S Seasoned Salt",
-   "unit": "33 Oz bottle",
-   "regular": null,
-   "price": 13.2,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Member's Mark Peanut Oil 35 lb. jug",
-   "unit": "",
-   "regular": null,
-   "price": 75.59,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Stuffing Mix Turkey Oz",
-   "unit": "6 pack, boxes",
-   "regular": null,
-   "price": 13.29,
-   "conf": 0.8
-  },
-  {
-   "section": "Grocery",
-   "item": "Discreet Underwear",
-   "unit": "38 pack",
-   "regular": null,
-   "price": 33.55,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "Sukst Orange Soda",
-   "unit": "CANS",
-   "regular": null,
-   "price": 31.59,
-   "conf": 0.63
-  },
-  {
-   "section": "Grocery",
-   "item": "Member's Churros Dog Treats",
-   "unit": "48 oz. pkg",
-   "regular": null,
-   "price": 21.55,
-   "conf": 0.36
-  },
-  {
-   "section": "Grocery",
-   "item": "Cascade Complete Gel with Oxi",
-   "unit": "",
-   "regular": null,
-   "price": 5.15,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "71829 Sheba Perfect Portions Variety Cat Food",
-   "unit": "60 pack",
-   "regular": null,
-   "price": 9.59,
-   "conf": 0.4
-  },
-  {
-   "section": "Grocery",
-   "item": "INC Stems Pieces Mushrooms",
-   "unit": "4 oz cans",
-   "regular": null,
-   "price": 5.17,
-   "conf": 0.4
   }
  ],
  "ocr": {
   "images": [
+   {
+    "file": "BV-DECEMBER-8th-2026.jpg",
+    "lines": 415,
+    "low": 58,
+    "items": 30
+   },
+   {
+    "file": "CHRISTMAS-DECEMBER-8th-2026.jpg",
+    "lines": 349,
+    "low": 64,
+    "items": 30
+   },
    {
     "file": "LNL-DECEMBER-2nd-2026.jpg",
     "lines": 180,
@@ -712,12 +1092,6 @@
     "lines": 456,
     "low": 84,
     "items": 31
-   },
-   {
-    "file": "LNL-NOVEMBER-25th-2026.jpg",
-    "lines": 142,
-    "low": 12,
-    "items": 14
    }
   ],
   "readers": [
