@@ -1,0 +1,194 @@
+[
+ {
+  "asset_id": "61a2e40d-bde5-4f88-95be-032a8544c9a8",
+  "label": "gibbs-hill-lighthouse, with grass base (first test)"
+ },
+ {
+  "asset_id": "5dff1480-1f7f-4489-8d66-eedb99e6679b",
+  "label": "hamilton, with grass base (to redo without base)"
+ },
+ {
+  "asset_id": "3356e51c-869b-496b-ac5a-8db6f68f8c72",
+  "label": "dockyard-clocktower, with grass base (superseded)"
+ },
+ {
+  "asset_id": "6881c3cd-8cf3-4f45-83c2-bb2b87e94029",
+  "label": "st-georges-st-peters, with grass base (to redo without base)"
+ },
+ {
+  "asset_id": "17b637a8-c022-4fbd-aeaf-dab93a7b8ca5",
+  "label": "dockyard-clocktower, no base (approved by Matt; style reference for the no base set)"
+ },
+ {
+  "asset_id": "28cf744f-dec2-436c-ae29-8d0e3e11bd48",
+  "label": "dockyard-commissioners-house, no base"
+ },
+ {
+  "asset_id": "09c42eea-7d55-4934-819d-79e47ea0bb99",
+  "label": "cruise-ship, no base"
+ },
+ {
+  "asset_id": "d05db6e3-ea01-4262-9d1b-35d1d5ab142b",
+  "label": "dockyard-keep-fort, no base"
+ },
+ {
+  "asset_id": "8f7052ba-7ef5-49c4-9c0c-c6ea90086b02",
+  "label": "hamilton-cathedral"
+ },
+ {
+  "asset_id": "7f0890b4-95de-460b-89a7-7dddbdb26b7a",
+  "label": "hamilton-front-street"
+ },
+ {
+  "asset_id": "03d652d3-e9a3-4123-9759-34109a6d247d",
+  "label": "hamilton-pink-harbour-hotel"
+ },
+ {
+  "asset_id": "39803bc0-1af9-4b55-b834-9bc1cb069379",
+  "label": "hamilton-fort-hamilton"
+ },
+ {
+  "asset_id": "dd7ed615-7d5f-4d4e-99ef-4c027e4ad068",
+  "label": "hamilton-victoria-park-bandstand"
+ },
+ {
+  "asset_id": "a0bbb11d-115a-44b4-ab91-224d4081bf51",
+  "label": "harbour-ferry"
+ },
+ {
+  "asset_id": "740d8d1b-19fe-43af-92c2-0cb20c6d0d39",
+  "label": "st-georges-unfinished-church"
+ },
+ {
+  "asset_id": "e0cf0fd3-6f65-4780-ae06-738be2b3cf63",
+  "label": "st-georges-st-peters, no base"
+ },
+ {
+  "asset_id": "4768a708-ced4-47ca-882d-7dac88e8ea50",
+  "label": "st-georges-old-town-square"
+ },
+ {
+  "asset_id": "857319c8-0b0e-43c1-ae84-83f090b41016",
+  "label": "st-georges-fort-st-catherine"
+ },
+ {
+  "asset_id": "0890cf80-6497-437a-9794-d1c7b115fd26",
+  "label": "st-georges-deliverance-ship"
+ },
+ {
+  "asset_id": "edbcc727-0124-4681-847b-dc1d73a17e07",
+  "label": "south-shore-humpback-whale"
+ },
+ {
+  "asset_id": "14bb9274-1565-4db5-becf-6b6a75b15f12",
+  "label": "south-shore-beach-scene"
+ },
+ {
+  "asset_id": "7915c96d-9981-4174-b027-6a1bb9169df9",
+  "label": "south-shore-horseshoe-bay, variation 1"
+ },
+ {
+  "asset_id": "09fc1033-8e3c-4d31-8e0a-af781dbebebe",
+  "label": "south-shore-horseshoe-bay, variation 2"
+ },
+ {
+  "asset_id": "36e6855c-4866-4c87-ad3b-598b07f0cf2b",
+  "label": "scene-hamilton, whole town painted as one scene (test, 8 Dec, background included, not see through)"
+ },
+ {
+  "asset_id": "614e671b-05ef-4e6f-b69a-ed6a2c068d22",
+  "label": "scene-dockyard, whole place painted as one scene (8 Dec, background included)"
+ },
+ {
+  "asset_id": "16c901ea-4d0b-415a-9177-65bfc1451e7f",
+  "label": "scene-st-georges, whole town painted as one scene (8 Dec, background included)"
+ },
+ {
+  "asset_id": "23704343-2369-4ec7-ae8d-7c0c52eec22c",
+  "label": "scene-ireland-island-south v1 (superseded: Convict Cemetery and Glass Beach were in the wrong place)"
+ },
+ {
+  "asset_id": "2c67d4f3-fe4d-4ee6-a947-9ac82b4b9e22",
+  "label": "scene-hamilton-1-west-waterfront (district scene, made 8 Dec 3:50pm, not yet downloaded or approved)"
+ },
+ {
+  "asset_id": "1fde4413-028e-4f22-a2cb-b2d239ea29d9",
+  "label": "scene-hamilton-2-civic-heart (district scene, made 8 Dec 3:50pm, not yet downloaded or approved)"
+ },
+ {
+  "asset_id": "a9b37819-a68b-4a54-8aec-7f8e93fef666",
+  "label": "scene-hamilton-3-east-end-fort (district scene, made 8 Dec 3:50pm, not yet downloaded or approved)"
+ },
+ {
+  "asset_id": "9d9aaee2-2a92-46c6-903c-ac8de7092e62",
+  "label": "scene-st-georges-1-kings-square (district scene, made 8 Dec 3:50pm, not yet downloaded or approved)"
+ },
+ {
+  "asset_id": "2e49d68f-14af-46c1-bbca-743d173af8a0",
+  "label": "scene-st-georges-2-lanes-church-hill (district scene, made 8 Dec 3:50pm, not yet downloaded or approved)"
+ },
+ {
+  "asset_id": "a20f5945-7ffc-4491-a37f-9d112e387649",
+  "label": "scene-st-georges-3-forts-beaches (district scene, made 8 Dec 3:50pm, not yet downloaded or approved)"
+ },
+ {
+  "asset_id": "a74f614f-57ec-4be0-bdc0-b3773bd93c06",
+  "label": "scene-dockyard-1-keep (district scene, made 8 Dec 3:50pm, not yet downloaded or approved)"
+ },
+ {
+  "asset_id": "78b7d27b-77ff-4143-846d-1cdc67854833",
+  "label": "scene-dockyard-2-clocktower-wharves (district scene, made 8 Dec 3:50pm, not yet downloaded or approved)"
+ },
+ {
+  "asset_id": "0f1f56bf-c7c4-4c02-b192-ac41b2e1c750",
+  "label": "scene-ireland-island-south v2 (superseded: Glass Beach was above the Convict Cemetery)"
+ },
+ {
+  "asset_id": "3a374838-a2c0-4b6c-b972-2008884de962",
+  "label": "scene-ireland-island-south v3 (edit of v2: Convict Cemetery by the cottages, Glass Beach below it, per Matt 8 Dec)"
+ },
+ {
+  "asset_id": "18f0605a-7fc6-469a-9322-95808abcdc0b",
+  "label": "scene-south-shore-beaches (looks south, Horseshoe Bay right of centre) (made 8 Dec 4:20pm, not yet downloaded, Matt has not judged it)"
+ },
+ {
+  "asset_id": "109db0d5-b953-4651-8fdb-fe2567aa054c",
+  "label": "scene-gibbs-hill-lighthouse (made 8 Dec 4:20pm, not yet downloaded, Matt has not judged it)"
+ },
+ {
+  "asset_id": "7eed1156-646b-442b-984b-276f7242be3b",
+  "label": "scene-somerset (made 8 Dec 4:20pm, not yet downloaded, Matt has not judged it)"
+ },
+ {
+  "asset_id": "8f9c4ee1-d736-4a79-9372-a9d7b6f57d5c",
+  "label": "scene-flatts v1 (superseded: inlet and bridge were laid out wrong)"
+ },
+ {
+  "asset_id": "707c3ac6-b028-49b2-984d-e2d4fec62240",
+  "label": "scene-crystal-caves-baileys-bay (made 8 Dec 4:20pm, not yet downloaded, Matt has not judged it)"
+ },
+ {
+  "asset_id": "8b06821e-1eac-4979-81c1-6232ebf592ae",
+  "label": "scene-st-davids (made 8 Dec 4:20pm, not yet downloaded, Matt has not judged it)"
+ },
+ {
+  "asset_id": "f220c58d-7bdd-4920-ac5e-d2a05bba5a13",
+  "label": "scene-flatts v2 (checked against Google Maps 8 Dec: inlet runs east to west, Aquarium on the north strip, village on the south shore, one bridge at the east end, Harrington Sound to the east)"
+ },
+ {
+  "asset_id": "41766cd7-f3d0-4861-8c21-4d6c3e4eb070",
+  "label": "STYLE TEST A print poster: King's Square (edit of stg1). Fault: roofs came out terracotta, Bermuda roofs are white"
+ },
+ {
+  "asset_id": "ae20ff9e-1d2c-4e3d-96a3-43b4228d0217",
+  "label": "STYLE TEST B gouache and ink: King's Square (edit of stg1)"
+ },
+ {
+  "asset_id": "86a718d4-7669-49ed-9866-3fa3d19ac394",
+  "label": "STYLE TEST A print poster: south shore beaches (edit)"
+ },
+ {
+  "asset_id": "5c893666-c77e-45b9-bce1-d4555bbb9bb9",
+  "label": "STYLE TEST B gouache and ink: south shore beaches (edit)"
+ }
+]

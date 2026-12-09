@@ -6685,7 +6685,7 @@
     [
      "Bermuda heard them first",
      [
-      "The first recording of humpback song anywhere in the world was made off Bermuda in the 1950s, by Frank Watlington."
+      "Humpback song was first recorded off Bermuda. The oldest known tape was made here in 1949, and in the 1950s the Bermudian Frank Watlington made the recordings that became a famous record. He has his own card under People."
      ]
     ]
    ],
@@ -10895,6 +10895,78 @@
     ]
    ],
    "fact": "A copy of the Johnny Barnes statue stands outside a high school in Guelph, Ontario."
+  },
+  {
+   "id": "people-watlington",
+   "kind": "people",
+   "name": "Frank Watlington",
+   "parish": "All of Bermuda",
+   "era": "Recordings from the 1950s and 1960s",
+   "access": "St David's Lighthouse, where he worked as a hydrophone operator in the 1960s, has a card in Explore. The whales he recorded still pass the south shore each spring.",
+   "kids": "He was listening under the sea for submarines and heard whales singing. He gave his tapes to two scientists and told them to go and save the whales.",
+   "see": "Watch for humpbacks off the south shore in March and April. His recording, Solo Whale, is on the 1970 record Songs of the Humpback Whale.",
+   "story": "A Bermudian electrical engineer who was listening for Soviet submarines and recorded humpback whales singing. His tapes became one of the best known nature records ever made and helped turn the world against whaling.",
+   "sections": [
+    [
+     "Listening for submarines",
+     [
+      "In the 1950s he worked with the US Navy on underwater microphones, called hydrophones, meant to find and follow Soviet submarines.",
+      "The microphones picked up long, strange sounds he could not place. He played the tape to local fishermen, who knew them as whales singing.",
+      "In the 1960s he was based at St David's Lighthouse as a hydrophone operator."
+     ]
+    ],
+    [
+     "The secret tapes",
+     [
+      "He kept the recordings quiet for years. He feared whalers would use the songs to find the humpbacks and kill them."
+     ]
+    ],
+    [
+     "Go save the whales",
+     [
+      "Two American researchers, Roger and Katy Payne, came to Bermuda and looked him up. He took them aboard his ship and played them a whale.",
+      "Before they left he gave them his tapes and told them to go and save the whales.",
+      "Studying the tapes, the Paynes worked out that the sounds are true songs, sung by the males, and that the song slowly changes from year to year. Their 1971 paper, built on Bermuda recordings, was the first to describe humpback song."
+     ]
+    ],
+    [
+     "A hit record",
+     [
+      "The recordings came out in 1970 as the record Songs of the Humpback Whale. His track is called Solo Whale. A copy was later bound into National Geographic magazine.",
+      "The same year the folk singer Pete Seeger wrote Song of the World's Last Whale after hearing it."
+     ]
+    ],
+    [
+     "Was he the first?",
+     [
+      "For decades his were called the first recordings of humpback song anywhere. In 2025 archivists at Woods Hole Oceanographic Institution found an older one, made off Bermuda on 7 March 1949 during Navy sonar tests and never catalogued.",
+      "So the oldest known whale song was also recorded here. He remains the first person known to have worked out what the sounds were and made sure the world heard them."
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "The Royal Gazette, Whale sounds from Bermuda inspired late folk singer",
+     "https://www.royalgazette.com/?p=317257"
+    ],
+    [
+     "The Royal Gazette, Researchers uncover 77 year old Bermuda whale songs (2026)",
+     "https://www.royalgazette.com/?p=514180"
+    ],
+    [
+     "NPR, It took a musician's ear to decode the complex song in whale calls",
+     "https://www.wusf.org/2015-08-06/it-took-a-musicians-ear-to-decode-the-complex-song-in-whale-calls"
+    ],
+    [
+     "National Geographic, These unearthly whale songs helped save humpbacks",
+     "https://www.nationalgeographic.com/animals/article/humpback-songs-archival-save-the-whales-ceti-roger-payne"
+    ],
+    [
+     "Frontiers in Marine Science, humpback song off Bermuda (2022)",
+     "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.941793/full"
+    ]
+   ],
+   "fact": "A Bermudian listening for submarines recorded the whale songs that became a hit record in 1970."
   },
   {
    "id": "taste-fish-chowder",

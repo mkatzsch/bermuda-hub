@@ -1,10 +1,18 @@
 """De Rock (formerly Bermuda Hub) orchestrator: one scheduled run for the deals collector and the what's-on planner.
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
-Version: 2.28
-Last Updated: 2026-12-06
+Version: 2.29
+Last Updated: 2026-12-08
 
 Change Log
+  2.29 2026-12-08  Our own photos on Explore places (Matt sent the first nine from his phone: Ferry Reach and the
+                   Admiralty House tunnel). A place can now carry several pictures: its sheet shows them in a row
+                   you swipe, each with its caption, own photos first and the Wikimedia one after (or the other
+                   way round when the place asks for it). The On this day card uses a place's own photo when it
+                   has one. Own photos are credited "Photo: De Rock".
+                   Depends on: events/data/own_photos.json (which photo goes on which place, with captions) and
+                   the picture files in site/places. Both are optional: without them nothing changes.
+                   Writes: docs/places (a copy of site/places for GitHub Pages). The list is also backed up.
   2.28 2026-12-06  First part of the "make it pop" build (Matt: "I want all of this, let's do a major build").
                    Touch: buttons and cards press in when tapped, a place's card slides up as it opens, and a tab
                    fades in. All short (under a third of a second) and off when the phone asks for less motion.
@@ -595,6 +603,8 @@ TRANSIT_FEED = "https://data.trilliumtransit.com/gtfs/bermuda-bm/bermuda-bm.zip"
 TRANSIT_V = 2  # format of transit.json: 2 added stops, patterns and timings
 SHIPS_JSON = os.path.join(EVENTS, "data", "ships.json")  # ships due in port this week
 GUIDE_JSON = os.path.join(EVENTS, "data", "fieldguide.json")  # the saved Field guide (species, counts, stories)
+OWN_PHOTOS_JSON = os.path.join(EVENTS, "data", "own_photos.json")  # our own photos: which file goes on which Explore place
+PLACE_PHOTOS = os.path.join(SITE, "places")  # the photo files themselves, already shrunk for phones
 GUIDE_PHOTOS = os.path.join(SITE, "guide")  # one small photo per species, named by its iNaturalist number
 GUIDE_API = "https://api.inaturalist.org/v1/"
 GUIDE_PLACE = 8638  # Bermuda on iNaturalist
@@ -641,6 +651,7 @@ def events(collect: bool) -> None:
 BACKUP_ITEMS = [
     "events/data/tidewatch.sqlite", "events/config.yaml", "events/data/football_fixtures.txt", "events/data/football_results.csv",
     "events/data/manual_events.json", "events/data/manual_blocks.json", "events/data/weather.json",
+    "events/data/own_photos.json",
     "deals/history.csv", "deals/editorial.json", "deals/config.json", "deals/status.json",
     "deals/data/latest.json", "deals/data/menus.json", "deals/data/menus_meta.json", "deals/data/flyers",
 ]
@@ -818,6 +829,8 @@ def publish_github() -> None:
             src, dst = os.path.join(GUIDE_PHOTOS, name), os.path.join(DOCS, "guide", name)
             if os.path.isfile(src) and (not os.path.exists(dst) or os.path.getsize(dst) != os.path.getsize(src)):
                 shutil.copy2(src, dst)
+    if os.path.isdir(PLACE_PHOTOS):  # our own Explore photos
+        shutil.copytree(PLACE_PHOTOS, os.path.join(DOCS, "places"), dirs_exist_ok=True)
     if os.path.isdir(os.path.join(SITE, "streets")):  # the street game's map, one small file per parish
         shutil.copytree(os.path.join(SITE, "streets"), os.path.join(DOCS, "streets"), dirs_exist_ok=True)
     if os.path.isdir(os.path.join(SITE, "s")):  # the share pages: added and rewritten, never removed
@@ -2347,6 +2360,19 @@ def explore_doc() -> dict:
                 s["photo"] = photos[s["id"]]
     except (OSError, ValueError):
         pass
+    try:  # our own photos (own_photos.json). A photo is shown only when its file is in site/places
+        with open(OWN_PHOTOS_JSON, encoding="utf-8") as f:
+            own = (json.load(f) or {}).get("sites") or {}
+        for s in doc.get("sites", []):
+            e = own.get(s.get("id")) or {}
+            pics = [{"u": "places/" + x["f"], "cap": x.get("cap", ""), "w": x.get("w"), "h": x.get("h")}
+                    for x in e.get("photos") or [] if x.get("f") and os.path.isfile(os.path.join(PLACE_PHOTOS, x["f"]))]
+            if pics:
+                s["own"] = pics
+                if e.get("web_first"):
+                    s["webfirst"] = 1
+    except (OSError, ValueError):
+        pass
     ae = ae_doc()
     trips = [x for x in ae.get("spans", []) if x["k"] == "away" and x["b"] >= dt.date.today().isoformat()][:6]
     if trips:  # the research ship's own card lists her coming sailings, from the saved BIOS schedule
@@ -3225,6 +3251,10 @@ section:not([hidden])>.twrap,section:not([hidden])>#xp{animation:hubfade .16s ea
 .xweb img{display:block;width:100%;max-height:300px;object-fit:cover;border-radius:14px;background:#0b1820}
 .xweb figcaption{font-size:11.5px;color:#cdbbea;margin-top:4px}
 .xweb figcaption a{color:#cdbbea}
+.xpics{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+.xpics .xweb{flex:0 0 auto;width:min-content;scroll-snap-align:start}
+.xpics .xweb img{width:auto;height:280px;max-height:none;min-width:150px;max-width:82vw}
+.xpicn{font-size:11.5px;color:#cdbbea;margin:2px 0 0}
 .smap{height:min(44vh,360px);min-height:260px;width:100%}
 .smap.xdark .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9) saturate(.7)}
 .skeyrow{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--w-soft);margin-top:8px}
@@ -3616,6 +3646,13 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   const pick=()=>new Promise(res=>{const f=document.createElement('input');f.type='file';f.accept='image/*';f.onchange=()=>res(f.files&&f.files[0]?f.files[0]:null);f.click()});
   const shown=()=>X.sites.filter(s=>(kind==='all'||s.kind===kind||(s.also||[]).indexOf(kind)>-1||(kind==='bnt'&&s.bnt))&&(!q||(s.name+' '+s.parish+' '+(kinds[s.kind]||'')).toLowerCase().includes(q)));
   const live=location.hostname.endsWith('github.io')||location.hostname==='localhost'||location.hostname==='127.0.0.1'||location.protocol==='file:';
+  // The pictures on a place's sheet: our own photos (s.own, files in places/) and the one found on Wikimedia Commons
+  // (s.photo). One picture shows full width, several show as a row to swipe. Only on the website copy.
+  const xpics=s=>{ if(!live)return '';
+    const own=(s.own||[]).map(o=>'<figure class="xweb"><img loading="lazy" alt="'+esc(o.cap||'')+'" src="'+esc(o.u)+'"'+(o.w&&o.h?' style="aspect-ratio:'+(+o.w)+'/'+(+o.h)+'"':'')+'><figcaption>'+(o.cap?esc(o.cap)+'. ':'')+'Photo: De Rock</figcaption></figure>');
+    const web=s.photo&&s.photo.u?['<figure class="xweb"><img loading="lazy" alt="" src="'+esc(s.photo.u)+'"><figcaption>Photo: '+esc(s.photo.by)+', '+esc(s.photo.lic)+', <a href="'+esc(s.photo.page)+'" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>']:[];
+    const all=s.webfirst?web.concat(own):own.concat(web);
+    return all.length>1?'<div class="xpics">'+all.join('')+'</div><p class="xpicn">Swipe for more photos</p>':all.join('')};
   el.innerHTML='<h2 class="xtitle">Explore the island</h2><p class="xlead">'+X.sites.length+' places. Pick a kind, search for a name, or see what is near you.</p>'
     +'<div class="wmtog" id="xmode" role="group" aria-label="Explore"><button type="button" data-m="places" aria-pressed="true">Places</button><button type="button" data-m="guide" aria-pressed="false">Field guide</button></div>'
     +'<div class="xbadges" id="xbadges"></div><div id="xplaces" class="xpane">'
@@ -3791,7 +3828,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     const dlg=document.getElementById('xdlg'), sh=document.getElementById('xsheet');
     const part=(h,v)=>v?'<div><h3>'+h+'</h3>'+(Array.isArray(v)?'<ul>'+v.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>':'<p>'+esc(v)+'</p>')+'</div>':'';
     sh.innerHTML='<div class="top"><span class="k">'+esc(kinds[s.kind]||s.kind)+', '+esc(s.parish)+(s.bnt?', Bermuda National Trust':'')+'</span><h2>'+esc(s.name)+'</h2><span class="era">'+esc(s.era)+'</span></div>'
-      +'<div class="body">'+(s.photo&&live?'<figure class="xweb"><img loading="lazy" alt="" src="'+esc(s.photo.u)+'"><figcaption>Photo: '+esc(s.photo.by)+', '+esc(s.photo.lic)+', <a href="'+esc(s.photo.page)+'" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>':'')+'<div class="xphoto" id="xphoto" hidden></div><p>'+esc(s.story)+'</p><div class="facts">'+part('What went wrong',s.cause)+part('Lives lost',s.lost)+part('Camping',s.camp)+part('Who built it',s.built)+part('Who has been here',s.visitors)+part('Only here',s.unique)+part('Good to know',s.tidbits)+part('The walk',s.walk)+part('Look for',s.see)+part('With children',s.kids)+part('Getting there',s.access)+(s.sections||[]).map(z=>part(esc(z[0]),z[1])).join('')+'</div>'
+      +'<div class="body">'+xpics(s)+'<div class="xphoto" id="xphoto" hidden></div><p>'+esc(s.story)+'</p><div class="facts">'+part('What went wrong',s.cause)+part('Lives lost',s.lost)+part('Camping',s.camp)+part('Who built it',s.built)+part('Who has been here',s.visitors)+part('Only here',s.unique)+part('Good to know',s.tidbits)+part('The walk',s.walk)+part('Look for',s.see)+part('With children',s.kids)+part('Getting there',s.access)+(s.sections||[]).map(z=>part(esc(z[0]),z[1])).join('')+'</div>'
       +((s.wiki||[]).length?'<div class="acts"><button type="button" id="xdive">Deep dive: the full history</button></div><div class="xdeep" id="xdeep" hidden></div>':'')
       +(s.mine?'<label class="xname">Name it <input id="xname" type="text" maxlength="60" value="'+esc(s.name)+'"></label>':'')
       +(s.id==='invader-hunt'?'':'<div class="acts">'+(s.kind==='turtle'?'':'<button type="button" id="xseen" class="'+(seen.has(s.id)?'on':'')+'">'+(seen.has(s.id)?(s.kind==='art'?'Found ✓ (tap to undo)':'Been here ✓ (tap to undo)'):(s.kind==='art'?'I found it':'I have been here'))+'</button>')+'<button type="button" id="xpic">'+(hasPhoto.has(s.id)?'Change my photo':(s.kind==='art'?'Tag it with a photo':'Add my photo'))+'</button>'+(hasPhoto.has(s.id)?'<button type="button" id="xpicdel">Remove photo</button>':'')+(s.mine?'<button type="button" id="xdrop">Remove this pin</button>':'')+'</div>')
@@ -5622,7 +5659,7 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     const show=hit.length?hit:near.slice(0,1); if(!show.length)return;
     const when=e=>new Date(yr+'-'+e.d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',timeZone:'UTC'})+' '+e.y;
     const liveP=location.hostname.endsWith('github.io')||location.hostname==='localhost'||location.hostname==='127.0.0.1'||location.protocol==='file:';
-    const pic=e=>{const s=e.id&&liveP?(X.sites||[]).find(z=>z.id===e.id):null, ph=s&&s.photo; return ph&&ph.u?'<figure class="tph"><img loading="lazy" alt="" src="'+esc(ph.u)+'"><figcaption>Photo: '+esc(ph.by||'')+', '+esc(ph.lic||'')+', Wikimedia Commons</figcaption></figure>':''};
+    const pic=e=>{const s=e.id&&liveP?(X.sites||[]).find(z=>z.id===e.id):null, o=s&&s.own&&!s.webfirst?s.own[0]:null, ph=s&&s.photo; return o?'<figure class="tph"><img loading="lazy" alt="" src="'+esc(o.u)+'"><figcaption>Photo: De Rock</figcaption></figure>':ph&&ph.u?'<figure class="tph"><img loading="lazy" alt="" src="'+esc(ph.u)+'"><figcaption>Photo: '+esc(ph.by||'')+', '+esc(ph.lic||'')+', Wikimedia Commons</figcaption></figure>':''};
     const one=e=>(e.h?'<p class="toh">'+esc(e.h)+'</p>':'')+'<p><b>'+esc(when(e))+'</b>, '+(yr-e.y)+(yr-e.y===1?' year ago':' years ago')+'</p><p>'+esc(e.t)+'</p>'+(e.id?'<button type="button" class="tsb" data-otd="'+esc(e.id)+'" data-k="'+esc(key(e))+'">Read the story</button>':'');
     c.hidden=false; c.innerHTML='<h3>'+(hit.length?'On this day':'This week in Bermuda history')+'</h3>'+pic(show[0])+one(show[0])+(show.length>1?'<button type="button" class="tsb alt" id="totm" aria-expanded="false">More from this day ('+(show.length-1)+')</button><div id="totmore" hidden>'+show.slice(1).map(one).join('')+'</div>':'')+'<button type="button" id="totl">See the whole timeline</button>';
     {let seenLead=false; const sawLead=()=>{if(!seenLead){seenLead=true;cnt('otd-lead',key(show[0]))}}; if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting&&x.intersectionRatio>=.5)){sawLead();io.disconnect()}},{threshold:.5});io.observe(c)}else window.addEventListener('load',sawLead);}

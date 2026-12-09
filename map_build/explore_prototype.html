@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>De Rock Explore prototype</title>
+<meta name="claude:search" content="A phone sized prototype of the new Explore page for De Rock, a Bermuda guide app. A painted map of Bermuda fills the screen with a pin for every place, a search box, group filters, hearts and a list underneath. Tapping Dockyard, Hamilton or St George's opens a painted town scene with numbered landmarks. Also called the map first Explore mock up.">
+<!--
+  De Rock: Explore prototype (map first, painted scenes)
+  Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
+  Version: 0.3
+  Last Updated: 2026-12-08
+  Change Log
+  0.3 (2026-12-08): four more places with scenes: South shore (beaches, Gibbs Hill), Somerset, Flatts and the caves,
+                    St David's. Their pictures are 600 pixel screenshots until the PNGs are downloaded.
+  0.2 (2026-12-08): each town is now a set of painted scenes (parts) with tabs and swipe: Dockyard 4 (with Ireland
+                    Island South), Hamilton 4, St George's 4. Many more numbered landmarks. Sharper pictures.
+  0.1 (2026-12-08): first prototype for Matt to try on his phone. Island map with pins, search, group chips, hearts,
+                    list sheet, and three painted scenes (Dockyard, Hamilton, St George's). Not part of run.py yet.
+  Dependencies: island.jpg, dockyard.jpg, dock1.jpg, dock2.jpg, irelandsouth.jpg, hamilton.jpg, ham1.jpg, ham2.jpg, ham3.jpg,
+                stgeorges.jpg, stg1.jpg, stg2.jpg, stg3.jpg, ss1.jpg, gibbs.jpg, somerset.jpg, flatts.jpg, caves.jpg,
+                stdavids.jpg, places.json (all beside this file).
+  Credits owed on the live page: coast geoBoundaries (CC BY 4.0), depth and height NOAA, roads OpenStreetMap.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{ /* one world on purpose: night sea chrome around a bright painted map. Layout: map fills, list sheet slides over it. */
+  --sea:#0b1f3f; --deep:#071530; --panel:#10294f; --line:#24457a; --ink:#f3f7fb; --dim:#a9bcd6;
+  --aqua:#2af0d9; --pink:#ff4fa3; --gold:#ffe08a; --green:#7ff0a8; --orange:#ffb25e; --more:#c9d4e6;
+  --display:"Lora",Georgia,serif; --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:var(--deep);color:var(--ink);font:15px/1.45 var(--body);overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#app{height:100%;display:flex;flex-direction:column;max-width:520px;margin:0 auto;background:var(--sea);position:relative;overflow:hidden}
+header{padding:12px 16px 8px;display:flex;flex-direction:column;gap:10px;background:var(--sea);z-index:3}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+h1{font:600 24px/1.1 var(--display);margin:0;letter-spacing:.2px}
+.proto{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);border-radius:99px;padding:2px 8px}
+#q{width:100%;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:12px;padding:11px 14px;font:inherit;font-size:16px}
+#q::placeholder{color:var(--dim)}
+#chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px 10px;scrollbar-width:none;background:var(--sea);z-index:3}
+#chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:7px 13px;font-weight:600;font-size:13.5px;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--c,var(--more))}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--deep);border-color:var(--ink)}
+</style>
+<div id="app">
+<header>
+  <div class="top"><h1>Explore</h1><span class="proto">Prototype</span></div>
+  <input id="q" type="search" placeholder="Search beaches, forts, wrecks, pubs" autocomplete="off" aria-label="Search places">
+</header>
+<div id="chips" role="group" aria-label="Filter by group"></div>
+
+<style>
+#stage{flex:1;position:relative;overflow:hidden;background:#13296a;touch-action:none;min-height:0}
+#world{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+#world img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.pin{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--c,var(--more));border:1.5px solid #06142c;box-shadow:0 1px 3px rgba(0,0,0,.5);padding:0;transform:scale(calc(1/var(--k,1)))}
+.pin::after{content:"";position:absolute;inset:-9px}
+.pin.on{width:17px;height:17px;margin:-8.5px 0 0 -8.5px;border-color:#fff;z-index:2}
+.badge{position:absolute;width:0;height:0;transform:scale(calc(1/var(--k,1)));z-index:3}
+.badge button{position:absolute;left:-27px;top:-27px;width:54px;height:54px;border-radius:50%;border:3px solid #fff;padding:0;background-size:cover;background-position:center;box-shadow:0 4px 14px rgba(0,0,0,.55)}
+.badge span{position:absolute;top:30px;left:-70px;width:140px;text-align:center;font:italic 500 15px/1.1 var(--display);color:#fff;text-shadow:0 1px 3px #06142c,0 0 8px #06142c;pointer-events:none}
+.zoom{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px;z-index:4}
+.zoom button{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:rgba(11,31,63,.9);font-size:20px;font-weight:600;line-height:1}
+.credit{position:absolute;left:8px;top:8px;font-size:10px;color:#fff;opacity:.75;text-shadow:0 1px 2px #000;z-index:4;max-width:60%}
+</style>
+<div id="stage">
+  <div id="world"><img id="isle" src="island.jpg" alt="Painted map of Bermuda" width="1700" height="1493"><div id="pins"></div></div>
+  <div class="credit">Coast geoBoundaries. Depth NOAA. Roads OpenStreetMap.</div>
+  <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button></div>
+</div>
+
+<style>
+#sheet{position:absolute;left:0;right:0;bottom:0;height:34%;background:var(--sea);border-radius:18px 18px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;z-index:5;transition:height .28s cubic-bezier(.2,.8,.2,1);box-shadow:0 -8px 24px rgba(0,0,0,.35)}
+#sheet.up{height:calc(100% - 118px)}
+#grab{border:0;background:none;padding:8px 16px 10px;display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
+#grab::before{content:"";width:40px;height:4px;border-radius:4px;background:var(--line)}
+#grab div{display:flex;justify-content:space-between;width:100%;align-items:baseline}
+#count{font-weight:700;font-size:15px}
+#tog{color:var(--aqua);font-weight:600;font-size:13.5px}
+#list{overflow-y:auto;flex:1;padding:0 8px 16px;-webkit-overflow-scrolling:touch}
+.row{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:10px 8px;border-radius:12px;border-bottom:1px solid rgba(36,69,122,.5)}
+.row:active{background:var(--panel)}
+.row i{flex:none;width:11px;height:11px;border-radius:50%;background:var(--c,var(--more))}
+.row b{display:block;font-weight:600;line-height:1.25}
+.row small{color:var(--dim);font-size:12.5px}
+.row em{margin-left:auto;font-style:normal;color:var(--pink);flex:none}
+.empty{padding:24px 12px;color:var(--dim)}
+</style>
+<section id="sheet" aria-label="Places">
+  <button id="grab" aria-expanded="false"><div><span id="count">Loading places</span><span id="tog">Show list</span></div></button>
+  <div id="list"></div>
+</section>
+
+<style>
+.over{position:absolute;inset:0;z-index:20;background:var(--deep);display:none;flex-direction:column;overflow-y:auto}
+.over.show{display:flex;animation:rise .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.hubx{position:sticky;top:10px;margin:10px 12px -46px auto;z-index:3;border:0;border-radius:99px;background:rgba(7,21,48,.88);color:#fff;font-weight:700;padding:9px 16px;box-shadow:0 2px 10px rgba(0,0,0,.4);flex:none}
+.pic{position:relative;flex:none}
+.pic img{display:block;width:100%;height:auto}
+.num{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:2px solid #fff;background:var(--pink);color:#fff;font-weight:700;font-size:14px;padding:0;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+.num.plain{background:var(--sea)}
+#tabs{display:flex;gap:8px;overflow-x:auto;padding:12px 16px 0;scrollbar-width:none;flex:none}
+#tabs::-webkit-scrollbar{display:none}
+#tabs[hidden]{display:none}
+.tab{flex:none;border:1px solid var(--line);background:var(--panel);color:#fff;border-radius:99px;padding:9px 14px;font:600 14px/1 var(--body);white-space:nowrap}
+.tab.on{background:var(--pink);border-color:var(--pink)}
+.sc{padding:16px}
+.sc h2{font:600 26px/1.1 var(--display);margin:0 0 2px;text-wrap:balance}
+.sc p{margin:0 0 14px;color:var(--dim)}
+.sc h3{font:600 12px/1 var(--body);letter-spacing:.09em;text-transform:uppercase;color:var(--gold);margin:18px 0 6px}
+.leg{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:9px 4px;border-bottom:1px solid rgba(36,69,122,.5)}
+.leg s{flex:none;text-decoration:none;width:26px;height:26px;border-radius:50%;background:var(--pink);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.leg.plain s{background:var(--panel);border:1px solid var(--line)}
+.leg b{font-weight:600}.leg small{display:block;color:var(--dim);font-size:12.5px}
+.leg em{margin-left:auto;font-style:normal;color:var(--aqua)}
+</style>
+<div class="over" id="scene" role="dialog" aria-modal="true" aria-label="Town scene">
+  <button class="hubx" id="sceneX">Close</button>
+  <div class="pic"><img id="sceneImg" alt="" width="800" height="800"><div id="nums"></div></div>
+  <div id="tabs" role="group" aria-label="Parts of this place"></div>
+  <div class="sc"><h2 id="sceneT"></h2><p id="sceneS"></p><h3>In the picture</h3><div id="legend"></div><h3 id="alsoT"></h3><div id="also"></div></div>
+</div>
+
+<style>
+#card{position:absolute;left:0;right:0;bottom:0;max-height:82%;z-index:30;background:var(--panel);border-radius:20px 20px 0 0;border-top:1px solid var(--line);padding:18px 18px 22px;overflow-y:auto;display:none;box-shadow:0 -12px 40px rgba(0,0,0,.6)}
+#card.show{display:block;animation:up .26s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+#card .hubx{position:absolute;top:12px;right:12px;margin:0;background:var(--deep)}
+#cKind{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c,var(--more));margin-right:90px}
+#cName{font:600 23px/1.15 var(--display);margin:8px 0 2px;text-wrap:balance}
+#cPar{color:var(--dim);margin:0 0 12px}
+#card h4{font:600 12px/1 var(--body);letter-spacing:.09em;text-transform:uppercase;color:var(--gold);margin:14px 0 4px}
+#card p{margin:0;max-width:62ch}
+.acts{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.acts button{border-radius:12px;border:1px solid var(--line);background:var(--sea);padding:10px 14px;font-weight:600}
+#cHeart[aria-pressed="true"]{background:var(--pink);border-color:var(--pink)}
+#veil{position:absolute;inset:0;background:rgba(3,10,24,.55);z-index:29;display:none}
+#veil.show{display:block}
+</style>
+<div id="veil"></div>
+<div id="card" role="dialog" aria-modal="true" aria-labelledby="cName">
+  <button class="hubx" id="cardX">Close</button>
+  <span id="cKind"></span><h2 id="cName"></h2><p id="cPar"></p><div id="cBody"></div>
+  <div class="acts"><button id="cHeart" aria-pressed="false">Save to My Bermuda</button><button id="cMap">Show on the map</button></div>
+</div>
+</div>
+
+<script>
+// ---- what the page knows -------------------------------------------------------------------------------------
+const VIEW={lon0:-64.935,lon1:-64.605,lat0:32.200,lat1:32.445};          // the frame of island.jpg (map4.py)
+const GROUPS=[
+ {id:'history',name:'History and stories',c:'var(--gold)',k:['stories','people','fort','house','landmark','ruin','grave','kiln','haunted','triangle','bnt']},
+ {id:'sea',name:'Sea and shore',c:'var(--aqua)',k:['beach','wreck','island','lionfish','turtle']},
+ {id:'nature',name:'Nature and science',c:'var(--green)',k:['park','trail','science']},
+ {id:'culture',name:'Art and culture',c:'var(--pink)',k:['art','arts','made','tattoo']},
+ {id:'do',name:'Eat, drink and do',c:'var(--orange)',k:['taste','pubs','family','picks','howto']}];
+const KINDS={"fort":"Forts and batteries","wreck":"Wrecks","ruin":"Abandoned and ruins","beach":"Beaches","art":"Street art","park":"Parks, reserves and sights","house":"Historic houses and museums","grave":"Historic cemeteries","trail":"Trails and walks","tattoo":"Tattoo studios","science":"Science and conservation","lionfish":"Lionfish","triangle":"Bermuda Triangle","haunted":"Haunted Bermuda","island":"Islands","kiln":"Lime kilns","family":"Playgrounds and rainy days","arts":"Art, writers and music","stories":"Island stories","people":"People","taste":"Taste of de rock","howto":"How things work here","landmark":"Landmarks and churches","pubs":"Pubs and nightlife","made":"Made in Bermuda","picks":"Best for"};
+// Painted scenes. x and y are per cent across and down the picture, placed by eye. id opens that place's card.
+const SCENES=[{"id":"dockyard","name":"Dockyard","sub":"Royal Naval Dockyard and Ireland Island, Sandys","img":"dockyard.jpg","lat":32.3262,"lon":-64.8335,"r":650,"parts":[{"name":"Whole yard","img":"dockyard.jpg","spots":[{"n":"The Clocktower","x":38,"y":40},{"n":"Commissioner's House and the Keep","x":77,"y":30,"id":"bnt-the-keep"},{"n":"Cruise ship wharf","x":50,"y":74},{"n":"Marina and ferry stop","x":18,"y":49}],"whole":1},{"name":"The Keep","img":"dock1.jpg","lat":32.3285,"lon":-64.8335,"r":330,"spots":[{"n":"Commissioner's House","x":75,"y":17},{"n":"The Keep and its ramparts","x":50,"y":53,"id":"bnt-the-keep"},{"n":"The Keep pond and the dolphins","x":50,"y":39},{"n":"Snorkel Park","x":19,"y":18,"id":"snorkel-park"},{"n":"Bermuda Fun Golf","x":10,"y":25,"id":"rain-fun-golf"},{"n":"The Cooperage and the Frog and Onion","x":14,"y":67,"id":"pub-frog-and-onion"},{"n":"Bermuda Craft Market","x":43,"y":75,"id":"made-craft-market"},{"n":"The Victualling Yard","x":78,"y":72}]},{"name":"Clocktower and wharves","img":"dock2.jpg","lat":32.3252,"lon":-64.834,"r":380,"spots":[{"n":"The Clocktower","x":43,"y":46},{"n":"King's Wharf and Heritage Wharf","x":88,"y":56},{"n":"Ferry stop","x":26,"y":71},{"n":"The marina","x":10,"y":81},{"n":"Casemate Barracks","x":13,"y":18,"id":"casemates"},{"n":"The Cooperage and the Frog and Onion","x":63,"y":21,"id":"pub-frog-and-onion"},{"n":"Bermuda Craft Market","x":49,"y":26,"id":"made-craft-market"},{"n":"Commissioner's House, on the skyline","x":72,"y":5}]},{"name":"Ireland Island South","img":"irelandsouth.jpg","lat":32.316,"lon":-64.8452,"r":420,"spots":[{"n":"Royal Naval Cemetery (The Glade)","x":62,"y":35,"id":"royal-naval-cemetery"},{"n":"Convict Cemetery","x":25,"y":20,"id":"convict-cemetery"},{"n":"Glass Beach (Black Bay)","x":17,"y":28,"id":"glass-beach"},{"n":"Theo's Cove","x":19,"y":42},{"n":"Lagoon Park","x":52,"y":64,"id":"lagoon-park"},{"n":"Parson's Bay","x":82,"y":65},{"n":"Cockburn's Cut bridge, to Dockyard","x":50,"y":6},{"n":"Bridge to Boaz Island","x":31,"y":83}]}]},
+ {"id":"hamilton","name":"Hamilton","sub":"City of Hamilton, Pembroke","img":"hamilton.jpg","lat":32.2935,"lon":-64.785,"r":520,"parts":[{"name":"Whole city","img":"hamilton.jpg","spots":[{"n":"Front Street","x":50,"y":63},{"n":"The Cathedral","x":72,"y":27,"id":"landmark-cathedral"},{"n":"City Hall","x":37,"y":31,"id":"landmark-city-hall"},{"n":"Victoria Park","x":28,"y":17,"id":"park-victoria-park"},{"n":"Ferry terminal","x":27,"y":86}],"whole":1},{"name":"West waterfront","img":"ham1.jpg","lat":32.2918,"lon":-64.788,"r":420,"spots":[{"n":"Hamilton Princess","x":12,"y":42},{"n":"Barr's Bay Park and We Arrive","x":36,"y":45,"id":"sight-we-arrive"},{"n":"Albuoy's Point","x":46,"y":52,"id":"sight-point-pleasant"},{"n":"Ferry terminal","x":67,"y":54},{"n":"The Birdcage","x":63,"y":44},{"n":"Front Street","x":86,"y":44},{"n":"Queen Elizabeth Park","x":50,"y":26,"id":"sight-qe-sculpture"},{"n":"Perot Post Office","x":32,"y":28,"id":"landmark-perot-post-office"},{"n":"Bermuda Historical Society Museum","x":65,"y":26,"id":"house-historical-society"},{"n":"White's Island","x":50,"y":89,"id":"island-whites"}]},{"name":"Civic heart","img":"ham2.jpg","lat":32.2945,"lon":-64.7825,"r":330,"spots":[{"n":"City Hall","x":11,"y":25,"id":"landmark-city-hall"},{"n":"When Voices Rise","x":15,"y":39,"id":"sight-when-voices-rise"},{"n":"Victoria Park","x":50,"y":12,"id":"park-victoria-park"},{"n":"The Cathedral","x":43,"y":33,"id":"landmark-cathedral"},{"n":"The Sessions House","x":82,"y":26,"id":"landmark-sessions-house"},{"n":"The Cabinet Building","x":79,"y":62},{"n":"The Cenotaph","x":67,"y":73},{"n":"Sally Bassett statue","x":81,"y":77,"id":"sight-sally-bassett"},{"n":"The Hog Penny","x":19,"y":74,"id":"pub-hog-penny"},{"n":"Front Street","x":50,"y":84}]},{"name":"East end and fort","img":"ham3.jpg","lat":32.2945,"lon":-64.7755,"r":450,"spots":[{"n":"Fort Hamilton","x":43,"y":25,"id":"fort-hamilton"},{"n":"The moat garden","x":56,"y":40,"id":"fort-hamilton"},{"n":"Underwater Exploration Institute","x":85,"y":67,"id":"sci-buei"},{"n":"Front Street, east end","x":22,"y":60},{"n":"Pembroke Hall","x":87,"y":18,"id":"bnt-pembroke-hall"}]}]},
+ {"id":"stgeorges","name":"St George's","sub":"The old town, a World Heritage Site","img":"stgeorges.jpg","lat":32.3815,"lon":-64.677,"r":460,"parts":[{"name":"Whole town","img":"stgeorges.jpg","spots":[{"n":"St Peter's Church","x":23,"y":24,"id":"landmark-st-peters"},{"n":"The Unfinished Church","x":71,"y":9,"id":"landmark-unfinished-church"},{"n":"King's Square","x":56,"y":62},{"n":"The Town Hall","x":79,"y":51},{"n":"Ordnance Island and Sir George Somers","x":64,"y":82,"id":"sight-somers-statue"},{"n":"The Deliverance","x":88,"y":79}],"whole":1},{"name":"King's Square","img":"stg1.jpg","lat":32.381,"lon":-64.6768,"r":200,"spots":[{"n":"King's Square","x":50,"y":49},{"n":"The Town Hall","x":68,"y":42},{"n":"The White Horse","x":21,"y":51,"id":"pub-white-horse"},{"n":"The Deliverance","x":43,"y":75},{"n":"Sir George Somers statue","x":63,"y":75,"id":"sight-somers-statue"},{"n":"St Peter's Church","x":21,"y":14,"id":"landmark-st-peters"},{"n":"The State House","x":85,"y":25,"id":"landmark-state-house"},{"n":"Bridge House","x":92,"y":39,"id":"bnt-bridge-house"},{"n":"Tucker House Museum","x":7,"y":42,"id":"bnt-tucker-house"}]},{"name":"Lanes and church hill","img":"stg2.jpg","lat":32.3826,"lon":-64.6768,"r":230,"spots":[{"n":"St Peter's Church","x":19,"y":54,"id":"landmark-st-peters"},{"n":"The Unfinished Church","x":53,"y":12,"id":"landmark-unfinished-church"},{"n":"Somers Garden","x":81,"y":81,"id":"sight-somers-garden"},{"n":"The State House","x":90,"y":58,"id":"landmark-state-house"},{"n":"Old Rectory","x":53,"y":56,"id":"bnt-old-rectory"},{"n":"Fort William","x":90,"y":6,"id":"fort-william"}]},{"name":"Forts and beaches","img":"stg3.jpg","lat":32.3885,"lon":-64.6765,"r":520,"spots":[{"n":"Fort St Catherine","x":49,"y":15,"id":"fort-st-catherine"},{"n":"Achilles Bay","x":25,"y":21,"id":"achilles-bay"},{"n":"St Catherine's Beach","x":56,"y":42,"id":"st-catherines-beach"},{"n":"The hotel, on the old Club Med site","x":58,"y":57,"id":"club-med"},{"n":"Tobacco Bay","x":11,"y":47,"id":"tobacco-bay"},{"n":"Fort Victoria","x":31,"y":76,"id":"fort-albert-victoria"},{"n":"Fort Albert","x":83,"y":74,"id":"fort-albert-victoria"},{"n":"The Sea Venture wreck","x":90,"y":8,"id":"sea-venture"}]}]},
+ {"id":"southshore","name":"South shore","sub":"Horseshoe Bay, the beaches and the lighthouse","img":"ss1.jpg","lat":32.2545,"lon":-64.8215,"r":1300,"parts":[{"name":"The beaches","img":"ss1.jpg","spots":[{"n":"Horseshoe Bay","x":67,"y":55,"id":"horseshoe-bay"},{"n":"Lifeguard tower","x":59,"y":58},{"n":"Beach cafe","x":88,"y":56},{"n":"Port Royal Cove, the baby beach","x":92,"y":43,"id":"port-royal-cove"},{"n":"Jobson's Cove","x":26,"y":41,"id":"jobsons-cove"},{"n":"Stonehole and Chaplin Bays","x":43,"y":33,"id":"stonehole-chaplin"},{"n":"Warwick Long Bay","x":5,"y":21,"id":"warwick-long-bay"},{"n":"South Shore Park trail","x":33,"y":49,"id":"trail-south-shore"},{"n":"The boilers","x":62,"y":19},{"n":"Humpback whales, March and April","x":69,"y":6,"id":"sci-whales"}]},{"name":"Gibbs Hill Lighthouse","img":"gibbs.jpg","lat":32.2529,"lon":-64.8346,"r":500,"spots":[{"n":"Gibbs Hill Lighthouse","x":50,"y":22,"id":"park-gibbs-hill"},{"n":"The keeper's cottage","x":58,"y":36},{"n":"The lookout","x":70,"y":43},{"n":"The Great Sound and its islands","x":17,"y":22},{"n":"The south shore","x":25,"y":90}]}]},
+ {"id":"somerset","name":"Somerset","sub":"Somerset Island, Sandys","img":"somerset.jpg","lat":32.29,"lon":-64.869,"r":1700,"parts":[{"name":"Somerset","img":"somerset.jpg","whole":1,"spots":[{"n":"Somerset Bridge","x":25,"y":82},{"n":"Fort Scaur","x":76,"y":66,"id":"scaur-hill"},{"n":"The Railway Trail","x":50,"y":55,"id":"trail-railway-somerset"},{"n":"Heydon Trust chapel","x":26,"y":40,"id":"park-heydon-trust"},{"n":"Springfield and the Gilbert Nature Reserve","x":54,"y":20,"id":"bnt-springfield"},{"n":"Mangrove Bay","x":82,"y":13},{"n":"Somerset Village","x":73,"y":5},{"n":"Somerset Long Bay","x":23,"y":16,"id":"sight-somerset-long-bay-west"}]}]},
+ {"id":"harrington","name":"Flatts and the caves","sub":"Harrington Sound, Flatts and Bailey's Bay","img":"caves.jpg","lat":32.3365,"lon":-64.724,"r":900,"parts":[{"name":"Flatts","img":"flatts.jpg","lat":32.3228,"lon":-64.7378,"r":750,"spots":[{"n":"Aquarium, Museum and Zoo","x":48,"y":20,"id":"park-bamz"},{"n":"The seal pool","x":50,"y":27},{"n":"Flamingos","x":63,"y":30},{"n":"Giant tortoises","x":77,"y":32},{"n":"Flatts Bridge","x":85,"y":43},{"n":"Flatts Inlet","x":47,"y":44},{"n":"Flatts Village","x":40,"y":60,"id":"flatts-village"},{"n":"Out to the north shore","x":5,"y":30},{"n":"Harrington Sound","x":93,"y":55}]},{"name":"Crystal Caves and Bailey's Bay","img":"caves.jpg","lat":32.35,"lon":-64.7125,"r":800,"spots":[{"n":"Crystal Caves","x":45,"y":60,"id":"park-crystal-caves"},{"n":"The Swizzle Inn","x":14,"y":33,"id":"pub-swizzle-inn"},{"n":"Grotto Bay","x":48,"y":9},{"n":"Blue Hole Park","x":82,"y":42,"id":"park-blue-hole"},{"n":"The Causeway","x":90,"y":8},{"n":"Bailey's Bay and the old railway bridge","x":12,"y":7,"id":"trail-railway-baileys-bay"}]}]},
+ {"id":"stdavids","name":"St David's","sub":"St David's Island, the airport and Cooper's Island","img":"stdavids.jpg","lat":32.3585,"lon":-64.652,"r":2100,"parts":[{"name":"St David's","img":"stdavids.jpg","whole":1,"spots":[{"n":"St David's Lighthouse","x":69,"y":27,"id":"landmark-st-davids-lighthouse"},{"n":"Great Head battery","x":92,"y":38,"id":"great-head"},{"n":"The Figurehead memorial","x":83,"y":39,"id":"sight-figurehead"},{"n":"The airport runway","x":10,"y":29},{"n":"Clearwater Beach and Turtle Bay","x":27,"y":45,"id":"clearwater-turtle-bay"},{"n":"Clearwater playground","x":41,"y":45,"id":"play-clearwater"},{"n":"The old NASA tracking station, Cooper's Island","x":48,"y":59,"id":"coopers-island-nasa"},{"n":"Cooper's Island trail","x":23,"y":67,"id":"trail-coopers-island"},{"n":"Long Bay","x":55,"y":81,"id":"long-bay-st-davids"},{"n":"St David's village","x":33,"y":18},{"n":"Fort Cunningham, Paget Island","x":77,"y":6,"id":"fort-cunningham"}]}]}];
+let P=[],byId={},grp=null,mine=false,sel=null,hearts=new Set();
+try{hearts=new Set(JSON.parse(localStorage.getItem('derock-hearts')||'[]'))}catch(e){}
+const $=id=>document.getElementById(id);
+const colOf=k=>{const g=GROUPS.find(g=>g.k.includes(k));return g?g.c:'var(--more)'};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const xy=(lo,la)=>[(lo-VIEW.lon0)/(VIEW.lon1-VIEW.lon0)*100,(VIEW.lat1-la)/(VIEW.lat1-VIEW.lat0)*100];
+
+// ---- map: drag to move, pinch or buttons to zoom --------------------------------------------------------------
+const stage=$('stage'),world=$('world');let T={k:1,x:0,y:0},W=0,H=0,moved=false;
+function apply(){const sw=stage.clientWidth,sh=stage.clientHeight;
+  T.k=Math.min(9,Math.max(T.kmin||1,T.k));
+  T.x=Math.min(sw*.5,Math.max(sw*.5-W*T.k,T.x));T.y=Math.min(sh*.4,Math.max(sh*.4-H*T.k,T.y));
+  world.style.transform=`translate(${T.x}px,${T.y}px) scale(${T.k})`;world.style.setProperty('--k',T.k)}
+function zoomAt(f,cx,cy){const k=Math.min(9,Math.max(T.kmin||1,T.k*f));const r=k/T.k;T.x=cx-(cx-T.x)*r;T.y=cy-(cy-T.y)*r;T.k=k;apply()}
+function home(){const sw=stage.clientWidth,sh=stage.clientHeight,vis=sh-$('sheet').offsetHeight;
+  W=sw;H=sw*1493/1700;world.style.width=W+'px';
+  T.k=Math.max(1,Math.min(sw/(W*.74),vis/(H*.60)));T.kmin=T.k*.8;T.x=sw/2-W*.51*T.k;T.y=Math.max(vis,120)/2-H*.50*T.k;apply()}
+function flyTo(lo,la,k){const [px,py]=xy(lo,la);const sw=stage.clientWidth,vis=stage.clientHeight-$('sheet').offsetHeight;
+  T.k=k;T.x=sw/2-W*px/100*k;T.y=vis/2-H*py/100*k;world.style.transition='transform .5s cubic-bezier(.2,.8,.2,1)';apply();setTimeout(()=>world.style.transition='',520)}
+const pts=new Map();let last=null;
+stage.addEventListener('pointerdown',e=>{pts.set(e.pointerId,[e.clientX,e.clientY]);moved=false;last=null});
+stage.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;const prev=pts.get(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);
+  const r=stage.getBoundingClientRect();
+  if(pts.size===1){const dx=e.clientX-prev[0],dy=e.clientY-prev[1];if(Math.abs(dx)+Math.abs(dy)>2)moved=true;T.x+=dx;T.y+=dy;apply()}
+  else if(pts.size===2){const [a,b]=[...pts.values()];const d=Math.hypot(a[0]-b[0],a[1]-b[1]),cx=(a[0]+b[0])/2-r.left,cy=(a[1]+b[1])/2-r.top;
+    if(last){zoomAt(d/last.d,cx,cy);T.x+=cx-last.cx;T.y+=cy-last.cy;apply()}last={d,cx,cy};moved=true}});
+const up=e=>{pts.delete(e.pointerId);last=null};stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);stage.addEventListener('pointerleave',up);
+stage.addEventListener('wheel',e=>{e.preventDefault();const r=stage.getBoundingClientRect();zoomAt(e.deltaY<0?1.15:1/1.15,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+$('zin').onclick=()=>zoomAt(1.5,stage.clientWidth/2,(stage.clientHeight-$('sheet').offsetHeight)/2);
+$('zout').onclick=()=>zoomAt(1/1.5,stage.clientWidth/2,(stage.clientHeight-$('sheet').offsetHeight)/2);
+window.addEventListener('resize',home);
+
+// ---- filters, pins and the list --------------------------------------------------------------------------------
+function shown(){const q=$('q').value.trim().toLowerCase();const g=grp&&GROUPS.find(x=>x.id===grp);
+  return P.filter(p=>(!g||g.k.includes(p.k))&&(!mine||hearts.has(p.i))&&(!q||(p.n+' '+p.p+' '+(KINDS[p.k]||'')).toLowerCase().includes(q)))}
+function draw(){const L=shown();const pins=$('pins');let h='';
+  for(const p of L){if(p.la==null)continue;const [x,y]=xy(p.lo,p.la);if(x<0||x>100||y<0||y>100)continue;
+    h+=`<button class="pin${sel===p.i?' on':''}" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%;--c:${colOf(p.k)}" data-i="${esc(p.i)}" aria-label="${esc(p.n)}"></button>`}
+  for(const s of SCENES){const [x,y]=xy(s.lon,s.lat);h+=`<div class="badge" style="left:${x}%;top:${y}%"><button data-s="${s.id}" style="background-image:url(${s.img})" aria-label="Open the ${esc(s.name)} scene"></button><span>${esc(s.name)}</span></div>`}
+  pins.innerHTML=h;
+  $('count').textContent=L.length+(L.length===1?' place':' places')+(mine?' saved':'');
+  $('list').innerHTML=L.length?L.slice().sort((a,b)=>a.n.localeCompare(b.n)).map(p=>`<button class="row" data-i="${esc(p.i)}"><i style="--c:${colOf(p.k)}"></i><span><b>${esc(p.n)}</b><small>${esc(KINDS[p.k]||p.k)}${p.p?' · '+esc(p.p):''}</small></span>${hearts.has(p.i)?'<em aria-label="Saved">&#9829;</em>':''}</button>`).join('')
+    :`<div class="empty">${mine?'Nothing saved yet. Open a place and tap Save to My Bermuda.':'Nothing matches. Try a shorter word or another group.'}</div>`}
+function chips(){$('chips').innerHTML=`<button class="chip" data-g="" aria-pressed="${!grp&&!mine}">Everything</button>`+
+  GROUPS.map(g=>`<button class="chip" data-g="${g.id}" style="--c:${g.c}" aria-pressed="${grp===g.id}"><i></i>${g.name}</button>`).join('')+
+  `<button class="chip" data-g="mine" style="--c:var(--pink)" aria-pressed="${mine}">&#9829; My Bermuda</button>`}
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const g=b.dataset.g;if(g==='mine'){mine=!mine}else{grp=g||null;if(!g)mine=false}chips();draw()};
+$('q').oninput=draw;
+$('pins').addEventListener('click',e=>{if(moved)return;const s=e.target.closest('[data-s]');if(s)return openScene(s.dataset.s);const b=e.target.closest('.pin');if(b)openCard(b.dataset.i)});
+$('list').onclick=e=>{const b=e.target.closest('.row');if(b)openCard(b.dataset.i)};
+function sheet(upNow){$('sheet').classList.toggle('up',upNow);$('grab').setAttribute('aria-expanded',upNow);$('tog').textContent=upNow?'Show map':'Show list'}
+$('grab').onclick=()=>sheet(!$('sheet').classList.contains('up'));
+
+// ---- a place card ----------------------------------------------------------------------------------------------
+function openCard(i){const p=byId[i];if(!p)return;sel=i;
+  $('cKind').style.setProperty('--c',colOf(p.k));$('cKind').textContent=KINDS[p.k]||p.k;$('cName').textContent=p.n;$('cPar').textContent=p.p||'';
+  $('cBody').innerHTML=(p.see?`<h4>What to see</h4><p>${esc(p.see)}</p>`:'')+(p.st?`<h4>The story</h4><p>${esc(p.st)}</p>`:'')+(p.ac?`<h4>Getting in</h4><p>${esc(p.ac)}</p>`:'');
+  $('cHeart').setAttribute('aria-pressed',hearts.has(i));$('cHeart').textContent=hearts.has(i)?'♥ Saved in My Bermuda':'Save to My Bermuda';
+  $('cMap').style.display=p.la==null?'none':'';$('card').classList.add('show');$('veil').classList.add('show');$('card').scrollTop=0;draw()}
+function closeCard(){$('card').classList.remove('show');$('veil').classList.remove('show')}
+$('cardX').onclick=closeCard;$('veil').onclick=closeCard;
+$('cHeart').onclick=()=>{hearts.has(sel)?hearts.delete(sel):hearts.add(sel);try{localStorage.setItem('derock-hearts',JSON.stringify([...hearts]))}catch(e){}openCard(sel)};
+$('cMap').onclick=()=>{const p=byId[sel];closeCard();closeScene();sheet(false);setTimeout(()=>flyTo(p.lo,p.la,Math.max(T.k,5)),60)};
+
+// ---- a painted scene ---------------------------------------------------------------------------------------------
+let scId=null,scPart=0;
+function openScene(id,part){const s=SCENES.find(x=>x.id===id);if(!s)return;
+  const fresh=!$('scene').classList.contains('show')||scId!==id;
+  scId=id;scPart=Math.max(0,Math.min(s.parts.length-1,part||0));const d=s.parts[scPart];
+  $('sceneImg').src=d.img;$('sceneImg').alt='Painted scene of '+s.name+', '+d.name;const top=d.whole||s.parts.length<2;$('sceneT').textContent=top?s.name:d.name;$('sceneS').textContent=top?s.sub:s.name+' · '+(scPart+1)+' of '+s.parts.length;$('tabs').hidden=s.parts.length<2;
+  $('tabs').innerHTML=s.parts.map((q,n)=>`<button class="tab${n===scPart?' on':''}" data-p="${n}" aria-pressed="${n===scPart}">${esc(q.name)}</button>`).join('');
+  const on=$('tabs').querySelector('.on');if(on)on.scrollIntoView({block:'nearest',inline:'center'});
+  $('nums').innerHTML=d.spots.map((o,n)=>`<button class="num${o.id&&byId[o.id]?'':' plain'}" style="left:${o.x}%;top:${o.y}%" data-n="${n}" aria-label="${esc(o.n)}">${n+1}</button>`).join('');
+  $('legend').innerHTML=d.spots.map((o,n)=>{const has=o.id&&byId[o.id];return `<button class="leg${has?'':' plain'}" data-n="${n}"><s>${n+1}</s><span><b>${esc(o.n)}</b>${has?'':'<small>No card written yet</small>'}</span>${has?'<em>Open</em>':''}</button>`}).join('');
+  const used=new Set(d.spots.map(o=>o.id)),la=d.lat||s.lat,lo=d.lon||s.lon,r=d.r||s.r;
+  const near=P.filter(p=>p.la!=null&&!used.has(p.i)).map(p=>[Math.hypot((p.la-la)*110574,(p.lo-lo)*94100),p]).filter(a=>a[0]<r).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);
+  $('alsoT').textContent=near.length+' more places close by';
+  $('also').innerHTML=near.map(p=>`<button class="leg plain" data-i="${esc(p.i)}"><s style="background:${colOf(p.k)};border:0"></s><span><b>${esc(p.n)}</b><small>${esc(KINDS[p.k]||p.k)}</small></span><em>Open</em></button>`).join('');
+  const go=e=>{const b=e.target.closest('[data-n],[data-i]');if(!b)return;if(b.dataset.i)return openCard(b.dataset.i);const o=d.spots[+b.dataset.n];if(o.id&&byId[o.id])openCard(o.id)};
+  $('nums').onclick=go;$('legend').onclick=go;$('also').onclick=go;
+  $('scene').classList.add('show');if(fresh)$('scene').scrollTop=0}
+$('tabs').onclick=e=>{const b=e.target.closest('[data-p]');if(b)openScene(scId,+b.dataset.p)};
+// Swipe the picture left or right to move between the parts of a town.
+{let sx=null,sy=0;const pic=document.querySelector('#scene .pic');
+ pic.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+ pic.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;
+   if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)openScene(scId,scPart+(dx<0?1:-1))},{passive:true})}
+function closeScene(){$('scene').classList.remove('show')}
+$('sceneX').onclick=closeScene;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('card').classList.contains('show'))closeCard();else closeScene()}});
+
+// ---- start --------------------------------------------------------------------------------------------------------
+chips();home();
+fetch('places.json').then(r=>r.json()).then(d=>{P=d;P.forEach(p=>byId[p.i]=p);draw()}).catch(()=>{$('count').textContent='The places file did not load'});
+</script>
+</body>
+</html>

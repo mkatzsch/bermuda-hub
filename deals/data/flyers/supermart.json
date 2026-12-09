@@ -1,140 +1,92 @@
 {
- "source": "12/2-12/6",
- "valid": "12/2-12/6",
- "read": "2026-12-02",
+ "source": "12/9-12/13",
+ "valid": "12/9-12/13",
+ "read": "2026-12-09",
  "by": "ocr",
  "items": [
   {
-   "section": "Grocery",
-   "item": "Scottish Salmon",
+   "section": "Butcher's Block",
+   "item": "Certifed Angus Beef Stir FRY Steak",
    "unit": "",
    "regular": null,
-   "price": 23.99,
+   "price": 15.29,
    "conf": 0.4
   },
   {
-   "section": "Grocery",
-   "item": "Striploin Steak",
+   "section": "Butcher's Block",
+   "item": "Certified Angus Beef Sirloin Steak",
    "unit": "",
    "regular": null,
-   "price": 29.19,
+   "price": 15.19,
    "conf": 0.4
   },
   {
-   "section": "Grocery",
-   "item": "Jumbo Shrimp",
+   "section": "Butcher's Block",
+   "item": "Lamb Kofta Burgers",
    "unit": "",
    "regular": null,
-   "price": 22.99,
+   "price": 11.49,
    "conf": 0.4
   },
   {
-   "section": "Grocery",
-   "item": "Hamburger Patties",
+   "section": "Butcher's Block",
+   "item": "Certified Angus Beef Stewing Steak",
    "unit": "",
    "regular": null,
-   "price": 8.49,
+   "price": 1.09,
    "conf": 0.4
   },
   {
-   "section": "Grocery",
-   "item": "TOP Round Ground",
+   "section": "Butcher's Block",
+   "item": "Fresh Lamb Tikka Burger",
    "unit": "",
    "regular": null,
-   "price": 5.99,
-   "conf": 0.75
-  },
-  {
-   "section": "Dairy",
-   "item": "almond Malr Vanilla) Organic mceeorenrs Gao 28 FL 02 (1.75 PT) (828 mL}",
-   "unit": "",
-   "regular": null,
-   "price": 28.02,
+   "price": 12.24,
    "conf": 0.4
   },
   {
    "section": "Dairy",
-   "item": "FulL FAT",
+   "item": "Full FAT",
    "unit": "",
    "regular": null,
-   "price": 64.02,
+   "price": 9.49,
    "conf": 0.4
   },
   {
    "section": "Dairy",
-   "item": "Pillsbury Best Chocolate Chip Cookies Cookie Dough",
+   "item": "Imported Romaine Hearts",
    "unit": "",
    "regular": null,
-   "price": 9.89,
+   "price": 7.99,
+   "conf": 0.85
+  },
+  {
+   "section": "Dairy",
+   "item": "Cookie Gingerbread Sweet Crean Oalted Scutout 12 cooxie",
+   "unit": "",
+   "regular": null,
+   "price": 7.99,
+   "conf": 0.34
+  },
+  {
+   "section": "Dairy",
+   "item": "Land 0 Lakes Butter Land Butter",
+   "unit": "",
+   "regular": null,
+   "price": 9.99,
    "conf": 0.4
   },
   {
    "section": "Dairy",
-   "item": "Imported Leeks",
+   "item": "Loose Navel Oranges",
    "unit": "",
    "regular": null,
-   "price": 6.99,
+   "price": 1.8,
    "conf": 0.4
   },
   {
    "section": "Dairy",
-   "item": "Green Seedless Grapes",
-   "unit": "",
-   "regular": null,
-   "price": 5.59,
-   "conf": 0.4
-  },
-  {
-   "section": "Dairy",
-   "item": "Celery Hearts",
-   "unit": "",
-   "regular": null,
-   "price": 5.99,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Apple Turnover",
-   "unit": "",
-   "regular": null,
-   "price": 6.29,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Chicken POT PIE",
-   "unit": "",
-   "regular": null,
-   "price": 9.72,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Ling Ling POT Stickers lingling Chicken",
-   "unit": "",
-   "regular": null,
-   "price": 12.48,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Food FOR Life Gluten Free Brown Rice Bread",
-   "unit": "",
-   "regular": null,
-   "price": 11.39,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Pillsbury Toaster Apple Strudle Sing",
-   "unit": "",
-   "regular": null,
-   "price": 7.49,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Colmans English Mustard",
+   "item": "Imported Green Peppers",
    "unit": "",
    "regular": null,
    "price": 4.49,
@@ -142,162 +94,234 @@
   },
   {
    "section": "Frozen",
-   "item": "Sparkle Laundry Detergent Sheets Spatkle",
+   "item": "Digiorno Digiorno Supreme Pizza Thin Crust",
    "unit": "",
    "regular": null,
-   "price": 111.99,
+   "price": 12.99,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "Grocery Specials Robertson Mincemeat Mincemeat Robertsons",
+   "item": "Stouffers 5 Cheese Lasagna",
    "unit": "",
    "regular": null,
-   "price": 41.16,
+   "price": 34.95,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "Waitrose Chicken Consomme Soup",
+   "item": "Woodstock Woodstock Organic Four Cheese Tortilla",
    "unit": "",
    "regular": null,
-   "price": 3.2,
+   "price": 13.99,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "Natural",
+   "item": "Apple Strudel Sticks",
    "unit": "",
    "regular": null,
-   "price": 2.18,
+   "price": 5.79,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "ECO ALL Varieties Soaps ECO Warrior",
+   "item": "Farmhouse Traditional Biscuit Selection Selection",
    "unit": "",
    "regular": null,
-   "price": 1.99,
-   "conf": 0.68
-  },
-  {
-   "section": "Frozen",
-   "item": "Waitrose Chamomile Hand Soap",
-   "unit": "",
-   "regular": null,
-   "price": 2.5,
-   "conf": 0.76
-  },
-  {
-   "section": "Frozen",
-   "item": "Waitrose Dark Chocolate Digestive Cookies Dark Chocolate",
-   "unit": "",
-   "regular": null,
-   "price": 4.35,
+   "price": 28.99,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "Napolina Penne Pasta",
+   "item": "Churchills Musical Winter Shortbread",
    "unit": "",
    "regular": null,
-   "price": 5.15,
+   "price": 43.99,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "Napolina Fusilli Pasta",
+   "item": "Thursday Cottage Mincemeat Mhursday Cottage Traditional Mincemeat",
    "unit": "",
    "regular": null,
-   "price": 5.15,
+   "price": 8.3,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "Nesqik Chocolate Powder Nesquik",
+   "item": "Farmhouse Spiced OAT Biscuits Sugar Free Crunch OAT",
    "unit": "",
    "regular": null,
-   "price": 11.49,
+   "price": 22.99,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "Itsu Chick N Ramen Noodles",
+   "item": "Churchills Making Memories Oranges Lorange",
    "unit": "",
    "regular": null,
-   "price": 4.75,
+   "price": 33.99,
    "conf": 0.4
   },
   {
    "section": "Frozen",
-   "item": "Green Giant Heart OF Palm",
+   "item": "Farmhouse Pemicoat Shortbread Biscuits",
+   "unit": "",
+   "regular": null,
+   "price": 31.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Farmhouse OAT Biscuits",
+   "unit": "",
+   "regular": null,
+   "price": 24.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Ploughmans Wooden Spoon Rack",
+   "unit": "",
+   "regular": null,
+   "price": 48.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Shaws Piccalilli Shaws Piccalilli",
+   "unit": "",
+   "regular": null,
+   "price": 28.06,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Drivers Cheese Lovers drivers",
+   "unit": "",
+   "regular": null,
+   "price": 33.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "THE Grinch Grinchmas Napkins Paper Bowls",
+   "unit": "",
+   "regular": null,
+   "price": 2.58,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Churchills Carousel Vanilla",
+   "unit": "",
+   "regular": null,
+   "price": 53.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "THE Grinch Grinchmas Paper Plates",
+   "unit": "",
+   "regular": null,
+   "price": 3.25,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "THE Grinch Grinchmas",
+   "unit": "",
+   "regular": null,
+   "price": 6.08,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Williams Hand Baked Mini Ginger Biscuits",
+   "unit": "",
+   "regular": null,
+   "price": 28.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Williams Handbaked Mini Milk Chocolate Ginger",
+   "unit": "",
+   "regular": null,
+   "price": 28.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Silver Crane Chocolate & Christmas Spice TIN",
+   "unit": "",
+   "regular": null,
+   "price": 43.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Silver Crane Festive Birds TIN",
+   "unit": "",
+   "regular": null,
+   "price": 43.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Hawkshead Lemoncello Curd",
+   "unit": "",
+   "regular": null,
+   "price": 16.5,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Hawkshead Relish Strawberry jam",
+   "unit": "",
+   "regular": null,
+   "price": 17.35,
+   "conf": 0.13
+  },
+  {
+   "section": "Frozen",
+   "item": "Williams Handbaked Mini White Chocolate OAT",
+   "unit": "",
+   "regular": null,
+   "price": 28.99,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Williams Handbaked Mini Milk Chocolate Orange Biscuits",
+   "unit": "",
+   "regular": null,
+   "price": 31.0,
+   "conf": 0.4
+  },
+  {
+   "section": "Frozen",
+   "item": "Waitrose HOT Chocolate Bombe",
    "unit": "",
    "regular": null,
    "price": 5.99,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Nesqik Strawberry Powder Strawberry Nesquik",
-   "unit": "300g",
-   "regular": null,
-   "price": 11.49,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "cUrry",
-   "unit": "",
-   "regular": null,
-   "price": 4.75,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Handkerchief",
-   "unit": "",
-   "regular": null,
-   "price": 0.1,
-   "conf": 0.5
-  },
-  {
-   "section": "Frozen",
-   "item": "Barbecue",
-   "unit": "",
-   "regular": null,
-   "price": 4.99,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Arnotts Shapes Chicken Crackers Fried Chicken",
-   "unit": "",
-   "regular": null,
-   "price": 17.56,
-   "conf": 0.4
-  },
-  {
-   "section": "Frozen",
-   "item": "Dettol ALL Varieties Body Washes Dettoll",
-   "unit": "",
-   "regular": null,
-   "price": 11.99,
    "conf": 0.4
   }
  ],
  "ocr": {
   "images": [
    {
-    "file": "12-2-12-6-39311f_48bd87948ab04969abd58fc624b20637~mv2.png",
+    "file": "12-9-12-13-39311f_48bd87948ab04969abd58fc624b20637~mv2.png",
     "lines": 6,
     "low": 1,
     "items": 0
    },
    {
-    "file": "12-2-12-6-39311f_29bc6b240f654331bcd7264077a1490d~mv2.jpg",
-    "lines": 261,
-    "low": 36,
-    "items": 35
+    "file": "12-9-12-13-39311f_a96e2178c7824a45b00922d759bc5e37~mv2.png",
+    "lines": 273,
+    "low": 45,
+    "items": 38
    }
   ],
   "readers": [

@@ -1,0 +1,19 @@
+{
+ "note": "Our own photos for Explore places. Each place id (from explore.json) lists its photo files, which live in site/places, already shrunk to 1200 pixels with the phone's location data removed. cap is the caption, w and h the picture size. web_first: true keeps the Wikimedia photo in front. Read by explore_doc in run.py. Photos still waiting for a place are in photos_inbox.",
+ "sites": {
+  "trail-railway-ferry-point": {"photos": [
+   {"f": "ferry-reach-rock-cut.jpg", "cap": "The trail runs through a cutting in the rock", "w": 900, "h": 1200},
+   {"f": "ferry-reach-rocky-coast.jpg", "cap": "The rocky shore of the park", "w": 900, "h": 1200},
+   {"f": "ferry-reach-north-shore.jpg", "cap": "Casuarinas above the north shore", "w": 900, "h": 1200},
+   {"f": "ferry-reach-wooded-path.jpg", "cap": "A wooded path in the park", "w": 900, "h": 1200}
+  ]},
+  "story-ferry-reach": {"photos": [
+   {"f": "ferry-reach-rocky-coast.jpg", "cap": "The rocky shore of Ferry Point Park", "w": 900, "h": 1200},
+   {"f": "ferry-reach-rock-cut.jpg", "cap": "The trail runs through a cutting in the rock", "w": 900, "h": 1200}
+  ]},
+  "clarence-cove": {"web_first": true, "photos": [
+   {"f": "admiralty-tunnel-upper.jpg", "cap": "The tunnel entrance at the top of the park", "w": 900, "h": 1200},
+   {"f": "admiralty-tunnel-plaque-1850.jpg", "cap": "The plaque: made under the direction of Admiral the Earl of Dundonald, 1850", "w": 900, "h": 1200}
+  ]}
+ }
+}

@@ -1,10 +1,299 @@
-# De Rock (formerly Bermuda Hub) handover, Tuesday 24 November 2026 (updated since: the section dated Friday 4 December, evening, is the newest)
+# De Rock (formerly Bermuda Hub) handover, Tuesday 24 November 2026 (updated since: the section dated Tuesday 8 December is the newest)
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
 
+## Tuesday 8 December 2026, 9:20pm: the direction changed to an old sea chart
+
+THIS IS THE NEWEST SECTION. Read it first. Nothing in it is in the live app. run.py is still 2.28.
+
+- THE PAINTED SCENES ARE PROBABLY DEAD. Matt's girlfriend said they look "very AI generated" and "all the same", and
+  she did not like the two restyles either (print poster, gouache). Matt: "i feel like we are using the wrong tool".
+  Stop spending SpriteCook credits (310 left) unless Matt asks. The prototype still shows the painted scenes.
+- A code drawn tilted map of Flatts from OpenStreetMap shapes was tried (map_build\scene_map.py 0.3, flatts_map.svg).
+  Matt: "honestly not great". It did prove the real layout of Flatts: Harrington Sound is to the north east behind
+  the Aquarium, Flatts Bridge is the one by the Aquarium, the open north shore is to the west. overpass-api.de
+  answered "permanently banned" from the laptop's connection: do not use it and do not work round it. The
+  openstreetmap.org map call worked for small boxes (api/0.6/map.json?bbox=...).
+- WHAT MATT WANTS NOW: something unique, "the old chart look, almost like pirates". Told him uniqueness comes from
+  what only De Rock has: the sea and reef as the star, a map that is alive (tide, ferry, light), a time slider
+  through the 311 dated stories, and local names. He picked the old chart.
+- THREE MOCK UPS MADE, no AI, no credits: map_build\old_chart.py 0.1 draws the whole reef platform from dem.npz
+  (real depths, soundings in fathoms, the reef, the coast, hill shading) with all 30 wreck cards as red crosses.
+  Looks: antique, treasure, night. Pictures: map_build\chart_antique.jpg, chart_treasure.jpg, chart_night.jpg.
+  Decoration only: paper, compass rose, rhumb lines, the ship. From my own knowledge, to check: the names North
+  Lagoon, Western Ledge, North East Breakers and where they sit. Fonts are IM Fell English and Pirata One (open
+  licence), fetched from the google/fonts repository on GitHub, not saved on the laptop.
+  Matt has NOT yet said which look he likes.
+- IF HE PICKS ONE: the plan is a live map (MapLibre is the right engine, free, tilts and zooms) styled to match,
+  with the chart as the island view. Not started. Not tested inside the Claude artifact.
+- extract-taste (github.com/ibelick/skills) was read, not installed and its script not run. Its method can be
+  followed by hand on Bermudian sources (old charts, house colours). Matt has not sent a reference.
+
+## Tuesday 8 December 2026, 4:30pm: towns as sets of scenes, 18 scenes in the prototype
+
+The 9:20pm section above is newer.
+
+WHAT CHANGED SINCE THE 3:40pm NOTE BELOW:
+- Matt said yes to "districts": each town is a set of painted scenes you swipe or tap between. He has seen the
+  first twelve in the prototype ("it looks so much cooler"). He has NOT yet seen or judged the last six.
+- 15 new scenes were made (16 credits each) and one was edited twice, and Flatts was redone. 310 credits remain after the style test. All ids are in
+  map_build\spritecook-assets.json. The prompts are stored with each asset (get_asset_metadata).
+    Dockyard:     dock1 the Keep, dock2 Clocktower and wharves, Ireland Island South (v3 is the good one,
+                  asset 3a374838; v1 and v2 are superseded)
+    Hamilton:     ham1 west waterfront, ham2 civic heart, ham3 east end and fort
+    St George's:  stg1 King's Square, stg2 lanes and church hill, stg3 forts and beaches
+    New places:   south shore beaches, Gibbs Hill Lighthouse, Somerset, Flatts, Crystal Caves and Bailey's Bay,
+                  St David's
+- MATT CORRECTED IRELAND ISLAND SOUTH TWICE. The right layout: the Convict Cemetery is across the road from the
+  Royal Naval Cemetery, up on the peninsula beside the cottages, and Glass Beach is BELOW it (south of it) on the
+  west shore. The saved pins agree. Lesson: check pins against each other before writing a layout, and ask Matt
+  when a place is small and local.
+- MATT ALSO CORRECTED FLATTS ("take a look at google maps"). Flatts v2 (asset f220c58d) is laid out from Google Maps:
+  the inlet runs east to west, the Aquarium is on the strip of land on its north side, the village is on the south
+  shore, the one bridge is at the east end where the inlet meets Harrington Sound. v1 is superseded. google.com is
+  now allowed in the Claude browser pane, so LOOK AT GOOGLE MAPS BEFORE WRITING ANY SCENE LAYOUT. The other five
+  new places were laid out from pins only and have not had that check.
+- CARD IDEA FROM MATT: Frank Watlington, the Bermudian who first recorded humpback whale song (1950s, Navy
+  hydrophones off St David's; his tapes went to Roger and Katy Payne and became Songs of the Humpback Whale, 1970;
+  Pete Seeger wrote a song from it). Sources found: Royal Gazette, National Geographic, Frontiers in Marine Science
+  2022. Matt thinks he may live in Watlington's old house. Do not pin a private home.
+- Editing a scene works: generate_game_art with edit_asset_id and a prompt that says keep everything and change
+  one thing. It kept the rest of the picture. Same cost, 16 credits.
+- The south shore scene looks SOUTH (land at the bottom, ocean and a whale at the top). The lifeguard tower is in
+  the middle of Horseshoe Bay and the small cafe is at the right hand end, as Matt asked. All others look north.
+
+STYLE IS NOW AN OPEN QUESTION (4:50pm). Matt's girlfriend said the scenes look "very AI generated" and "all look
+the same". I agreed and told Matt so. A two by two test was run with edit_asset_id (layouts held exactly): King's
+Square and the south shore beaches, each as A print poster (flat colour, about eight colours) and B gouache and ink.
+The sheet is "De Rock style test.jpg" in the chat. The four ids are in spritecook-assets.json. Matt has NOT yet
+picked. Do not make or redo any more scenes until he does. If a new look is picked, every scene is restyled by
+edit (16 credits each, 19 scenes), with its own colours for each place, and always "white stepped roofs" in the
+prompt. 310 credits remain, so a full restyle (about 304) would use nearly all of them.
+- FRANK WATLINGTON CARD ADDED (Matt said yes): people-watlington in explore.json (357 cards now), saved on the
+  laptop, live with the next build. Not in the prototype's places.json. The sci-whales card line that called his the
+  first recording anywhere was corrected: Woods Hole found a 1949 Bermuda recording in 2025 (Royal Gazette, 25 March
+  2026). Still to do: an On this day entry for 7 March 1949, a quiz question, and linking the whale pin and the
+  St David's Lighthouse pin to the card. No birth or death dates were found for him.
+
+THE PROTOTYPE (same artifact, now version 0.3, https://claude.ai/artifact/1zuZsREHasgck3eoQY8hNf):
+- Seven round buttons: Dockyard (4 parts, the last is Ireland Island South), Hamilton (4), St George's (4), South
+  shore (2), Somerset (1), Flatts and the caves (2), St David's (1). 18 pictures, about 135 numbered pins placed by
+  eye. Pink pins open a card, dark pins say "No card written yet".
+- SCENES in the page script now holds parts. A part can carry its own lat, lon and r for "more places close by".
+- Tested at phone size with a script: every part opens, no page errors. Swipe is NOT tested (no touch in the
+  test browser). Matt has not said how it feels on his iPhone.
+- Ireland Island South is under Dockyard because two buttons 1 km apart overlap on the island view.
+- The first eleven town pictures are the sharp 1024 pixel PNGs shrunk to 800. Ireland Island South and the six
+  new places are 600 pixel screenshots until Matt downloads their PNGs.
+- A copy of the page is map_build\explore_prototype.html.
+
+FILES ON THE LAPTOP:
+- Matt's SpriteCook downloads land in the old "map art" folder (with a space) under their id names. Copy each
+  into map_art with a clear name. Done for 12 scenes (scene-*.png). NOT yet downloaded: Ireland Island South v3
+  and the six new places. The cap of 10 saved pictures starts 14 December.
+- map_art and map_build are still only on the laptop. Copy them to OneDrive.
+
+MY OWN VIEW, TOLD TO MATT, NOT YET ANSWERED:
+- Redo Hamilton west waterfront (the Princess reads as a plain pink row and the Birdcage is tiny) and St George's
+  lanes (the Unfinished Church is small at the top edge). 32 credits.
+- From my own knowledge, not looked up: the yacht club at Albuoy's Point, the Town Hall on the right of King's
+  Square, the White Horse on the left, the bridge at the bottom of Ireland Island South going to Boaz Island.
+
+NEXT, in order:
+ 1. Matt looks at the six new places and says what is wrong. Fix by edit where possible.
+ 2. Matt downloads the seven missing PNGs. Copy and rename them, swap the soft pictures in the prototype.
+ 3. Write the missing cards: the Clocktower, Commissioner's House, Front Street, King's Square, the Town Hall, the
+    Deliverance, the wharves, Theo's Cove, Parson's Bay, Somerset Bridge, Mangrove Bay, the Cabinet Building and
+    Cenotaph, Grotto Bay, the Causeway.
+ 4. The painted island for the island view (still needs island_shape_reference.jpg uploaded to SpriteCook).
+ 5. Build the new Explore into run.py.
+- Also found: the Lagoon Park card pin is marked approximate and sits about 300 m north east of where Google puts
+  the lagoon. Run repin.bat or fix by hand.
+- Usage, 1 to 8 December (Matt pasted GoatCounter): about 79 real opens (66 browser, 13 home screen), about 10 a
+  day and flat, 83% Bermuda, 94% iPhone, 7 Share taps, 2 visits from a shared event page.
+
+## Tuesday 8 December 2026: Explore redesign, the painted map, SpriteCook
+
+The 4:30pm section above is newer. Nothing here is in the live app yet. run.py is still 2.28.
+
+UPDATE, 8 December 3:40pm (NEWEST NOTE, written by the map session. The 3:30pm note below came from another chat
+and still stands, but where the two differ on the map plan, this one is later):
+
+THE PLAN CHANGED TODAY, AND MATT LIKES THE RESULT ("i actually really like this").
+- Pasting the separate building pieces onto the computed map was tried and rejected ("the map looks dumb",
+  "it just looks off"). Two causes: at island zoom each piece is drawn about 2 km wide, so clusters pile up
+  and spill into the sea; and three Hamilton positions had been placed from memory and were 140 to 215 m out.
+  RULE: look positions up (the places search tool gives Google coordinates). Never place from memory.
+- WHAT WORKS: each town is ONE painted scene from SpriteCook, with the real layout written into the prompt.
+  Three are made and Matt approved the look ("much much better"):
+    scene-hamilton     asset 36e6855c-4866-4c87-ad3b-598b07f0cf2b
+    scene-dockyard     asset 614e671b-05ef-4e6f-b69a-ed6a2c068d22
+    scene-st-georges   asset 16c901ea-4d0b-415a-9177-65bfc1451e7f
+  Settings: generate_game_art, pixel false, model gpt-image-2.5-sunburst, quality medium, bg_mode include,
+  1:1, smart_crop false, style_asset_ids [the Clocktower 17b637a8...]. 16 credits each. 662 credits remain.
+  The prompts are stored with each asset in SpriteCook (get_asset_metadata) and follow one pattern: "A
+  hand-painted isometric town scene for a painted strategy game map ... the whole frame is filled edge to
+  edge ... Layout, from bottom to top: ..." then the same light and "no text" lines as the piece prompt.
+  All three are in map_build\spritecook-assets.json. MATT HAS NOT DOWNLOADED THESE THREE PNGs YET. They must
+  be in map_art before the free plan's cap of 10 saved pictures on 14 December.
+- The scenes are paintings, not street maps: landmarks sit right relative to each other, the lanes and
+  houses between them are invented. Pins on a scene are placed by hand on the painted landmarks.
+- Seeing SpriteCook pictures: the cloud shell still cannot download or upload (api.spritecook.ai is blocked
+  there). But Matt allowed api.spritecook.ai in the Claude browser pane on the laptop, so open a picture's
+  sprite_url there and take a screenshot to check it. That is how the three scenes were checked.
+
+THE THREE LAYERS NOW AGREED:
+ 1. Island view: one map of the whole island with a dot for every place and a round button per scene.
+    For now this is the computed map (map_build\map4.py 1.2: NOAA depth and height, geoBoundaries coast,
+    roads from events/data/streets.json, Harrington Sound painted in). Matt wants it Bermuda focused with the
+    near shore reefs showing, not the whole reef platform. A painted island from SpriteCook is wanted but
+    NOT DONE: it needs map_build\island_shape_reference.jpg uploaded to SpriteCook as a reference so the shape
+    stays true, and the cloud shell cannot upload. Do it through the laptop screen with Matt there, or ask him
+    to upload it.
+ 2. Painted scenes for the places people picture. Done: Hamilton, Dockyard, St George's. Planned: Horseshoe
+    Bay and the south shore beaches, Gibbs Hill lighthouse, Somerset and the bridge, Flatts and Harrington
+    Sound, Crystal Caves and Bailey's Bay, St David's with the airport and Cooper's Island.
+ 3. Everywhere else: no scene. The island map zooms and the list shows that area's places.
+- The 21 separate pieces in map_art are still useful as small icons and card artwork. Not as map stickers.
+
+THE PROTOTYPE (Matt has it open and likes it):
+- Artifact "De Rock Explore prototype", https://claude.ai/artifact/1zuZsREHasgck3eoQY8hNf
+  (slug 0815ca4f-9865-49cd-bc68-0c3fada0b7f0, published from files: index.html, island.jpg, dockyard.jpg,
+  hamilton.jpg, stgeorges.jpg, places.json). A copy of index.html is map_build\explore_prototype.html.
+  To change it: list_files, then publish_files in patch mode with the slug and base_version.
+- It has: the island map with pan, pinch and zoom buttons, a dot for each pinned place coloured by the five
+  groups, search, group chips and a My Bermuda hearts chip that filter map and list together, a list sheet,
+  three round scene buttons, each scene with numbered landmarks and "more places close by", and place cards
+  with the Close pill top right. places.json is cut from explore.json (351 places, text shortened).
+- Its scene pictures are 600 pixel screenshots, softer than the real 1024 pixel PNGs. Swap them once the
+  PNGs are in map_art (shrink to JPEG or WebP, about 150 KB each).
+- Tested once in a phone sized browser, no page errors. Matt was looking at it in the Claude app. He has not
+  yet said how pinch zoom feels on his iPhone.
+- Not in it: Plan my day, live pins. Nothing is in run.py. run.py is still 2.28.
+
+MATT'S NEXT ASKS (his last message of this session, start here):
+ 1. "You should be able to expand Hamilton, St George's and Dockyard... there's a ton of stuff to see there."
+    One picture per town is too little. Offered answer, not yet built: make each town a set of scenes
+    (districts) that you swipe or tap between, or one wider scene you can pan, with far more numbered
+    landmarks, and write the missing cards. Hamilton alone has 16 more cards within 500 m and St George's 23.
+ 2. "Even south Ireland Island, it's so cool, we can bring it to life no?" Yes. Give Ireland Island South its
+    own scene (look up what is there first: the Royal Naval Cemetery and Lagoon Park at least; confirm the
+    rest, do not write from memory).
+ 3. Then the other six scenes, the painted island, and building the new Explore into run.py.
+
+FOUND ALONG THE WAY, NOT FIXED:
+- streets.json has NO City of Hamilton streets. Front Street, Reid, Church, Queen, Court and Victoria Street
+  are missing (Pitts Bay Road and Cedar Avenue are there). So the street game can never ask a city street on
+  Pembroke days. Likely cause, unconfirmed: OpenStreetMap maps the City as its own area and streets.py only
+  keeps roads inside the nine parish boundaries. The Town of St George may have the same hole. Fix streets.py,
+  then Matt runs streets_mine.bat.
+- No card exists for: the Clocktower, Front Street, King's Square, St George's Town Hall, the Deliverance,
+  the Dockyard cruise wharf. The prototype shows them as "No card written yet".
+- Horseshoe Bay piece v1 is the pick, but it is wrong in one way (Matt): there is no concession in the middle.
+  The lifeguard tower is in the middle and a small concession is on the right. Fix it when the Horseshoe
+  scene is made.
+- Settled: "governors house" meant Commissioner's House. The pink hotel piece is "close enough".
+- BACK UP: map_art (about 34 MB), map_build and the old "map art" folder (Matt's raw downloads with five
+  duplicates, safe to delete) exist only on the laptop. Copy map_art to OneDrive or let the build push it.
+
+UPDATE, 8 December 3:30pm (from another chat, earlier than the note above):
+- THE PAINTED PIECES ARE NOW ON THE LAPTOP. Documents\BermudaHub\map_art holds 21 PNGs with clear names
+  (dockyard-*, hamilton-*, st-georges-*, south-shore-*, harbour-ferry, and two old-grass-base_* to ignore).
+  So step 1 of the next steps can start straight away: stage them and place them on the map.
+  Both Horseshoe Bay versions are there (v1 and v2). Matt has not yet picked one.
+- FIRST LOOK ON A REAL PHONE. Matt sent a screenshot of Explore in run.py 2.28 on his iPhone. What it shows:
+  (1) The island of lights is only dots on a dark box. With no land shape it does not read as Bermuda.
+      This is the thing the painted map replaces.
+  (2) Under the Places, Field guide, Ocean, Bus and ferry tabs there is a row of cut off pill shapes
+      sitting behind the Christmas lights. It looks like a clipped or half hidden row. Find it and fix it.
+  (3) The header wraps: Share and Search fit beside "updated 8 Dec 2026" but Report drops to its own line.
+  (4) The "What is near me?" and "History near me" card has empty space under the buttons.
+  (5) The five groups start below the fold, so the first screen is mostly header, buttons and dots.
+  The new Explore should open on the painted map with search over it, and fold these into it.
+
+WHY: Matt rated Explore "1/5, impossible to navigate". He approved a map first redesign, in the way theme
+park apps work, and wants the map itself to be artwork. His style reference is strategy game maps
+(Civilization VII, Victoria 3, Crusader Kings III, Manor Lords, Total War, Company of Heroes 3,
+Age of Wonders 4).
+
+THE AGREED DESIGN:
+- Four zoom levels: Reef, Island, Parish, Place. Each parish gets its own zoom. The opening view should show
+  the whole reef platform, not just the land.
+- Map first, with a bottom sheet list. Search, mood chips that filter both map and list, hearts
+  ("My Bermuda"), live pins, Plan my day.
+- 10 to 15 hero landmarks as unique paintings, about 15 reusable type pieces (fort, beach, wreck, church,
+  pub, park and so on), and everything else shown only when zoomed in. That is how 272 pins stay readable.
+- Landmarks are clusters of separate pieces with NO bases. Matt disliked the first four because each sat on
+  the same round grass island with palms.
+- What locals picture, in Matt's words: Dockyard is the cruise ships, the "governors house" (I took this as
+  Commissioner's House, not yet confirmed) and the fort. Hamilton is the church, Front Street, the Hamilton
+  Princess, the harbour, the parks in town, the forts. St George's is the UNESCO site, the unbuilt church,
+  the forts, the harbour. South shore is whales and beaches. Horseshoe Bay gets its own showpiece.
+- The mock ups are on the Design canvas artifact https://claude.ai/artifact/9mmrSTqP5x8bdXqGpVYsoR
+  (slug 470979f7-6a6a-443f-a81a-342f624b3844; files Main, Explore, ExploreList, PlanDay, MapArt).
+
+THE MAP BASE (all code is now in the map_build folder on the laptop):
+- Coastline: geoBoundaries BMU ADM0, CC BY 4.0 (BMU_ADM0.geojson). It needs a credit line in the app. The
+  parish file (ADM1) came back empty, so true parish borders are still not sourced. Parish zoom can use the
+  extent of each parish's own sites (explore.json has a parish field).
+- Hills and reef depth: NOAA "Bermuda 3 arc-second Coastal Digital Elevation Model", the file
+  bermuda_3_msl_2013.nc in the BermudaHub folder (13 MB, variable Band1, it includes Challenger and Argus
+  banks). It needs a credit line too. dem.npz is a cut of it. A finer 1 arc-second NOAA file exists and
+  would sharpen the hills. Matt has not downloaded it.
+- Scripts: art.py (first chart style), art2.py (painted map, uses mini.py), relief.py (makes sea.png and
+  land.png from dem.npz), art3.py (puts the real depth and height pictures into the art2 output).
+  mini.py holds the drawn miniatures Matt rejected ("look cheap"). Keep it only as a fallback.
+- Known faults: Harrington Sound shows almost white because the NOAA data has it near zero depth, so it
+  must be painted in. Reef name labels were placed from memory and are approximate. The current crop cuts
+  off most of the reef.
+- The bermuda_3_msl_2013.nc file and dem.npz do not need to be on GitHub. Consider adding them to
+  .gitignore and copying them to OneDrive instead.
+
+SPRITECOOK (the image tool Matt chose after rejecting a commission on cost):
+- Connected as a plugin and connector on Matt's account (m...@aitide.com). He bought 1,000 top up credits.
+  710 remain. The plan tier is still free.
+- Settings that work: generate_game_art, pixel false, model gpt-image-2.5-sunburst, quality medium,
+  transparent background, 1:1. One picture costs 8 credits, plus 8 for each reference picture, so 16 with
+  one style reference. Tell Matt the credit cost of every batch.
+- Style reference for the whole set: the Dockyard Clocktower with no base,
+  asset 17b637a8-c022-4fbd-aeaf-dab93a7b8ca5. Matt approved it ("much cooler").
+- The prompt pattern: "A hand-painted isometric miniature of X, made as a building piece to place on a
+  painted strategy game map. Only the building itself, standing free with nothing around it: no ground, no
+  grass, no base, no trees. Three quarter view from above, as in an isometric game, centered and fully
+  inside the frame with generous padding. Warm afternoon sun from the upper left, left sides bright, right
+  sides in soft shade. Same painterly brushwork, colour richness and detail as the reference image. Crisp
+  readable silhouette. No text, no labels, no watermark, no border."
+- All 23 pictures and their asset ids are listed in map_build\spritecook-assets.json.
+- Do not have the tool imitate a named artist (Graham Foster, Birdsey, Ming, Fish). Matt was told this.
+- Claude's workspace cannot download from SpriteCook. Matt must download each picture as a PNG (PNG keeps
+  the see through background) into Documents\BermudaHub\map_art. He was doing this when the chat ended.
+- WARNING: the free plan keeps only 10 saved pictures from 14 December 2026 and Matt has 23. Download
+  everything before then, or take the Starter plan ($12).
+
+WAITING ON MATT:
+- The PNGs in the map_art folder.
+- Which of the two Horseshoe Bay versions he prefers (7915c96d... and 09fc1033...).
+- Whether to redo the pink hotel. It reads like a block of flats. The real one is longer and lower with a
+  marina in front.
+- Whether "governors house" meant Commissioner's House.
+- His wreck video idea. He said "I have an idea" and has not described it yet.
+- How run.py 2.28 feels on a real phone. Nothing since 6 December has been checked on one.
+
+NEXT STEPS, in order:
+1. List map_art, stage the PNGs, and place them on the NOAA based map in their true positions. Widen the
+   view to the whole reef and paint in Harrington Sound. Show Matt the picture before anything goes live.
+2. Retire the three grass base pieces. Make the pieces still missing: Gibbs Hill and St David's lighthouses
+   without bases, Crystal Caves, Somerset Bridge, the airport, a cahow over Nonsuch, and the type pieces.
+   Remember Gibbs Hill is white and St David's has the red band.
+3. Other map upgrades offered, in my order of value: painted textures (grass, pink sand, coral), roads and
+   the Railway Trail, life on the water, time of day and weather, true parish borders.
+4. Build the new Explore into run.py. Bake the map to an image at build time in the laptop pipeline. Add
+   the two credit lines.
+5. Then pop build part 2 (see the 6 December note below).
+
 ## Friday 4 December 2026, evening: finds added, second Gazette read, two cards
 
-THIS IS THE NEWEST SECTION. Read it first. The later afternoon section follows it.
+The 8 December section above is newer. The 6 December notes are just below, then the later afternoon section.
 
 SUNDAY 6 December, 11am, WOW BUILD STARTED (newest note, the midday note follows):
 - run.py 2.26: "Right now in Bermuda", a living picture at the top of the Today tab (div tlive, classes lv*).
