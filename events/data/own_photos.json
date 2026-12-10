@@ -14,6 +14,41 @@
   "clarence-cove": {"web_first": true, "photos": [
    {"f": "admiralty-tunnel-upper.jpg", "cap": "The tunnel entrance at the top of the park", "w": 900, "h": 1200},
    {"f": "admiralty-tunnel-plaque-1850.jpg", "cap": "The plaque: made under the direction of Admiral the Earl of Dundonald, 1850", "w": 900, "h": 1200}
+  ]},
+  "park-southlands": {"photos": [
+   {"f": "southlands-quarry-cut.jpg", "cap": "The path through a deep quarry cut, hung with banyan roots", "w": 900, "h": 1200},
+   {"f": "southlands-banyan-canopy.jpg", "cap": "Looking up into the banyans", "w": 900, "h": 1200},
+   {"f": "southlands-quarry-garden-steps.jpg", "cap": "An arch and steps in one of the old quarry gardens", "w": 900, "h": 1200},
+   {"f": "southlands-quarry-archway.jpg", "cap": "An arched passage through a quarry wall", "w": 900, "h": 1200},
+   {"f": "southlands-mausoleum.jpg", "cap": "The Morgan tomb, with a winged sun carved over the door", "w": 900, "h": 1200},
+   {"f": "southlands-plaque-james-morgan.jpg", "cap": "Inside the tomb: James Morgan of Montreal, born Glasgow 1846, died Bermuda 1932", "w": 1200, "h": 900},
+   {"f": "southlands-plaque-anna-morgan.jpg", "cap": "Inside the tomb: Anna E. Lyman Morgan, born Goshen, Connecticut, 1847, died 1929", "w": 900, "h": 1200},
+   {"f": "southlands-stone-basin.jpg", "cap": "A rockwork basin left from the gardens", "w": 900, "h": 1200},
+   {"f": "southlands-rockwork-planter.jpg", "cap": "A rockwork planter against a quarry wall", "w": 900, "h": 1200}
+  ]},
+  "lagoon-park": {"photos": [
+   {"f": "lagoon-park-pond.jpg", "cap": "The pond, seen through the casuarinas", "w": 900, "h": 1200},
+   {"f": "lagoon-park-ruin.jpg", "cap": "The derelict building by the pond", "w": 900, "h": 1200}
+  ]},
+  "convict-cemetery": {"photos": [
+   {"f": "convict-cemetery-marker.jpg", "cap": "The Bermuda National Trust marker at the cemetery", "w": 900, "h": 1200}
+  ]},
+  "hog-bay": {"photos": [
+   {"f": "hog-bay-shore-clear-water.jpg", "cap": "The shore at Hog Bay Park", "w": 900, "h": 1200},
+   {"f": "hog-bay-shore-rocks.jpg", "cap": "The rocky western shore", "w": 900, "h": 1200},
+   {"f": "hog-bay-lime-kiln.jpg", "cap": "The lime kiln: a round pit cut in the rock, fenced off", "w": 900, "h": 1200},
+   {"f": "hog-bay-chimney.jpg", "cap": "An old stone chimney standing in the bush", "w": 900, "h": 1200}
+  ]},
+  "trail-hog-bay": {"photos": [
+   {"f": "hog-bay-lime-kiln.jpg", "cap": "The lime kiln: a round pit cut in the rock, fenced off", "w": 900, "h": 1200},
+   {"f": "hog-bay-chimney.jpg", "cap": "An old stone chimney standing in the bush", "w": 900, "h": 1200},
+   {"f": "hog-bay-shore-clear-water.jpg", "cap": "The shore at Hog Bay Park", "w": 900, "h": 1200}
+  ]},
+  "story-hog-bay": {"photos": [
+   {"f": "hog-bay-lime-kiln.jpg", "cap": "The lime kiln: a round pit cut in the rock, fenced off", "w": 900, "h": 1200},
+   {"f": "hog-bay-chimney.jpg", "cap": "An old stone chimney standing in the bush", "w": 900, "h": 1200},
+   {"f": "hog-bay-shore-clear-water.jpg", "cap": "The shore at Hog Bay Park", "w": 900, "h": 1200},
+   {"f": "hog-bay-shore-rocks.jpg", "cap": "The rocky western shore", "w": 900, "h": 1200}
   ]}
  }
 }

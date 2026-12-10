@@ -3678,12 +3678,16 @@
    "era": "Old estate, now a public park",
    "access": "Free; off South Road, with paths down to the beach.",
    "kids": "Giant banyan trees to explore and a walk that ends at the sea.",
-   "see": "The banyan grove, old quarry gardens, the ruins of the estate buildings, and one of the Invader mosaics by the beach.",
+   "see": "The banyan grove, the old quarry gardens with their arches and steps, the Morgan tomb on the hill, the ruins of the estate buildings, and one of the Invader mosaics by the beach.",
    "story": "Thirty seven acres of woodland on the Warwick south shore, saved from development and made a public park. The estate goes back to the 1700s, when it was the home of the ministers of Christ Church, Warwick.",
    "links": [
     [
      "The Bermudian, Exploring Bermuda's Outdoor Places and Spaces",
      "https://www.thebermudian.com/home-a-garden/nature/exploring-bermudas-outdoor-places-and-spaces/"
+    ],
+    [
+     "Bermuda National Trust, Built Heritage: Southlands",
+     "https://www.bnt.bm/wp-content/uploads/2023/10/Southlands.pdf"
     ]
    ],
    "wiki": [
@@ -3698,8 +3702,26 @@
       "The houses of the estate now stand in ruins under ferns and moss. There is a tomb on the grounds, that of an owner, James Morgan, and his wife.",
       "The park runs down to Marley Beach. It is open to the public but not maintained, so wear proper shoes."
      ]
+    ],
+    [
+     "The Morgans of Montreal",
+     [
+      "Anna Morgan, wife of the Montreal merchant James Morgan, bought 31 and a half acres and an old Bermuda house here in 1913. The Bermuda National Trust traces the core of the house to 1820 for certain, and perhaps to 1745.",
+      "James was born in Glasgow in 1846 and ran Morgan's, the Montreal department store, with his family. Southlands was his retirement project. He extended the house with stone from his own quarries and kept buying land until he had more than 80 acres.",
+      "He turned the quarries into gardens, each with its own theme and planted with exotic imports. The Egyptian quarry had a pool of water lilies edged with papyrus.",
+      "The Morgans gave to Warwick Academy and held fundraisers here for the new King Edward VII Memorial Hospital. Morgan Road, beside the school, is named for him."
+     ]
+    ],
+    [
+     "The tomb on the hill",
+     [
+      "Anna died in 1929 and James in 1932, and both were laid in a tomb set into the hillside. The bronze plates are still on the wall inside: Anna E. Lyman Morgan, born Goshen, Connecticut, 13 September 1847, and James Morgan of Montreal, born Glasgow, 28 September 1846, died Bermuda, May 1932.",
+      "The stone over the doorway is carved with a winged sun, the Egyptian sign that guards a tomb, a match for his Egyptian garden.",
+      "Later owners, Grace Metzger Torrey and then Brigadier Harry Maconochie, kept the quarry gardens up and often opened them to visitors. After 1977 they were left to grow wild."
+     ]
     ]
-   ]
+   ],
+   "fact": "The owner of Southlands, a Montreal department store man, is buried in the park under a carved Egyptian winged sun."
   },
   {
    "id": "park-victoria-park",

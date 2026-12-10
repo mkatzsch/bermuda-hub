@@ -1,57 +1,9 @@
 {
  "v": 1,
- "read": "2026-12-09",
+ "read": "2026-12-10",
  "days": 8,
  "studios": {
   "shamana": [
-   {
-    "date": "2026-12-09",
-    "start": "06:30",
-    "end": "07:30",
-    "name": "VINYASA",
-    "with": "Joel",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "09:15",
-    "end": "10:15",
-    "name": "ROOTED",
-    "with": "Shaela",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "12:00",
-    "end": "12:45",
-    "name": "DERRIÈRE",
-    "with": "Shaela",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "13:00",
-    "end": "13:45",
-    "name": "VINYASA",
-    "with": "Rose",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "14:00",
-    "end": "14:45",
-    "name": "MEGAmat",
-    "with": "Rose",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "17:30",
-    "end": "18:30",
-    "name": "NEW MOON SOUND BATH",
-    "with": "Rose",
-    "venue": "SHAMANA CIRCLE"
-   },
    {
     "date": "2026-12-10",
     "start": "07:00",
@@ -347,57 +299,57 @@
     "name": "SPIRIT",
     "with": "Rose",
     "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "07:00",
+    "end": "08:00",
+    "name": "MAGIC HOUR",
+    "with": "Rose",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "09:15",
+    "end": "10:15",
+    "name": "BARRE",
+    "with": "Cammii",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "12:00",
+    "end": "12:45",
+    "name": "INFERNO",
+    "with": "Cammii",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "13:00",
+    "end": "13:45",
+    "name": "MEGAbarre",
+    "with": "Rose",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "17:30",
+    "end": "18:30",
+    "name": "DERRIÈRE",
+    "with": "Zoey",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "18:45",
+    "end": "19:45",
+    "name": "YIN",
+    "with": "Zoey",
+    "venue": "SHAMANA CIRCLE"
    }
   ],
   "salt": [
-   {
-    "date": "2026-12-09",
-    "start": "07:15",
-    "end": "08:00",
-    "name": "heated barre",
-    "with": "Emily",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "09:15",
-    "end": "10:00",
-    "name": "heated vinyasa flow",
-    "with": "Jen",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "10:30",
-    "end": "11:30",
-    "name": "vinyasa flow + nidra",
-    "with": "Shara",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "12:30",
-    "end": "13:15",
-    "name": "slow flow",
-    "with": "Emily",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "17:30",
-    "end": "18:15",
-    "name": "heated candlelit pilates",
-    "with": "Jen",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-09",
-    "start": "19:00",
-    "end": "20:00",
-    "name": "candlelit slow flow",
-    "with": "Dileri",
-    "venue": "salt yoga studio"
-   },
    {
     "date": "2026-12-10",
     "start": "06:30",
@@ -684,6 +636,54 @@
     "end": "20:00",
     "name": "candlelit slow flow",
     "with": "Lilian",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "06:30",
+    "end": "07:30",
+    "name": "heated slow flow",
+    "with": "Jordan",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "09:30",
+    "end": "10:30",
+    "name": "heated vinyasa flow",
+    "with": "Lilian",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "12:15",
+    "end": "13:00",
+    "name": "salt flow",
+    "with": "Emily",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "13:15",
+    "end": "14:15",
+    "name": "heated yin",
+    "with": "Emily",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "17:30",
+    "end": "18:30",
+    "name": "heated vinyasa flow",
+    "with": "Camryn",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-17",
+    "start": "19:00",
+    "end": "19:45",
+    "name": "heated pilates stretch",
+    "with": "Dileri",
     "venue": "salt yoga studio"
    }
   ]

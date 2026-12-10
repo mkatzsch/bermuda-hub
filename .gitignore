@@ -27,3 +27,6 @@ usage_report.txt
 usage_history.json
 # cards that were taken down, kept locally only
 events/data/removed_*.json
+# the map engines (chart engine, 3D town engine) and their handover notes stay private: Matt, 9 Dec 2026.
+# Backed up to OneDrive by run.py 2.31. Files already on GitHub before this line was added are not removed by it.
+map_build/

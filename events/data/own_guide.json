@@ -1,0 +1,8 @@
+{
+ "note": "Our own clips and photos for Field guide species. Each species (its iNaturalist number, as in fieldguide.json) lists its media files, which live in site/guide_own, already shrunk for phones with the phone's location data removed. A file ending .mp4 is a clip and may name a poster, the still shown before it plays. cap is the caption, w and h the picture size. Read by guide_doc in run.py.",
+ "species": {
+  "904336": {"media": [
+   {"f": "golden-silk-spider.mp4", "poster": "golden-silk-spider.jpg", "cap": "A golden silk spider at work on her web", "w": 720, "h": 1280}
+  ]}
+ }
+}

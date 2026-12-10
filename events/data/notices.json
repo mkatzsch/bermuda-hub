@@ -1,7 +1,13 @@
 {
  "v": 4,
- "read": "2026-12-09T06:11:44",
+ "read": "2026-12-10T06:12:00",
  "roads": [
+  {
+   "title": "BPS: Christmas Boat Parade Traffic Advisory",
+   "date": "2026-12-09",
+   "link": "https://bernews.com/2026/12/bps-christmas-boat-parade-traffic-advisory/",
+   "src": "Bernews"
+  },
   {
    "title": "Lane Closure On North Shore Road For Repairs",
    "date": "2026-12-07",
@@ -43,19 +49,13 @@
    "date": "2026-12-04",
    "link": "https://www.royalgazette.com/transport/news/article/20261204/deck-repairs-force-lane-closure-for-somerset-bridge/",
    "src": "The Royal Gazette"
-  },
-  {
-   "title": "Coney Island bridge to be replaced this month",
-   "date": "2026-12-03",
-   "link": "https://www.royalgazette.com/transport/news/article/20261203/coney-island-bridge-to-be-replaced-this-month/",
-   "src": "The Royal Gazette"
   }
  ],
- "roads_read": "2026-12-09T06:11:44",
+ "roads_read": "2026-12-10T06:12:00",
  "power": {
   "total": 0,
   "parishes": {},
-  "map_updated": "Dec 09, 2026 - 06:00 AM"
+  "map_updated": "Dec 10, 2026 - 06:10 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",

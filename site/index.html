@@ -382,6 +382,7 @@ section:not([hidden])>.twrap,section:not([hidden])>#xp{animation:hubfade .16s ea
 .xsheet .acts #xseen{background:#ff4fa3;color:#fff;border:0}
 .xsheet .acts #xseen.on{background:#fff;color:#170f3a}
 .xphoto img{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:16px;border:1.5px solid #ff4fa3}
+.xphoto video{display:block;width:auto;max-width:100%;max-height:70vh;margin:0 auto;border-radius:16px;border:1.5px solid #ff4fa3;background:#0b1820}
 .xname{font-weight:700;font-size:14px}
 .xname input{font:inherit;padding:8px 10px;margin-left:6px;border-radius:10px;border:1.5px solid #2af0d9;background:transparent;color:inherit;width:60%}
 .xkinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -605,7 +606,7 @@ section:not([hidden])>.twrap,section:not([hidden])>#xp{animation:hubfade .16s ea
 .xsheet .src a{color:#cdbbea}
 #explore button:focus-visible,#explore a:focus-visible,#explore input:focus-visible{outline:3px solid #ff4fa3;outline-offset:2px}
 </style></head><body><div id="app">
-<header><h1>De Rock</h1><small>updated 9 Dec 2026</small><button type="button" id="hshare">Share</button><button type="button" id="hfind">Search</button><button type="button" id="hbug" hidden>Report</button>
+<header><h1>De Rock</h1><small>updated 10 Dec 2026</small><button type="button" id="hshare">Share</button><button type="button" id="hfind">Search</button><button type="button" id="hbug" hidden>Report</button>
 <div class="seg" role="group" aria-label="Pages in this tab"><button data-p="today" aria-pressed="false">Today</button><button data-p="planner" aria-pressed="true">Events</button><button data-p="sports" aria-pressed="false">Sports</button><button data-p="deals" aria-pressed="false">Deals</button><button data-p="list" aria-pressed="false">List</button><button data-p="weather" aria-pressed="false">Weather</button><button data-p="explore" aria-pressed="false">Places</button><button data-p="guide" aria-pressed="false">Field guide</button><button data-p="ocean" aria-pressed="false">Ocean</button><button data-p="transit" aria-pressed="false">Bus &amp; ferry</button></div></header>
 <nav class="tabbar" aria-label="Main tabs"><button type="button" data-g="today" aria-pressed="false">Today</button><button type="button" data-g="whatson" aria-pressed="false">What&#39;s on</button><button type="button" data-g="shop" aria-pressed="false">Shop &amp; eat</button><button type="button" data-g="weather" aria-pressed="false">Weather</button><button type="button" data-g="explore" aria-pressed="false">Explore</button></nav>
 <iframe id="f" src="planner.html" title="page"></iframe>
@@ -638,7 +639,7 @@ section:not([hidden])>.twrap,section:not([hidden])>#xp{animation:hubfade .16s ea
 // one note every two minutes, five a day, and three error reports a day.
 (function(){
   let FB={}; try{FB=JSON.parse(document.getElementById('feedback-data').textContent)||{}}catch(e){}
-  const U=FB.url, BUILD='2.29 2026-12-09 06:12', DAY=86400000;
+  const U=FB.url, BUILD='2.31 2026-12-10 06:12', DAY=86400000;
   const get=()=>{try{return JSON.parse(localStorage.getItem('hub-bug')||'{}')||{}}catch(e){return {}}};
   const put=s=>{try{localStorage.setItem('hub-bug',JSON.stringify(s))}catch(e){}};
   let last='';
@@ -1065,7 +1066,9 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   window.hubOpenPlace=open;
   document.getElementById('xdlg').addEventListener('click',e=>{if(e.target.id==='xdlg'||e.target.id==='xx')document.getElementById('xdlg').close()});
   document.getElementById('xdlg').addEventListener('error',e=>{const f=e.target&&e.target.closest?e.target.closest('.xweb'):null;if(f)f.remove()},true);
+  document.getElementById('xdlg').addEventListener('error',e=>{const f=e.target&&e.target.closest?e.target.closest('.xown'):null;if(f){if(f.nextElementSibling&&f.nextElementSibling.className==='src')f.nextElementSibling.remove();f.remove()}},true);
   document.getElementById('xdlg').addEventListener('close',hush);
+  document.getElementById('xdlg').addEventListener('close',()=>document.querySelectorAll('#xdlg video').forEach(v=>{try{v.pause()}catch(e){}}));
   document.getElementById('xroutes').addEventListener('click',e=>{const b=e.target.closest('.xroute');if(b)openRoute(b.dataset.r)});
   const nb=document.getElementById('xnear'); if(nb)nb.addEventListener('click',()=>{
     if(me){me=null;nb.setAttribute('aria-pressed','false');nb.textContent='Near me';cards();drawMe();return}
@@ -1125,7 +1128,8 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     const ph=r.sp?(r.sp.ph?{medium_url:'guide/'+t.id+'.jpg',attribution:r.sp.at}:null):(t.default_photo&&t.default_photo.license_code?t.default_photo:null);
     const wtitle=r.sp?(r.sp.w||''):t.wikipedia_url?decodeURIComponent(t.wikipedia_url.slice(t.wikipedia_url.lastIndexOf('/')+1)).split('_').join(' '):'';
     sh.innerHTML='<div class="top"><span class="k">'+esc((GROUPS.find(g=>g[0]===gGroup)||['',''])[1])+(em?', '+em:'')+'</span><h2>'+esc(t.preferred_common_name||t.name)+'</h2><span class="era"><i>'+esc(t.name)+'</i></span></div>'
-      +'<div class="body">'+(ph?'<div class="xphoto"><img alt="'+esc(t.preferred_common_name||t.name)+'" src="'+esc(ph.medium_url)+'"></div><p class="src">Photo '+esc(ph.attribution||'')+'</p>':'')
+      +'<div class="body">'+((r.sp&&r.sp.own)||[]).map(o=>'<div class="xphoto xown">'+(o.v?'<video controls muted loop playsinline preload="none"'+(o.p?' poster="'+esc(o.p)+'"':'')+(o.w&&o.h?' style="aspect-ratio:'+(+o.w)+'/'+(+o.h)+'"':'')+' src="'+esc(o.u)+'"></video>':'<img alt="'+esc(o.cap||'')+'" src="'+esc(o.u)+'">')+'</div><p class="src">'+(o.cap?esc(o.cap)+'. ':'')+(o.v?'Video':'Photo')+': De Rock</p>').join('')
+      +(ph?'<div class="xphoto"><img alt="'+esc(t.preferred_common_name||t.name)+'" src="'+esc(ph.medium_url)+'"></div><p class="src">Photo '+esc(ph.attribution||'')+'</p>':'')
       +'<p id="gsum">Loading its description...</p><div class="facts"><div><h3>Seen in Bermuda</h3><p>'+r.count+' confirmed sighting'+(r.count===1?'':'s')+(gWhen==='month'?' in '+gMonth+' over the years':' on record')+'.</p></div><div id="glast"></div></div>'
       +(wtitle?'<div class="acts"><button type="button" id="xdive">Deep dive: the full article</button></div><div class="xdeep" id="xdeep" hidden></div>':'')
       +'<div class="acts"><button type="button" id="xseen" class="'+(seen.has(key)?'on':'')+'">'+(seen.has(key)?'Seen it ✓ (tap to undo)':'I have seen one')+'</button>'+(canSay&&r.sp?'<button type="button" id="xsay">Read it to me</button>':'')+'<button type="button" id="xclose">Close</button></div></div>';

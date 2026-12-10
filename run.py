@@ -1,10 +1,22 @@
 """De Rock (formerly Bermuda Hub) orchestrator: one scheduled run for the deals collector and the what's-on planner.
 
 Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
-Version: 2.29
-Last Updated: 2026-12-08
+Version: 2.31
+Last Updated: 2026-12-09
 
 Change Log
+  2.31 2026-12-09  The nightly OneDrive backup now also copies map_build (the chart engine, the 3D town engine and
+                   their data) and map_art (the painted pieces). Both were only on the laptop and GitHub.
+                   Nothing on the page changes.
+                   Depends on: the map_build and map_art folders beside this script. Skipped when missing.
+  2.30 2026-12-09  Our own clips and photos on Field guide species (Matt filmed a golden silk spider on his
+                   phone). A species sheet now shows our own video or photo first, credited "De Rock", with the
+                   shared iNaturalist photo under it. A clip plays where it sits, silent, when tapped, and stops
+                   when the sheet closes. The species list is unchanged.
+                   Depends on: events/data/own_guide.json (which file goes on which species, by iNaturalist
+                   number) and the files in site/guide_own. Both are optional: without them nothing changes.
+                   Writes: docs/guide_own (a copy of site/guide_own for GitHub Pages). The list is backed up.
+                   Service worker 1.1: it leaves video range requests alone, so clips play on iPhones.
   2.29 2026-12-08  Our own photos on Explore places (Matt sent the first nine from his phone: Ferry Reach and the
                    Admiralty House tunnel). A place can now carry several pictures: its sheet shows them in a row
                    you swipe, each with its caption, own photos first and the Wikimedia one after (or the other
@@ -606,6 +618,8 @@ GUIDE_JSON = os.path.join(EVENTS, "data", "fieldguide.json")  # the saved Field 
 OWN_PHOTOS_JSON = os.path.join(EVENTS, "data", "own_photos.json")  # our own photos: which file goes on which Explore place
 PLACE_PHOTOS = os.path.join(SITE, "places")  # the photo files themselves, already shrunk for phones
 GUIDE_PHOTOS = os.path.join(SITE, "guide")  # one small photo per species, named by its iNaturalist number
+OWN_GUIDE_JSON = os.path.join(EVENTS, "data", "own_guide.json")  # our own clips and photos: which file goes on which species
+GUIDE_OWN = os.path.join(SITE, "guide_own")  # those files, already shrunk for phones, location data removed
 GUIDE_API = "https://api.inaturalist.org/v1/"
 GUIDE_PLACE = 8638  # Bermuda on iNaturalist
 GUIDE_AGENT = "BermudaHub/1.32 (+https://github.com/mkatzsch/bermuda-hub)"
@@ -651,9 +665,10 @@ def events(collect: bool) -> None:
 BACKUP_ITEMS = [
     "events/data/tidewatch.sqlite", "events/config.yaml", "events/data/football_fixtures.txt", "events/data/football_results.csv",
     "events/data/manual_events.json", "events/data/manual_blocks.json", "events/data/weather.json",
-    "events/data/own_photos.json",
+    "events/data/own_photos.json", "events/data/own_guide.json",
     "deals/history.csv", "deals/editorial.json", "deals/config.json", "deals/status.json",
     "deals/data/latest.json", "deals/data/menus.json", "deals/data/menus_meta.json", "deals/data/flyers",
+    "map_build", "map_art",
 ]
 
 
@@ -829,6 +844,8 @@ def publish_github() -> None:
             src, dst = os.path.join(GUIDE_PHOTOS, name), os.path.join(DOCS, "guide", name)
             if os.path.isfile(src) and (not os.path.exists(dst) or os.path.getsize(dst) != os.path.getsize(src)):
                 shutil.copy2(src, dst)
+    if os.path.isdir(GUIDE_OWN):  # our own Field guide clips and photos
+        shutil.copytree(GUIDE_OWN, os.path.join(DOCS, "guide_own"), dirs_exist_ok=True)
     if os.path.isdir(PLACE_PHOTOS):  # our own Explore photos
         shutil.copytree(PLACE_PHOTOS, os.path.join(DOCS, "places"), dirs_exist_ok=True)
     if os.path.isdir(os.path.join(SITE, "streets")):  # the street game's map, one small file per parish
@@ -955,16 +972,17 @@ def front_door() -> None:
 # there is no signal. Nothing from other websites is kept.
 SW_JS = """// Bermuda Hub service worker: keeps the last copy of the Hub for when there is no signal.
 // Part of Bermuda Hub | github.com/mkatzsch/bermuda-hub
-// Version: 1.0
-// Last Updated: 2026-11-24
+// Version: 1.1
+// Last Updated: 2026-12-09
 // Change Log
+//   1.1 2026-12-09  Video range requests go straight to the network, so clips play on iPhones.
 //   1.0 2026-11-24  First version. Network first, saved copy when offline. Depends on: nothing.
 const KEEP = 'bermuda-hub-v1';
 self.addEventListener('install', e => { self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(self.clients.claim()); });
 self.addEventListener('fetch', e => {
   const r = e.request;
-  if (r.method !== 'GET' || new URL(r.url).origin !== self.location.origin) return;
+  if (r.method !== 'GET' || r.headers.has('range') || new URL(r.url).origin !== self.location.origin) return;
   e.respondWith(fetch(r).then(res => {
     if (res && res.ok) { const copy = res.clone(); caches.open(KEEP).then(c => c.put(r, copy)); }
     return res;
@@ -2757,7 +2775,8 @@ def fieldguide_collect(force: bool = False) -> None:
 
 
 def guide_doc() -> dict:
-    """The saved Field guide for the page, minus the bookkeeping. Depends on: events/data/fieldguide.json, site/guide."""
+    """The saved Field guide for the page, minus the bookkeeping. Depends on: events/data/fieldguide.json, site/guide,
+    and (optional) events/data/own_guide.json with its files in site/guide_own."""
     if not os.path.exists(GUIDE_JSON):
         return {}
     try:
@@ -2765,7 +2784,25 @@ def guide_doc() -> dict:
             doc = json.load(f)
     except ValueError:
         return {}
+    try:  # our own clips and photos (own_guide.json). One is shown only when its file is in site/guide_own
+        with open(OWN_GUIDE_JSON, encoding="utf-8") as f:
+            own = (json.load(f) or {}).get("species") or {}
+    except (OSError, ValueError):
+        own = {}
+    have = lambda name: bool(name) and os.path.isfile(os.path.join(GUIDE_OWN, name))
     for sid, sp in (doc.get("sp") or {}).items():
+        mine = []
+        for x in (own.get(sid) or {}).get("media") or []:
+            if not have(x.get("f")):
+                continue
+            m = {"u": "guide_own/" + x["f"], "cap": x.get("cap", ""), "w": x.get("w"), "h": x.get("h")}
+            if x["f"].lower().endswith(".mp4"):
+                m["v"] = 1
+                if have(x.get("poster")):
+                    m["p"] = "guide_own/" + x["poster"]
+            mine.append(m)
+        if mine:
+            sp["own"] = mine
         if sp.get("pu") and os.path.exists(os.path.join(GUIDE_PHOTOS, sid + ".jpg")):
             sp["ph"] = 1
         else:
@@ -3206,6 +3243,7 @@ section:not([hidden])>.twrap,section:not([hidden])>#xp{animation:hubfade .16s ea
 .xsheet .acts #xseen{background:#ff4fa3;color:#fff;border:0}
 .xsheet .acts #xseen.on{background:#fff;color:#170f3a}
 .xphoto img{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:16px;border:1.5px solid #ff4fa3}
+.xphoto video{display:block;width:auto;max-width:100%;max-height:70vh;margin:0 auto;border-radius:16px;border:1.5px solid #ff4fa3;background:#0b1820}
 .xname{font-weight:700;font-size:14px}
 .xname input{font:inherit;padding:8px 10px;margin-left:6px;border-radius:10px;border:1.5px solid #2af0d9;background:transparent;color:inherit;width:60%}
 .xkinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -3889,7 +3927,9 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
   window.hubOpenPlace=open;
   document.getElementById('xdlg').addEventListener('click',e=>{if(e.target.id==='xdlg'||e.target.id==='xx')document.getElementById('xdlg').close()});
   document.getElementById('xdlg').addEventListener('error',e=>{const f=e.target&&e.target.closest?e.target.closest('.xweb'):null;if(f)f.remove()},true);
+  document.getElementById('xdlg').addEventListener('error',e=>{const f=e.target&&e.target.closest?e.target.closest('.xown'):null;if(f){if(f.nextElementSibling&&f.nextElementSibling.className==='src')f.nextElementSibling.remove();f.remove()}},true);
   document.getElementById('xdlg').addEventListener('close',hush);
+  document.getElementById('xdlg').addEventListener('close',()=>document.querySelectorAll('#xdlg video').forEach(v=>{try{v.pause()}catch(e){}}));
   document.getElementById('xroutes').addEventListener('click',e=>{const b=e.target.closest('.xroute');if(b)openRoute(b.dataset.r)});
   const nb=document.getElementById('xnear'); if(nb)nb.addEventListener('click',()=>{
     if(me){me=null;nb.setAttribute('aria-pressed','false');nb.textContent='Near me';cards();drawMe();return}
@@ -3949,7 +3989,8 @@ if(wantPlace||wantEvent){try{QS.delete('place');QS.delete('event');const q=QS.to
     const ph=r.sp?(r.sp.ph?{medium_url:'guide/'+t.id+'.jpg',attribution:r.sp.at}:null):(t.default_photo&&t.default_photo.license_code?t.default_photo:null);
     const wtitle=r.sp?(r.sp.w||''):t.wikipedia_url?decodeURIComponent(t.wikipedia_url.slice(t.wikipedia_url.lastIndexOf('/')+1)).split('_').join(' '):'';
     sh.innerHTML='<div class="top"><span class="k">'+esc((GROUPS.find(g=>g[0]===gGroup)||['',''])[1])+(em?', '+em:'')+'</span><h2>'+esc(t.preferred_common_name||t.name)+'</h2><span class="era"><i>'+esc(t.name)+'</i></span></div>'
-      +'<div class="body">'+(ph?'<div class="xphoto"><img alt="'+esc(t.preferred_common_name||t.name)+'" src="'+esc(ph.medium_url)+'"></div><p class="src">Photo '+esc(ph.attribution||'')+'</p>':'')
+      +'<div class="body">'+((r.sp&&r.sp.own)||[]).map(o=>'<div class="xphoto xown">'+(o.v?'<video controls muted loop playsinline preload="none"'+(o.p?' poster="'+esc(o.p)+'"':'')+(o.w&&o.h?' style="aspect-ratio:'+(+o.w)+'/'+(+o.h)+'"':'')+' src="'+esc(o.u)+'"></video>':'<img alt="'+esc(o.cap||'')+'" src="'+esc(o.u)+'">')+'</div><p class="src">'+(o.cap?esc(o.cap)+'. ':'')+(o.v?'Video':'Photo')+': De Rock</p>').join('')
+      +(ph?'<div class="xphoto"><img alt="'+esc(t.preferred_common_name||t.name)+'" src="'+esc(ph.medium_url)+'"></div><p class="src">Photo '+esc(ph.attribution||'')+'</p>':'')
       +'<p id="gsum">Loading its description...</p><div class="facts"><div><h3>Seen in Bermuda</h3><p>'+r.count+' confirmed sighting'+(r.count===1?'':'s')+(gWhen==='month'?' in '+gMonth+' over the years':' on record')+'.</p></div><div id="glast"></div></div>'
       +(wtitle?'<div class="acts"><button type="button" id="xdive">Deep dive: the full article</button></div><div class="xdeep" id="xdeep" hidden></div>':'')
       +'<div class="acts"><button type="button" id="xseen" class="'+(seen.has(key)?'on':'')+'">'+(seen.has(key)?'Seen it ✓ (tap to undo)':'I have seen one')+'</button>'+(canSay&&r.sp?'<button type="button" id="xsay">Read it to me</button>':'')+'<button type="button" id="xclose">Close</button></div></div>';
