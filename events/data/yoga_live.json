@@ -1,49 +1,9 @@
 {
  "v": 1,
- "read": "2026-12-10",
+ "read": "2026-12-11",
  "days": 8,
  "studios": {
   "shamana": [
-   {
-    "date": "2026-12-10",
-    "start": "07:00",
-    "end": "08:00",
-    "name": "MAGIC HOUR",
-    "with": "Rose",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "09:15",
-    "end": "10:15",
-    "name": "BARRE",
-    "with": "Rose",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "12:00",
-    "end": "12:45",
-    "name": "INFERNO",
-    "with": "Tamsyn",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "17:30",
-    "end": "18:30",
-    "name": "DERRIÈRE",
-    "with": "Zoey",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "18:45",
-    "end": "19:45",
-    "name": "YIN",
-    "with": "Zoey",
-    "venue": "SHAMANA CIRCLE"
-   },
    {
     "date": "2026-12-11",
     "start": "06:30",
@@ -177,7 +137,7 @@
     "start": "13:00",
     "end": "13:45",
     "name": "DERRIÈRE",
-    "with": "Tamsyn",
+    "with": "Zoey",
     "venue": "SHAMANA CIRCLE"
    },
    {
@@ -337,7 +297,7 @@
     "start": "17:30",
     "end": "18:30",
     "name": "DERRIÈRE",
-    "with": "Zoey",
+    "with": "Rose",
     "venue": "SHAMANA CIRCLE"
    },
    {
@@ -345,59 +305,51 @@
     "start": "18:45",
     "end": "19:45",
     "name": "YIN",
-    "with": "Zoey",
+    "with": "Rose",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "06:30",
+    "end": "07:30",
+    "name": "VINYASA",
+    "with": "Camryn",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "09:15",
+    "end": "10:15",
+    "name": "INFERNO",
+    "with": "Camryn",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "12:00",
+    "end": "12:45",
+    "name": "VINYASA",
+    "with": "Cammii",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "13:00",
+    "end": "13:45",
+    "name": "MEGAmat",
+    "with": "Cammii",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "14:00",
+    "end": "14:45",
+    "name": "MEGAstrength",
+    "with": "Joshua",
     "venue": "SHAMANA CIRCLE"
    }
   ],
   "salt": [
-   {
-    "date": "2026-12-10",
-    "start": "06:30",
-    "end": "07:30",
-    "name": "heated slow flow",
-    "with": "Jordan",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "09:30",
-    "end": "10:30",
-    "name": "heated vinyasa flow",
-    "with": "Lilian",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "12:15",
-    "end": "13:00",
-    "name": "salt flow",
-    "with": "Emily",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "13:15",
-    "end": "14:15",
-    "name": "heated yin",
-    "with": "Emily",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "17:30",
-    "end": "18:30",
-    "name": "hot 26 + 2",
-    "with": "Emily",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-10",
-    "start": "19:00",
-    "end": "19:45",
-    "name": "heated pilates stretch",
-    "with": "Dileri",
-    "venue": "salt yoga studio"
-   },
    {
     "date": "2026-12-11",
     "start": "09:30",
@@ -684,6 +636,38 @@
     "end": "19:45",
     "name": "heated pilates stretch",
     "with": "Dileri",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "09:30",
+    "end": "10:15",
+    "name": "heated barre",
+    "with": "Dileri",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "09:30",
+    "end": "10:30",
+    "name": "loren yoga",
+    "with": "Emily",
+    "venue": "the loren at pink beach"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "12:15",
+    "end": "13:00",
+    "name": "slow flow",
+    "with": "Camryn",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-18",
+    "start": "13:15",
+    "end": "14:00",
+    "name": "heated yang",
+    "with": "Emily",
     "venue": "salt yoga studio"
    }
   ]

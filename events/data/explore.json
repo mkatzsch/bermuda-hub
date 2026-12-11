@@ -2874,8 +2874,8 @@
    "kind": "beach",
    "name": "Tobacco Bay",
    "parish": "St George's",
-   "lat": 32.3887,
-   "lon": -64.68054,
+   "lat": 32.3884845,
+   "lon": -64.6791089,
    "era": "",
    "access": "Free entry; rentals, a bar and food, loos, music at weekends in summer; a short walk from Fort St Catherine.",
    "kids": "Shallow water inside the rocks and excellent snorkelling for older kids right off the beach; busy in summer.",
@@ -2892,7 +2892,7 @@
    ],
    "faces": 350,
    "cove": true,
-   "pin": "osm"
+   "pin": "google"
   },
   {
    "id": "achilles-bay",
@@ -4594,9 +4594,8 @@
    "bnt": true,
    "name": "Casino",
    "parish": "St George's",
-   "lat": 32.3806,
-   "lon": -64.6782,
-   "approx": true,
+   "lat": 32.3815456,
+   "lon": -64.6756149,
    "era": "About 1716",
    "access": "Not open to the public. A Trust building in the old town; look from the street.",
    "kids": "A stop on a walk round the old town.",
@@ -4614,7 +4613,8 @@
    "tidbits": [
     "The silversmith Joseph Gwynn committed a murder here in 1826.",
     "An illegal gambling den ran here in the 1920s, which is where the name comes from."
-   ]
+   ],
+   "pin": "google address"
   },
   {
    "id": "bnt-fanny-fox",
@@ -4622,9 +4622,8 @@
    "bnt": true,
    "name": "Fanny Fox's Cottage",
    "parish": "St George's",
-   "lat": 32.3822,
-   "lon": -64.6772,
-   "approx": true,
+   "lat": 32.3830464,
+   "lon": -64.6770639,
    "era": "18th century",
    "access": "Not open to the public. A Trust building in the old town; look from the street.",
    "kids": "A stop on a walk round the old town.",
@@ -4651,7 +4650,8 @@
       "Bought in the 1940s by the Historical Monuments Trust, the forerunner of the National Trust, which was founded in 1937 to rescue Bermuda's old buildings."
      ]
     ]
-   ]
+   ],
+   "pin": "google address"
   },
   {
    "id": "bnt-old-rectory",
@@ -4734,9 +4734,8 @@
    "bnt": true,
    "name": "Samaritans' Cottages",
    "parish": "St George's",
-   "lat": 32.3805,
-   "lon": -64.6778,
-   "approx": true,
+   "lat": 32.3819233,
+   "lon": -64.6751748,
    "era": "1676 and 1719",
    "access": "Not open to the public. A Trust building in the old town; look from the street.",
    "kids": "A stop on a walk round the old town.",
@@ -4753,7 +4752,8 @@
    ],
    "tidbits": [
     "Margery Potter, accused of witchcraft, was cleared in 1693 on the plot where they stand."
-   ]
+   ],
+   "pin": "google address"
   },
   {
    "id": "bnt-stewart-hall",
@@ -6306,14 +6306,15 @@
    "kind": "tattoo",
    "name": "High Tide Tattoo Studio",
    "parish": "St George's",
-   "lat": 32.3807,
-   "lon": -64.6785,
+   "lat": 32.3807264,
+   "lon": -64.6785311,
    "era": "",
    "access": "14 York Street, St George's. Listed as open Monday to Saturday, 10am to 6pm. Phone 441-518-9897.",
    "kids": "",
    "see": "Fine line work is a speciality.",
    "story": "The east end's studio, on the main street of the old town, with several artists.",
-   "links": []
+   "links": [],
+   "pin": "google"
   },
   {
    "id": "tattoo-holy-grail",
@@ -8856,8 +8857,8 @@
    "kind": "park",
    "name": "Somers Garden",
    "parish": "St George's",
-   "lat": 32.38197,
-   "lon": -64.67612,
+   "lat": 32.38223,
+   "lon": -64.676053,
    "era": "1610, garden opened 1920",
    "access": "Free. Open daily. The entrance is at York Street and King Street in St George's, by the tall stone memorial.",
    "kids": "A real heart is buried here. It belonged to the admiral whose shipwreck started Bermuda.",
@@ -8877,7 +8878,7 @@
      "https://memorials.rmg.co.uk/?p=2978"
     ]
    ],
-   "pin": "hmdb"
+   "pin": "google"
   },
   {
    "id": "sight-somers-statue",
@@ -8908,8 +8909,8 @@
    "kind": "house",
    "name": "Pilot Darrell's House",
    "parish": "St George's",
-   "lat": 32.3818,
-   "lon": -64.67867,
+   "lat": 32.3816901,
+   "lon": -64.6782108,
    "era": "Bought 1800",
    "access": "A private home on Aunt Peggy's Lane, at Pilot Darrell's Square, at the end of Silk Alley. Look from the lane. A marker on the wall tells the story.",
    "kids": "A man who was enslaved steered a huge warship safely through the reefs. He was so good at it that the admiral asked for him to be set free.",
@@ -8929,7 +8930,7 @@
      "https://www.gotobermuda.com/inspiration/article/discover-african-diaspora-heritage-trail"
     ]
    ],
-   "pin": "hmdb",
+   "pin": "google",
    "also": [
     "people"
    ]
@@ -11715,9 +11716,8 @@
    "kind": "landmark",
    "name": "The Unfinished Church",
    "parish": "St George's",
-   "lat": 32.3834,
-   "lon": -64.6765,
-   "approx": true,
+   "lat": 32.383704,
+   "lon": -64.6766457,
    "era": "Begun 1874",
    "access": "Government Hill Road, at the top of Duke of Kent Street, St George's. Free to see from the path. Its ghost story is under Haunted Bermuda.",
    "kids": "A church with no roof. Look up and you see sky where the ceiling should be.",
@@ -11742,7 +11742,8 @@
      "https://www.frommers.com/destinations/bermuda/suggested-itineraries/in-one-day/"
     ]
    ],
-   "fact": "The Unfinished Church was begun in 1874 to replace St Peter's and was never completed."
+   "fact": "The Unfinished Church was begun in 1874 to replace St Peter's and was never completed.",
+   "pin": "google"
   },
   {
    "id": "landmark-sessions-house",
@@ -12394,7 +12395,10 @@
      "https://www.gotobermuda.com/inspiration/article/holiday-shopping-bermuda-gifts-all-5-senses"
     ]
    ],
-   "fact": "A Bermuda perfume was recreated from a bottle found in a Civil War shipwreck."
+   "fact": "A Bermuda perfume was recreated from a bottle found in a Civil War shipwreck.",
+   "lat": 32.3817025,
+   "lon": -64.6779942,
+   "pin": "google"
   },
   {
    "id": "made-craft-market",

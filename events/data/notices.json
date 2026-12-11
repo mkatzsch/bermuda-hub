@@ -1,6 +1,6 @@
 {
  "v": 4,
- "read": "2026-12-10T06:12:00",
+ "read": "2026-12-11T06:14:13",
  "roads": [
   {
    "title": "BPS: Christmas Boat Parade Traffic Advisory",
@@ -51,11 +51,11 @@
    "src": "The Royal Gazette"
   }
  ],
- "roads_read": "2026-12-10T06:12:00",
+ "roads_read": "2026-12-11T06:14:13",
  "power": {
   "total": 0,
   "parishes": {},
-  "map_updated": "Dec 10, 2026 - 06:10 AM"
+  "map_updated": "Dec 11, 2026 - 06:10 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",
