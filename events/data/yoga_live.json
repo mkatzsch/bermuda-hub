@@ -1,49 +1,9 @@
 {
  "v": 1,
- "read": "2026-12-11",
+ "read": "2026-12-12",
  "days": 8,
  "studios": {
   "shamana": [
-   {
-    "date": "2026-12-11",
-    "start": "06:30",
-    "end": "07:30",
-    "name": "VINYASA",
-    "with": "Camryn",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "09:15",
-    "end": "10:15",
-    "name": "INFERNO",
-    "with": "Camryn",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "12:00",
-    "end": "12:45",
-    "name": "VINYASA",
-    "with": "Stephanie",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "13:00",
-    "end": "13:45",
-    "name": "MEGAmat",
-    "with": "Rose",
-    "venue": "SHAMANA CIRCLE"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "19:00",
-    "end": "20:00",
-    "name": "KARMA",
-    "with": "Robin",
-    "venue": "SHAMANA CIRCLE"
-   },
    {
     "date": "2026-12-12",
     "start": "08:30",
@@ -201,7 +161,7 @@
     "start": "17:30",
     "end": "18:30",
     "name": "VINYASA",
-    "with": "Camryn",
+    "with": "Zoey",
     "venue": "SHAMANA CIRCLE"
    },
    {
@@ -209,7 +169,7 @@
     "start": "18:45",
     "end": "19:45",
     "name": "RESTORE",
-    "with": "Camryn",
+    "with": "Zoey",
     "venue": "SHAMANA CIRCLE"
    },
    {
@@ -347,57 +307,33 @@
     "name": "MEGAstrength",
     "with": "Joshua",
     "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-19",
+    "start": "08:30",
+    "end": "09:30",
+    "name": "BALANCE",
+    "with": "Camryn",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-19",
+    "start": "10:00",
+    "end": "11:15",
+    "name": "SPIRIT",
+    "with": "Camryn",
+    "venue": "SHAMANA CIRCLE"
+   },
+   {
+    "date": "2026-12-19",
+    "start": "11:30",
+    "end": "12:30",
+    "name": "VINYASA",
+    "with": "Anna",
+    "venue": "SHAMANA CIRCLE"
    }
   ],
   "salt": [
-   {
-    "date": "2026-12-11",
-    "start": "09:30",
-    "end": "10:15",
-    "name": "heated barre",
-    "with": "Emily",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "09:30",
-    "end": "10:30",
-    "name": "loren yoga",
-    "with": "Emily",
-    "venue": "the loren at pink beach"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "12:15",
-    "end": "13:00",
-    "name": "slow flow",
-    "with": "Camryn",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "13:15",
-    "end": "14:00",
-    "name": "heated yang",
-    "with": "Emily",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "16:00",
-    "end": "17:00",
-    "name": "five dollar flow || vinyasa flow",
-    "with": "Lilian",
-    "venue": "salt yoga studio"
-   },
-   {
-    "date": "2026-12-11",
-    "start": "17:30",
-    "end": "18:15",
-    "name": "heated vinyasa flow",
-    "with": "Lilian",
-    "venue": "salt yoga studio"
-   },
    {
     "date": "2026-12-12",
     "start": "08:00",
@@ -668,6 +604,30 @@
     "end": "14:00",
     "name": "heated yang",
     "with": "Emily",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-19",
+    "start": "08:00",
+    "end": "09:15",
+    "name": "vinyasa flow",
+    "with": "Emily",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-19",
+    "start": "09:30",
+    "end": "10:45",
+    "name": "advanced flow",
+    "with": "Emily",
+    "venue": "salt yoga studio"
+   },
+   {
+    "date": "2026-12-19",
+    "start": "11:00",
+    "end": "12:00",
+    "name": "handstands",
+    "with": "Jordan",
     "venue": "salt yoga studio"
    }
   ]

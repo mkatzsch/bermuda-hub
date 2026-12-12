@@ -1,7 +1,13 @@
 {
  "v": 4,
- "read": "2026-12-11T06:14:13",
+ "read": "2026-12-12T06:11:27",
  "roads": [
+  {
+   "title": "Red Cross Jingle Bell Run Traffic Advisory",
+   "date": "2026-12-11",
+   "link": "https://bernews.com/2026/12/red-cross-jingle-bell-run-traffic-advisory/",
+   "src": "Bernews"
+  },
   {
    "title": "BPS: Christmas Boat Parade Traffic Advisory",
    "date": "2026-12-09",
@@ -43,19 +49,19 @@
    "date": "2026-12-04",
    "link": "https://www.royalgazette.com/transport/news/article/20261204/buses-to-detour-on-saturday-at-parsons-road/",
    "src": "The Royal Gazette"
-  },
-  {
-   "title": "Deck repairs force lane closure for Somerset Bridge",
-   "date": "2026-12-04",
-   "link": "https://www.royalgazette.com/transport/news/article/20261204/deck-repairs-force-lane-closure-for-somerset-bridge/",
-   "src": "The Royal Gazette"
   }
  ],
- "roads_read": "2026-12-11T06:14:13",
+ "roads_read": "2026-12-12T06:11:27",
  "power": {
-  "total": 0,
-  "parishes": {},
-  "map_updated": "Dec 11, 2026 - 06:10 AM"
+  "total": 1629,
+  "parishes": {
+   "Devonshire": 1165,
+   "Hamilton Parish": 1,
+   "Paget": 22,
+   "Pembroke": 440,
+   "Smith's": 1
+  },
+  "map_updated": "Dec 12, 2026 - 06:10 AM"
  },
  "planned": false,
  "belco_map": "https://portal.belco.bm/app/outage/outageMap.jsp",
