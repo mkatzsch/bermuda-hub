@@ -19,3 +19,11 @@ read from the band spacing (the only round reading that also gives Moderate 4 an
 Worth one check against a rain gauge.
 
 Credits: radar, Bermuda Weather Service. Island outline, geoBoundaries (CC BY 4.0). pysteps (BSD-3).
+
+## Accuracy tracking
+
+`collect.py` runs every 10 minutes from `.github/workflows/nowcast.yml` (GitHub Actions). It saves each radar
+frame, runs the forecast, and scores forecasts from 30 and 60 minutes earlier against what the radar then
+showed, side by side with "no change" (the radar kept as it is), which the forecast has to beat.
+Results go to the `nowcast-data` branch: `score_summary.md` (the table to read), `scores.csv`, `latest.json`,
+and 30 days of frames. Nothing on the website changes. GitHub only runs scheduled jobs from `main`.
