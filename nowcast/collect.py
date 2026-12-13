@@ -18,6 +18,7 @@ Scoring, at 30 and 60 minutes ahead (rain = 0.5 mm/h or more):
 Every score is also worked out for persistence, "the radar now stays as it is", the bar to beat.
 
 Version
+  0.2  2026-12-13  score_row() split out for backtest.py.
   0.1  2026-12-13  First version.
 """
 import argparse, csv, datetime as dt, json, re, shutil, urllib.request, io
@@ -124,6 +125,21 @@ def fss(pred, obs, thr):
     return round(float(f(pred, obs, thr, int(round(5 / rn.KM_PER_PX)))), 3)
 
 
+def score_row(issued_utc, lead, fc, now_obs, obs, within, chance, says, land):
+    """One forecast at one lead time against what the radar showed. Used live and by backtest.py."""
+    return {
+        "issued_utc": issued_utc, "lead_min": lead, "obs_wet_px": int((obs >= WET).sum()),
+        "fc_island": int(((fc >= WET) & land).any()), "obs_island": int(((obs >= WET) & land).any()),
+        "persist_island": int(((now_obs >= WET) & land).any()), "chance_pct": chance,
+        "line_says_rain": int(says),
+        "obs_rain_within_lead": int(any(((o >= WET) & land).any() for o in within)),
+        "csi_light": cat(fc, obs, WET), "csi_light_persist": cat(now_obs, obs, WET),
+        "csi_mod": cat(fc, obs, 4.0), "csi_mod_persist": cat(now_obs, obs, 4.0),
+        "fss_light": fss(fc, obs, WET), "fss_light_persist": fss(now_obs, obs, WET),
+        "fss_mod": fss(fc, obs, 4.0), "fss_mod_persist": fss(now_obs, obs, 4.0),
+    }
+
+
 def score(data, land):
     path = data / "scores.csv"
     done = scores_done(path)
@@ -144,18 +160,9 @@ def score(data, land):
             step = rep["steps"][lead // rn.STEP_MIN - 1]
             within = [load_obs(data, t0 + dt.timedelta(minutes=m)) for m in range(rn.STEP_MIN, lead + 1, rn.STEP_MIN)]
             within = [o for o in within if o is not None]
-            says = not rep["summary"].startswith(("Dry", "Mostly dry"))
-            rows.append({
-                "issued_utc": rep["issued_utc"], "lead_min": lead, "obs_wet_px": int((obs >= WET).sum()),
-                "fc_island": int(((fc >= WET) & land).any()), "obs_island": int(((obs >= WET) & land).any()),
-                "persist_island": int(((now_obs >= WET) & land).any()), "chance_pct": step.get("chance_pct", ""),
-                "line_says_rain": int(says),
-                "obs_rain_within_lead": int(any(((o >= WET) & land).any() for o in within)),
-                "csi_light": cat(fc, obs, WET), "csi_light_persist": cat(now_obs, obs, WET),
-                "csi_mod": cat(fc, obs, 4.0), "csi_mod_persist": cat(now_obs, obs, 4.0),
-                "fss_light": fss(fc, obs, WET), "fss_light_persist": fss(now_obs, obs, WET),
-                "fss_mod": fss(fc, obs, 4.0), "fss_mod_persist": fss(now_obs, obs, 4.0),
-            })
+            says = rep.get("says_rain", not rep["summary"].startswith(("Dry", "Mostly dry")))
+            rows.append(score_row(rep["issued_utc"], lead, fc, now_obs, obs, within,
+                                  step.get("chance_pct", ""), says, land))
     if rows:
         new = not path.exists()
         with path.open("a", newline="") as f:
@@ -263,7 +270,7 @@ def main():
     if len(frames) >= 3:
         rep = run_forecast(data, frames, a.members)
         print("forecast:", rep["summary"] if rep else "already done for this frame")
-    print("scored:", score(data, rn.island_mask()))
+    print("scored:", score(data, rn.land_mask()))
     summarise(data)
     prune(data)
 

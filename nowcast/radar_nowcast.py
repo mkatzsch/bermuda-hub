@@ -10,6 +10,8 @@ Run:  python radar_nowcast.py                 (fetches the current frames from w
       python radar_nowcast.py --frames DIR    (uses saved frames, named like 2026-12-13-2237_100km_sri.png)
 
 Version
+  0.3  2026-12-13  All settings in PARAMS and the forecast split out (forecast()) so backtest.py can replay
+                   other settings over the saved frames. Summary also returns says_rain.
   0.2  2026-12-13  Uses the uncropped 100 km SRI pictures (PNG, no JPEG blur, 0.286 km a pixel, times
                    in UTC) and reads rain from their colour key. The key is in dBR, one band per dB:
                    Weak 1, Moderate 4, Strong 16, Intensive 100, Extreme 316 mm/h.
@@ -131,49 +133,93 @@ def label(rate):
     return word
 
 
-def nowcast(frames, minutes=60, members=20, seed=1):
+# Every setting the forecast uses. The replay tool (backtest.py) tries other values against these.
+PARAMS = {
+    "motion": "LK",            # pysteps motion method: LK, darts (needs motion_frames 6+), proesmanns, vet
+    "motion_frames": 5,        # how many recent frames the motion is worked out from (3 to 8)
+    "ensemble": True,          # run STEPS for the chance of rain
+    "members": 20,             # STEPS ensemble size
+    "ens_wet": 0.5,            # mm/h an ensemble member needs over the island to count as rain
+    "wet": 0.5,                # mm/h that counts as rain over the island
+    "say_island_pct": 1.0,     # % of the island wet before the summary says rain
+    "say_chance": 50,          # % chance before the summary says showers likely
+    "mostly_dry_chance": 20,   # % chance before "Dry" becomes "Mostly dry"
+    "easing_chance": 30,       # % chance under which rain is said to be easing
+    "seed": 1,
+}
+
+
+def nowcast(frames, minutes=60, members=None, seed=None, params=None):
+    p = dict(PARAMS, **(params or {}))
+    if members is not None:
+        p["members"] = members
+    if seed is not None:
+        p["seed"] = seed
+    rain = np.array([to_rain(img) for _, img in frames])
+    report, extrap = forecast(rain, frame_time(frames[-1][0]), minutes, p)
+    report["frames_used"] = [name for name, _ in frames]
+    return report, extrap, rain
+
+
+_LAND = None
+
+
+def land_mask():
+    global _LAND
+    if _LAND is None:
+        _LAND = island_mask()
+    return _LAND
+
+
+def forecast(rain, t_last, minutes=60, params=None):
+    """rain: frames x 700 x 700 in mm/h, oldest first, 6 minutes apart. t_last: Bermuda time of the last frame."""
     from pysteps import motion, nowcasts
     from pysteps.utils import transformation
 
-    rain = np.array([to_rain(img) for _, img in frames])
-    t_last = frame_time(frames[-1][0])
+    p = dict(PARAMS, **(params or {}))
     n = minutes // STEP_MIN
     thr = 10 ** (KEY[0][1] / 10)                       # lowest band, about 0.2 mm/h
+    rain = rain[-max(3, p["motion_frames"]):]
+    land = land_mask()
 
-    meta = {"zerovalue": 0.0, "threshold": thr, "transform": None, "unit": "mm/h"}
-    db, meta = transformation.dB_transform(rain, metadata=meta, threshold=thr, zerovalue=-15.0)
-    db[~np.isfinite(db)] = -15.0
-    velocity = motion.get_method("LK")(db)
+    if (rain[-3:] >= thr).sum() == 0:                 # no echo at all: nothing to move, a dry forecast
+        extrap = np.zeros((n,) + rain.shape[1:])
+        velocity = np.zeros((2,) + rain.shape[1:])
+        prob = np.zeros((1, n) + rain.shape[1:], bool) if p["ensemble"] else None
+    else:
+        meta = {"zerovalue": 0.0, "threshold": thr, "transform": None, "unit": "mm/h"}
+        db, meta = transformation.dB_transform(rain, metadata=meta, threshold=thr, zerovalue=-15.0)
+        db[~np.isfinite(db)] = -15.0
+        velocity = motion.get_method(p["motion"])(db)
 
-    # Main forecast: carry the latest rain along the motion.
-    extrap = np.nan_to_num(nowcasts.get_method("extrapolation")(rain[-1], velocity, n))
+        # Main forecast: carry the latest rain along the motion.
+        extrap = np.nan_to_num(nowcasts.get_method("extrapolation")(rain[-1], velocity, n))
 
-    # Ensemble: same motion, showers allowed to grow, shrink and appear, for a chance of rain.
-    prob = None
-    if (rain[-3:] >= thr).sum() > 50:
-        try:
-            ens = nowcasts.get_method("steps")(
-                db[-3:], velocity, n, n_ens_members=members, n_cascade_levels=6,
-                precip_thr=meta["threshold"], kmperpixel=KM_PER_PX, timestep=STEP_MIN,
-                noise_method="nonparametric", vel_pert_method="bps", mask_method="incremental",
-                seed=seed, num_workers=1)
-            ens, _ = transformation.dB_transform(ens, threshold=-10.0, inverse=True)
-            prob = np.nan_to_num(ens) >= 0.5          # members x steps x y x x, a real shower
-        except Exception as e:                       # STEPS can fail on very little rain
-            print("Ensemble skipped:", e)
+        # Ensemble: same motion, showers allowed to grow, shrink and appear, for a chance of rain.
+        prob = None
+        if p["ensemble"] and (rain[-3:] >= thr).sum() > 50:
+            try:
+                ens = nowcasts.get_method("steps")(
+                    db[-3:], velocity, n, n_ens_members=p["members"], n_cascade_levels=6,
+                    precip_thr=meta["threshold"], kmperpixel=KM_PER_PX, timestep=STEP_MIN,
+                    noise_method="nonparametric", vel_pert_method="bps", mask_method="incremental",
+                    seed=p["seed"], num_workers=1)
+                ens, _ = transformation.dB_transform(ens, threshold=-10.0, inverse=True)
+                prob = np.nan_to_num(ens) >= p["ens_wet"]     # members x steps x y x x
+            except Exception as e:                           # STEPS can fail on very little rain
+                print("Ensemble skipped:", e)
 
-    land = island_mask()
     steps = []
     for k in range(n):
         f = extrap[k]
-        wet = (f >= 0.5) & land
+        wet = (f >= p["wet"]) & land
         top = float(f[land].max())
         step = {
             "time": (t_last + dt.timedelta(minutes=STEP_MIN * (k + 1))).strftime("%H:%M"),
             "minutes": STEP_MIN * (k + 1),
             "island_wet_pct": round(100 * wet.sum() / land.sum(), 1),
             "island_max_mm_h": round(top, 1),
-            "island_max": label(top) if top >= 0.5 else "dry",
+            "island_max": label(top) if top >= p["wet"] else "dry",
         }
         if prob is not None:
             step["chance_pct"] = int(round(100 * prob[:, k][:, land].any(axis=1).mean()))
@@ -184,30 +230,42 @@ def nowcast(frames, minutes=60, members=20, seed=1):
     v = float(np.median(velocity[1][wet_now])) if wet_now.any() else 0.0
     speed = float(np.hypot(u, v) * KM_PER_PX * 60 / STEP_MIN)
     comes_from = ((np.degrees(np.arctan2(u, -v)) + 360) % 360 + 180) % 360   # image y runs down
-    obs_island = float(((rain[-1] >= 0.5) & land).sum() / land.sum() * 100)
+    obs_island = float(((rain[-1] >= p["wet"]) & land).sum() / land.sum() * 100)
     heaviest = float(rain[-1].max())
 
     return {
         "issued": t_last.strftime("%Y-%m-%d %H:%M") + " Bermuda time",
-        "frames_used": [name for name, _ in frames],
         "moving": {"km_h": round(speed), "from": compass(comes_from)},
         "now_island_wet_pct": round(obs_island, 1),
         "heaviest_within_100km": {"mm_h": round(heaviest, 1), "label": label(heaviest) if heaviest else "none"},
         "steps": steps,
-        "summary": summary(obs_island, steps, comes_from),
-        "method": "pysteps Lucas-Kanade motion, extrapolation, STEPS ensemble of %d" % members,
+        "summary": summary(obs_island, steps, comes_from, p),
+        "says_rain": says_rain(obs_island, steps, p),
+        "params": p,
+        "method": "pysteps %s motion, extrapolation, STEPS ensemble of %d" % (p["motion"], p["members"]),
         "credits": "Radar: Bermuda Weather Service. Outline: geoBoundaries (CC BY 4.0). pysteps (BSD-3).",
-    }, extrap, rain
+    }, extrap
 
 
 def compass(deg):
     return ["N", "NE", "E", "SE", "S", "SW", "W", "NW"][int((deg + 22.5) // 45) % 8]
 
 
-def summary(now_pct, steps, comes_from):
-    first = next((s for s in steps if s["island_wet_pct"] >= 1 or s.get("chance_pct", 0) >= 50), None)
-    if now_pct >= 1:
-        dry = next((s for s in steps if s["island_wet_pct"] < 1 and s.get("chance_pct", 0) < 30), None)
+def _first_rain(steps, p):
+    return next((s for s in steps if s["island_wet_pct"] >= p["say_island_pct"]
+                 or s.get("chance_pct", 0) >= p["say_chance"]), None)
+
+
+def says_rain(now_pct, steps, p=PARAMS):
+    """True when the summary line tells people to expect rain on the island within the hour."""
+    return now_pct >= p["say_island_pct"] or _first_rain(steps, p) is not None
+
+
+def summary(now_pct, steps, comes_from, p=PARAMS):
+    first = _first_rain(steps, p)
+    if now_pct >= p["say_island_pct"]:
+        dry = next((s for s in steps if s["island_wet_pct"] < p["say_island_pct"]
+                    and s.get("chance_pct", 0) < p["easing_chance"]), None)
         return ("Rain over the island now" +
                 (", easing by about %s." % dry["time"] if dry else ", likely to go on for the next hour."))
     if first:
@@ -215,7 +273,7 @@ def summary(now_pct, steps, comes_from):
         return "%s showers likely over the island from about %s, moving in from the %s." % (
             kind.capitalize(), first["time"], compass(comes_from))
     top = max((s.get("chance_pct", 0) for s in steps), default=0)
-    if top >= 20:
+    if top >= p["mostly_dry_chance"]:
         return "Mostly dry for the next hour, %d%% chance of a passing shower." % top
     return "Dry over the island for the next hour."
 

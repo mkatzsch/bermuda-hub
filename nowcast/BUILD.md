@@ -1,7 +1,7 @@
 # Radar build: the parts
 
 Priorities (Matt, 13 Dec 2026): accuracy of the weather first, then design and interface. Keep it calm, not busy.
-Nothing goes on the site until the scores show it beats "no change".
+Nothing goes on the site until the scores show it beats "no change". Who owns what: TEAM.md.
 
 | # | Part | What it does | Status |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Nothing goes on the site until the scores show it beats "no change".
 | 9 | Scoring | Each forecast checked against the radar 30 and 60 min later, next to "no change" | Running |
 | 10 | Score table | score_summary.md on the nowcast-data branch, last 7 days and all time | Running |
 | 11 | Gauge check | Radar rain over the airport against the airport's rain readings | Not started, needs a rainy day |
-| 12 | Tuning | Rain thresholds, how far ahead to forecast, the island rule, when to say "likely" | Waits on a few days of scores |
+| 12 | Tuning | Rain thresholds, how far ahead to forecast, the island rule, when to say "likely" | Replay tool built (backtest.py); waits on a few days of showers |
 | **D** | **Delivery** | | |
 | 13 | Runner | GitHub Actions, every 10 min | Running |
 | 14 | Feed for the site | latest.json somewhere the site can read it (the data branch is not served) | Not started |
