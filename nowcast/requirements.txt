@@ -1,6 +1,0 @@
-# Rain nowcast. pysteps is pinned to 1.21.6: 2.x changed every function to take xarray datasets.
-pysteps==1.21.6
-numpy
-scipy
-pillow
-opencv-python
